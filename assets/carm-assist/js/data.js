@@ -8809,6 +8809,10 @@ const BOSCH_THERM4000S_CODES = [
   // "nuovo" | "dati" | "modifica" | "correzione". La pagina #/aggiornamenti
   // del sito e dell'app le mostra automaticamente.
   const versioni = [
+    { build: "v3.4.107+107", data: "27/11/2026", titolo: "Stabilità e scorrimento: guardia errori JS e fix scroll", voci: [
+      { tipo: "correzione", testo: "Aggiunta una guardia globale (window.onerror/unhandledrejection): un errore JavaScript non chiude più l'app ma mostra un avviso con pulsante Ricarica." },
+      { tipo: "modifica", testo: "Rimosso il collasso animato di header e barra di navigazione allo scroll: causava reflow e salti di pagina. Ora scorrono via naturalmente, con scorrimento più fluido." }
+    ]},
     { build: "v3.4.106+106", data: "26/11/2026", titolo: "Chiusura catalogo v3.4.x: 27 marche completate, 1.081 codici integrati", voci: [
       { tipo: "dati", testo: "Catalogo caldaie v3.4.x completato: 27 marche integrate con codici da manuali ufficiali (Bosch, Junkers, Lamborghini, Riello, Fondital, Cosmogas, Sylber, Sime, Elco, Savio, Westen, Unical, Biasi, Baltur, Italtherm, Cointra, Radiant, Tesy, Immergas, Baxi, Ferroli, Ariston, Beretta, Vaillant, Viessmann, Chaffoteaux, Saunier Duval, Hermann). Totale ~1.081 nuovi codici errore verificati. Marche con modelli non allineati ai manuali trovati (Bongioanni Bigi/Multidea/Janus/Duo, Ar-Therm Miny/Elite/Murena, ELM Leblanc): mantenuti codici esistenti (6 Bongioanni, 5 Ar-Therm) senza integrazioni non verificate." }
     ]},
