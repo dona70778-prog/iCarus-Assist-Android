@@ -1,0 +1,58 @@
+{
+  "provider": {
+    "unsloth-studio": {
+      "options": {
+        "baseURL": "http://127.0.0.1:8888/v1"
+      }
+    }
+  },
+  "tool_output": {
+    "max_lines": 80,
+    "max_bytes": 6000
+  },
+  "compaction": {
+    "auto": true,
+    "keep": {
+      "tokens": 2000
+    },
+    "buffer": "25%"
+  },
+  "watcher": {
+    "ignore": [
+      "build/**",
+      ".dart_tool/**",
+      ".dart-tool/**",
+      ".dartServer/**",
+      ".idea/**",
+      "__pycache__/**",
+      "node_modules/**",
+      ".gradle/**",
+      "_old/**",
+      "_verify/**",
+      "AppData/**",
+      "Microsoft/**",
+      "Pub/**",
+      "Dart/**",
+      "kotlin/**",
+      "opencode-audit-*/**",
+      "unsloth-tmp/**",
+      ".unsloth_attachments/**",
+      "tools/audit-logs/**",
+      "*.apk",
+      "*.aab",
+      "*.zip",
+      "*.log",
+      "*.bak",
+      "*.bak-*",
+      "_*.txt",
+      "build_*.txt",
+      "test_out.txt",
+      "verify_sync_out.txt",
+      "bosch_index_full.json",
+      "brands_output*.json",
+      "novita_portal_raw.json",
+      "bosch_td.html",
+      "bosch_cliplister.js"
+    ]
+  }
+}

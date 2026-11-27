@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#0B1220"/>
+  <circle cx="512" cy="512" r="392" fill="#12213B"/>
+  <!-- C rossa -->
+  <path d="M760 270 A 340 340 0 1 0 760 754" fill="none" stroke="#E63946" stroke-width="112" stroke-linecap="round"/>
+  <!-- Fiamma blu -->
+  <path d="M512 300
+           C 528 410 640 470 640 590
+           C 640 670 580 730 512 730
+           C 444 730 384 670 384 590
+           C 384 505 455 435 490 360
+           C 490 440 530 475 560 505
+           C 568 425 540 355 512 300 Z"
+        fill="#38BDF8"/>
+  <path d="M512 500
+           C 520 560 580 600 580 650
+           C 580 700 548 730 512 730
+           C 476 730 444 700 444 650
+           C 444 605 478 565 512 500 Z"
+        fill="#7CC0FF" opacity=".9"/>
+</svg>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Splash di avvio: sfondo scuro dell'app + logo Carm Assist centrato -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/launch_bg" />
+    <item>
+        <bitmap
+            android:src="@mipmap/launch_image"
+            android:gravity="center" />
+    </item>
+</layer-list>
