@@ -1,6 +1,6 @@
 # Carm Assist Android — contesto essenziale
 
-Wrapper Flutter + WebView. Codice nativo in `lib/`, sito embedded in `assets/carm-assist/` (dati, PDF.js, UI). Nessun repo git: per capire cosa è cambiato usa `LastWriteTime`.
+Wrapper Flutter + WebView. Codice nativo in `lib/`, sito embedded in `assets/carm-assist/` (dati, PDF.js, UI). Repo **git locale** (baseline `v3.4.106`): `git` NON è in PATH, usa `C:\Users\dona7\OneDrive\Documenti\Flutter\flutter\bin\mingit\cmd\git.exe`. `.gitignore` esclude `build/`, `*.apk`, `backups/`, dump/scratch: non forzare l'aggiunta di questi file.
 
 ## Questo workspace è autonomo (importante)
 La cartella è una copia standalone, NON il workspace "engine" citato in `docs/context/*` e nel README.
