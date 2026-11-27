@@ -2244,6 +2244,35 @@ const BOSCH_THERM4000S_CODES = [
 
   marche.sort(function (a, b) { return a.nome.localeCompare(b.nome, "it"); });
 
+  // Deduplica SOLO le voci identiche (stessi descrizione/causa/soluzione/gravita/fonte):
+  // unisce gli elenchi modelli e tiene una sola voce. Le varianti con lo stesso codice
+  // ma significato diverso (altre gamme/manuali) restano separate: non vanno assimilate.
+  marche.forEach(function (b) {
+    if (!Array.isArray(b.codici)) return;
+    var seen = Object.create(null);
+    var out = [];
+    b.codici.forEach(function (cd) {
+      if (!cd) { out.push(cd); return; }
+      var k = String(cd.codice == null ? "" : cd.codice).trim().toUpperCase();
+      if (!k) { out.push(cd); return; }
+      var sig = [cd.descrizione, cd.causa, cd.soluzione, cd.gravita, cd.fonte]
+        .map(function (v) { return String(v == null ? "" : v).trim(); })
+        .join("\u0001");
+      var key = k + "\u0001" + sig;
+      var prev = seen[key];
+      if (prev) {
+        var dest = Array.isArray(prev.modelli) ? prev.modelli : (prev.modelli = []);
+        (Array.isArray(cd.modelli) ? cd.modelli : []).forEach(function (mm) {
+          if (dest.indexOf(mm) < 0) dest.push(mm);
+        });
+        return;
+      }
+      seen[key] = cd;
+      out.push(cd);
+    });
+    b.codici = out;
+  });
+
   // Loghi ufficiali delle marche (file locali in assets/brand-logos).
   var BRAND_LOGOS = {
     "ar-therm": "ar-therm.svg", "ariston": "ariston.svg", "baltur": "baltur.png",
@@ -8809,6 +8838,10 @@ const BOSCH_THERM4000S_CODES = [
   // "nuovo" | "dati" | "modifica" | "correzione". La pagina #/aggiornamenti
   // del sito e dell'app le mostra automaticamente.
   const versioni = [
+    { build: "v3.4.108+108", data: "27/11/2026", titolo: "Prestazioni: scroll più fluido e dati senza duplicati", voci: [
+      { tipo: "modifica", testo: "Le liste lunghe di codici errore ora vengono disegnate solo per la parte visibile (content-visibility): scorrimento più rapido nelle marche con molti codici." },
+      { tipo: "dati", testo: "Unite 7 voci identiche (stesso codice e stesso contenuto) che comparivano due volte. Le varianti legittime con lo stesso codice ma contenuto diverso restano separate." }
+    ]},
     { build: "v3.4.107+107", data: "27/11/2026", titolo: "Stabilità e scorrimento: guardia errori JS e fix scroll", voci: [
       { tipo: "correzione", testo: "Aggiunta una guardia globale (window.onerror/unhandledrejection): un errore JavaScript non chiude più l'app ma mostra un avviso con pulsante Ricarica." },
       { tipo: "modifica", testo: "Rimosso il collasso animato di header e barra di navigazione allo scroll: causava reflow e salti di pagina. Ora scorrono via naturalmente, con scorrimento più fluido." }

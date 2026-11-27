@@ -9,11 +9,17 @@ Quei comandi nei doc appartengono al workspace originario: non dichiarare test/b
 Conseguenza pratica: il sito si modifica **direttamente in `assets/carm-assist/`** (non c'è un sorgente `../carm-assist/` da sincronizzare).
 
 ## Build APK (comando verificato qui)
-Flutter NON è in PATH. Usa il percorso assoluto:
+Script unico (consigliato):
+```
+powershell -ExecutionPolicy Bypass -File tools\build_release.ps1
+```
+Esegue: check dati → `flutter clean` → `flutter build apk --release` → copia sul Desktop come `iCarusAssist-Android-v{version}.apk` → verifica `versionCode`/`versionName` con aapt. Opzioni: `-SkipChecks`, `-NoClean`, `-OutDir <cartella>`.
+
+Comando manuale equivalente (Flutter NON è in PATH, usa il percorso assoluto):
 ```
 & "C:\Users\dona7\OneDrive\Documenti\Flutter\flutter\bin\flutter.bat" build apk --release
 ```
-Output: `build\app\outputs\flutter-apk\app-release.apk` (~61 MB). Poi copia sul Desktop con nome `iCarusAssist-Android-v{version}.apk` (versione da `pubspec.yaml`).
+Output: `build\app\outputs\flutter-apk\app-release.apk` (~61 MB).
 - Cambi asset/dati → esegui prima `flutter ... clean` (asset stale) poi build.
 - **NON usare `build_apk.ps1`**: ha `$PROJECT_DIR` hardcoded verso `...\Opencode\opencode-portal-main\engine\...`, quindi builda il progetto sbagliato.
 - `setup_flutter.bat` serve solo a `flutter doctor`.
@@ -27,7 +33,8 @@ Output: `build\app\outputs\flutter-apk\app-release.apk` (~61 MB). Poi copia sul 
 ## Test esistenti
 - Dart: `flutter test test/pdf_cache_test.dart` (idem `pdf_document_test.dart`, `plate_ocr_test.dart`).
 - Ponte PDF: `node --test test/regression.cjs`.
-- JS: dopo ogni modifica `node --check assets/carm-assist/js/<file>.js`; prima di ogni build `node tools/check_data.js` (sintassi di tutti i JS caricati + esecuzione sandbox contro ReferenceError/global undefined + conteggi e codici duplicati). `tools/test.js` è uno stub; gli altri `tools/*.js` sono script d'analisi, non suite di test.
+- JS: dopo ogni modifica `node --check assets/carm-assist/js/<file>.js`; prima di ogni build `node tools/check_data.js` (sintassi di tutti i JS caricati + esecuzione sandbox contro ReferenceError/global undefined + conteggi e duplicati **classificati**: identici = da unire, varianti = legittime). `tools/test.js` è uno stub; gli altri `tools/*.js` sono script d'analisi, non suite di test.
+- `node tools/report_duplicates.js [Bosch]` elenca i gruppi di codici ripetuti e li classifica IDENTICI/VARIANTI. `data.js` unisce a runtime solo gli IDENTICI (stessi descrizione/causa/soluzione/gravita/fonte, modelli fusi); le varianti restano separate.
 - `assets/carm-assist/index.html` registra `window.onerror`/`unhandledrejection` con overlay `__carmShowFatal` ("Ricarica"): un errore JS mostra un avviso, non deve chiudere l'app.
 
 ## Mappa file chiave

@@ -547,6 +547,14 @@ tbody tr:last-child td { border-bottom: none; }
 #fModello { min-width: 170px; }
 #fModello:disabled { opacity: .55; cursor: not-allowed; }
 
+/* Liste lunghe di codici: il browser salta layout/paint delle voci fuori schermo.
+   contain-intrinsic-size con "auto" ricorda l'altezza già misurata, quindi la
+   scrollbar non salta quando le voci entrano in vista. */
+.code-item {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 160px;
+}
+
 /* Guasti comuni */
 .guasto { border: 1px solid rgba(37, 99, 235, .12); border-radius: var(--radius-lg); margin-bottom: 12px; overflow: hidden; background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%); transition: all .25s var(--ease-spring); box-shadow: var(--shadow-sm); position: relative; }
 .guasto[open] { border-color: var(--brand-light); box-shadow: var(--shadow-md); }

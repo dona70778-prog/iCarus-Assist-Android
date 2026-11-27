@@ -97,6 +97,7 @@ if (blocking === 0) {
   // --- 4) Duplicati e conteggi ---
   const ids = new Map();
   let totBrand = 0, totModel = 0, totCode = 0, dupBrand = 0, dupCode = 0, emptyCode = 0;
+  let dupIdentical = 0, dupVariant = 0;
 
   for (const b of DB.marche) {
     totBrand++;
@@ -110,26 +111,39 @@ if (blocking === 0) {
       ids.set(id, b.nome);
     }
     if (Array.isArray(b.modelli)) totModel += b.modelli.length;
-    const seen = new Map();
+    // Raggruppa per codice e distingue:
+    //  - IDENTICI  = stessi descrizione/causa/soluzione/gravita/fonte -> vero duplicato, va unito
+    //  - VARIANTI  = stesso codice ma contenuto diverso (altra gamma/manuale) -> legittimo, non toccare
+    const groups = new Map();
     let bIndex = 0;
     for (const cd of (Array.isArray(b.codici) ? b.codici : [])) {
       totCode++;
       bIndex++;
       const key = String(cd && cd.codice != null ? cd.codice : "").trim().toUpperCase();
       if (!key) { emptyCode++; continue; }
-      if (seen.has(key)) {
-        dupCode++;
-        if (dupCode <= 20) warn(`codice duplicato in "${b.nome}": ${key} (occorrenze #${seen.get(key)} e #${bIndex})`);
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push({ cd, i: bIndex });
+    }
+    for (const [key, list] of groups) {
+      if (list.length < 2) continue;
+      dupCode++;
+      const sig = (cd) => [cd.descrizione, cd.causa, cd.soluzione, cd.gravita, cd.fonte]
+        .map((v) => String(v == null ? "" : v).trim()).join("\u0001");
+      const isIdentical = list.every((x) => sig(x.cd) === sig(list[0].cd));
+      if (isIdentical) {
+        dupIdentical++;
+        if (dupIdentical <= 20) warn(`codice duplicato IDENTICO in "${b.nome}": ${key} (occorrenze #${list.map((x) => x.i).join(", #")}) -> unibile`);
       } else {
-        seen.set(key, bIndex);
+        dupVariant++;
       }
     }
   }
 
   console.log("");
   console.log(`Marche: ${totBrand} | Modelli: ${totModel} | Codici: ${totCode}`);
-  console.log(`Duplicati: marche ${dupBrand}, codici ${dupCode}, codici vuoti ${emptyCode}`);
+  console.log(`Duplicati: marche ${dupBrand}, codici ${dupCode} (identici ${dupIdentical}, varianti ${dupVariant}), codici vuoti ${emptyCode}`);
   if (emptyCode > 0) warn(`${emptyCode} codici con campo "codice" vuoto.`);
+  if (dupVariant > 0) console.log(`Nota: ${dupVariant} gruppi sono varianti legittime (stesso codice su gamme/manuali diversi): non vanno uniti.`);
 }
 
 console.log("");
