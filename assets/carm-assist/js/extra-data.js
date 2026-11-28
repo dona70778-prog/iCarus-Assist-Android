@@ -5575,7 +5575,476 @@ window.CARM_EXTRA.brands.push(...[
         {"codice":"60","descrizione":"Sensore ambiente 1 — cortocircuito/scollegato/difettoso","causa":"Sensore scollegato, spento o difettoso","soluzione":"Verificare sensore e cablaggio; sostituire se difettoso.","gravita":3,"modelli":[],"fonte":"https://instalpunt.com/en/error-codes/heat-pump/atlantic/60/"},
         {"codice":"83","descrizione":"Cortocircuito BSB (cablaggio sensore ambiente/pannello/comando)","causa":"Problema di cablaggio tra sensore ambiente, display e regolatore","soluzione":"Verificare cablaggio e contatti.","gravita":3,"modelli":[],"fonte":"https://instalpunt.com/en/error-codes/heat-pump/atlantic/83/"},
         {"codice":"86","descrizione":"Pressostato alta pressione / sensore di corrente — guasto","causa":"Pressostato o sensore di corrente difettoso","soluzione":"Verificare pressostato e sensore; sostituire se difettoso.","gravita":3,"modelli":[],"fonte":"https://instalpunt.com/en/error-codes/heat-pump/atlantic/86/"},
-        {"codice":"FU","descrizione":"Pressostato alta pressione in intervento (ricircolo aria esterna / circuito acqua bloccato)","causa":"Circuito acqua bloccato o ricircolo aria esterna","soluzione":"Verificare circolazione acqua e ripristinare il circuito.","gravita":3,"modelli":[],"fonte":"https://instalpunt.com/en/error-codes/heat-pump/atlantic/fu/"}],
+        {"codice":"FU","descrizione":"Pressostato alta pressione in intervento (ricircolo aria esterna / circuito acqua bloccato)","causa":"Circuito acqua bloccato o ricircolo aria esterna","soluzione":"Verificare circolazione acqua e ripristinare il circuito.","gravita":3,"modelli":[],"fonte":"https://instalpunt.com/en/error-codes/heat-pump/atlantic/fu/"},
+    {
+      "codice": "Or1",
+      "descrizione": "Override #1 - Incoming water temperature lower than 10 C in heating mode",
+      "causa": "Incoming water temperature lower than 10 C in heating mode.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "Or2",
+      "descrizione": "Override #2 - Main exchanger evaporator frost protection",
+      "causa": "Main exchanger evaporator frost protection.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "Or3",
+      "descrizione": "Override #3 - External heat source activation request",
+      "causa": "External heat source activation request.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "Or4",
+      "descrizione": "Override #4 - TA contact open",
+      "causa": "TA contact open.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "Or5",
+      "descrizione": "Override #5 - External unit capacity limit",
+      "causa": "External unit capacity limit.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "Or6",
+      "descrizione": "Override #6 - External unit defrosting cycle active",
+      "causa": "External unit defrosting cycle active.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "Or7",
+      "descrizione": "Override #7 - External unit DHW not available",
+      "causa": "External unit DHW not available.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "Or8",
+      "descrizione": "Override #8 - DHW flow switch intervention",
+      "causa": "DHW flow switch intervention.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "Or9",
+      "descrizione": "Override #9 - DHW evaporator exchanger frost protection",
+      "causa": "DHW evaporator exchanger frost protection.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "Or10",
+      "descrizione": "Override #10 - DHW compressor temperature protection",
+      "causa": "DHW compressor temperature protection.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "Or11",
+      "descrizione": "Override #11 - Main circulation pump maintenance",
+      "causa": "Main circulation pump maintenance.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "Or12",
+      "descrizione": "Override #12 - Water filter maintenance",
+      "causa": "Water filter maintenance.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "Or13",
+      "descrizione": "Override #13 - DHW circulation pump maintenance",
+      "causa": "DHW circulation pump maintenance.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A1",
+      "descrizione": "Inlet water sensor faulty",
+      "causa": "Inlet water sensor faulty.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A2",
+      "descrizione": "Outlet water sensor faulty",
+      "causa": "Outlet water sensor faulty.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A3",
+      "descrizione": "DHW storage tank temperature sensor faulty",
+      "causa": "DHW storage tank temperature sensor faulty.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A4",
+      "descrizione": "T4 outside air sensor faulty",
+      "causa": "T4 outside air sensor faulty.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A5",
+      "descrizione": "Main exchanger frost protection",
+      "causa": "Main exchanger frost protection.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A6",
+      "descrizione": "Main circuit flow switch alarm",
+      "causa": "Main circuit flow switch alarm.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A7",
+      "descrizione": "Communication error with the external unit",
+      "causa": "Communication error with the external unit.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A8",
+      "descrizione": "Anti-legionella cycle non completed",
+      "causa": "Anti-legionella cycle non completed.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A9",
+      "descrizione": "RS485 serial port communication error",
+      "causa": "RS485 serial port communication error.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A10",
+      "descrizione": "Overcurrent protection (external unit alarm)",
+      "causa": "Overcurrent protection (external unit alarm).",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A11",
+      "descrizione": "Power voltage protection (external unit alarm)",
+      "causa": "Power voltage protection (external unit alarm).",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A12",
+      "descrizione": "External unit phase sequence (external unit alarm)",
+      "causa": "External unit phase sequence (external unit alarm).",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A13",
+      "descrizione": "External unit temperature sensors faulty (external unit alarm)",
+      "causa": "External unit temperature sensors faulty (external unit alarm).",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A20",
+      "descrizione": "DHW circuit flow switch alarm",
+      "causa": "DHW circuit flow switch alarm.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A21",
+      "descrizione": "DHW evaporator frost protection",
+      "causa": "DHW evaporator frost protection.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A22",
+      "descrizione": "DHW compressor overheating",
+      "causa": "DHW compressor overheating.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A23",
+      "descrizione": "DHW compressor flow temperature sensor faulty",
+      "causa": "DHW compressor flow temperature sensor faulty.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A24",
+      "descrizione": "DHW condenser temperature sensor faulty",
+      "causa": "DHW condenser temperature sensor faulty.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A25",
+      "descrizione": "DHW evaporator temperature sensor faulty",
+      "causa": "DHW evaporator temperature sensor faulty.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A100",
+      "descrizione": "Internal unit electronic malfunction",
+      "causa": "Internal unit electronic malfunction.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A101",
+      "descrizione": "Internal unit electronic malfunction",
+      "causa": "Internal unit electronic malfunction.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A102",
+      "descrizione": "Internal unit electronic malfunction",
+      "causa": "Internal unit electronic malfunction.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },
+    {
+      "codice": "A105",
+      "descrizione": "Internal unit electronic malfunction",
+      "causa": "Internal unit electronic malfunction.",
+      "soluzione": "Consultare il manuale Olimpia Splendid Sherpa e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Sherpa Monobloc S2",
+        "Sherpa Tower S2",
+        "Sherpa SHW S3"
+      ],
+      "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
+    },,
+      ],
       "documents": []
     }
 ]);

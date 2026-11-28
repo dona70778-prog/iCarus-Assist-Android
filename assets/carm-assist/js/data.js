@@ -12578,6 +12578,9 @@ const BOSCH_THERM4000S_CODES = [
   // "nuovo" | "dati" | "modifica" | "correzione". La pagina #/aggiornamenti
   // del sito e dell'app le mostra automaticamente.
   const versioni = [
+    { build: "v3.4.111+111", data: "28/11/2026", titolo: "Nuovi codici errore heat pump: Olimpia Splendid Sherpa", voci: [
+      { tipo: "dati", testo: "Aggiunti 36 nuovi codici errore verificati da manuale ufficiale per Olimpia Splendid Sherpa (Or1-Or13, A1-A25, A100-A102, A105). Totale catalogo: 2408 codici." }
+    ]},
     { build: "v3.4.110+110", data: "28/11/2026", titolo: "Nuovi codici errore pompe di calore: Vaillant aroTHERM, Panasonic Aquarea, Mitsubishi Ecodan, Daikin Altherma", voci: [
       { tipo: "dati", testo: "Aggiunti 194 nuovi codici errore verificati da manuali ufficiali per 4 marche heat pump: Vaillant aroTHERM (+54), Panasonic Aquarea (+52), Mitsubishi Ecodan (+22), Daikin Altherma (+66). Totale catalogo: 2372 codici." }
     ]},
