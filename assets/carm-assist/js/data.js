@@ -3913,7 +3913,670 @@ const BOSCH_THERM4000S_CODES = [
         "Genus One Net 35"
       ],
       "fonte": "https://www.ariston.com/cms/s3downloader?sku=genus_one_net&locale=it-it&file=Manuale%20installazione%20e%20manutenzione%20GENUS%20ONE%20NET.pdf"
-    }
+    },
+    {
+      "codice": "102",
+      "descrizione": "Errore sensore pressione",
+      "causa": "Errore sensore pressione",
+      "soluzione": "Codice 102 - Reset (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "109",
+      "descrizione": "Alta Pressione Acqua",
+      "causa": "Alta Pressione Acqua",
+      "soluzione": "Codice 109 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "114",
+      "descrizione": "Temperatura esterna non disponibile",
+      "causa": "Temperatura esterna non disponibile",
+      "soluzione": "Codice 114 - controllare la sonda esterna o la temperatura internet (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "116",
+      "descrizione": "Termostato impianto pavimento aperto",
+      "causa": "Termostato impianto pavimento aperto",
+      "soluzione": "Codice 116 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "147",
+      "descrizione": "Pompa bloccata",
+      "causa": "Pompa bloccata",
+      "soluzione": "Codice 147 - Reset (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "148",
+      "descrizione": "Circolaz Insufficiente",
+      "causa": "Circolaz Insufficiente",
+      "soluzione": "Codice 148 - visibile con parametro 247 = 0 (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "149",
+      "descrizione": "Errore pompa generico",
+      "causa": "Errore pompa generico",
+      "soluzione": "Codice 149 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "151",
+      "descrizione": "Errore elettronica circolatore",
+      "causa": "Errore elettronica circolatore",
+      "soluzione": "Codice 151 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "162",
+      "descrizione": "Errore parametrizzazione caldaia",
+      "causa": "Errore parametrizzazione caldaia",
+      "soluzione": "Codice 162 - Segnalazione / Lista errori (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "163",
+      "descrizione": "Parametrizzazione caldaia KO",
+      "causa": "Parametrizzazione caldaia KO",
+      "soluzione": "Codice 163 - Lista errori (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "164",
+      "descrizione": "Param. caldaia OK - attesa sonde",
+      "causa": "Param. caldaia OK - attesa sonde",
+      "soluzione": "Codice 164 - Lista errori (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "165",
+      "descrizione": "Parametr. caldaia mancante",
+      "causa": "Parametr. caldaia mancante",
+      "soluzione": "Codice 165 - Lista errori (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "166",
+      "descrizione": "Parametr. caldaia consentita",
+      "causa": "Parametr. caldaia consentita",
+      "soluzione": "Codice 166 - Lista errori (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "167",
+      "descrizione": "Param. caldaia in attesa di reset",
+      "causa": "Param. caldaia in attesa di reset",
+      "soluzione": "Codice 167 - Lista errori (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "1P1",
+      "descrizione": "Segnalazione circolazione insufficiente",
+      "causa": "Segnalazione circolazione insufficiente",
+      "soluzione": "Codice 1P1 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "205",
+      "descrizione": "Sonda Ing San Difettosa (Kit solare optional)",
+      "causa": "Sonda Ing San Difettosa (Kit solare optional)",
+      "soluzione": "Codice 205 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "306",
+      "descrizione": "Errore scheda principale",
+      "causa": "Errore scheda principale",
+      "soluzione": "Codice 306 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "309",
+      "descrizione": "Errore rele' gas",
+      "causa": "Errore rele' gas",
+      "soluzione": "Codice 309 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "313",
+      "descrizione": "Tensione di alimentazione inferiore al valore limite dichiarato",
+      "causa": "Tensione di alimentazione inferiore al valore limite dichiarato",
+      "soluzione": "Codice 313 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "315",
+      "descrizione": "Errore comunicazione pompa",
+      "causa": "Errore comunicazione pompa",
+      "soluzione": "Codice 315 - Segnalazione (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "323",
+      "descrizione": "Errore di sistema scheda",
+      "causa": "Errore di sistema scheda",
+      "soluzione": "Codice 323 - Lista errori (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "3P9",
+      "descrizione": "Avviso Manutenzione chiama assistenza",
+      "causa": "Avviso Manutenzione chiama assistenza",
+      "soluzione": "Codice 3P9 - OK Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "411",
+      "descrizione": "Circuito aperto o cortocircuito sonda ambiente Zona 1",
+      "causa": "Circuito aperto o cortocircuito sonda ambiente Zona 1",
+      "soluzione": "Codice 411 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "412",
+      "descrizione": "Circuito aperto o cortocircuito sonda ambiente Zona 2",
+      "causa": "Circuito aperto o cortocircuito sonda ambiente Zona 2",
+      "soluzione": "Codice 412 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "413",
+      "descrizione": "Circuito aperto o cortocircuito sonda ambiente Zona 3",
+      "causa": "Circuito aperto o cortocircuito sonda ambiente Zona 3",
+      "soluzione": "Codice 413 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "503",
+      "descrizione": "Rilevamento fiamma con valvola gas chiusa",
+      "causa": "Rilevamento fiamma con valvola gas chiusa",
+      "soluzione": "Codice 503 - Reset (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "504",
+      "descrizione": "Distacco fiamma",
+      "causa": "Distacco fiamma",
+      "soluzione": "Codice 504 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "5P3",
+      "descrizione": "Distacco fiamma",
+      "causa": "Distacco fiamma",
+      "soluzione": "Codice 5P3 - Segnalazione / Lista errori (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "5P6",
+      "descrizione": "Accensione fallita",
+      "causa": "Accensione fallita",
+      "soluzione": "Codice 5P6 - Lista errori (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "701",
+      "descrizione": "Zone 1 send sensor defective",
+      "causa": "Zone 1 send sensor defective",
+      "soluzione": "Codice 701 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "702",
+      "descrizione": "Zone 2 send sensor defective",
+      "causa": "Zone 2 send sensor defective",
+      "soluzione": "Codice 702 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "703",
+      "descrizione": "Zone 3 send sensor defective",
+      "causa": "Zone 3 send sensor defective",
+      "soluzione": "Codice 703 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "711",
+      "descrizione": "Zone 1 return sensor defective",
+      "causa": "Zone 1 return sensor defective",
+      "soluzione": "Codice 711 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "712",
+      "descrizione": "Zone 2 return sensor defective",
+      "causa": "Zone 2 return sensor defective",
+      "soluzione": "Codice 712 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "713",
+      "descrizione": "Zone 3 return sensor defective",
+      "causa": "Zone 3 return sensor defective",
+      "soluzione": "Codice 713 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "722",
+      "descrizione": "Zone 2 overheating",
+      "causa": "Zone 2 overheating",
+      "soluzione": "Codice 722 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "723",
+      "descrizione": "Zone 3 overheating",
+      "causa": "Zone 3 overheating",
+      "soluzione": "Codice 723 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "750",
+      "descrizione": "All Heating Zones locked",
+      "causa": "All Heating Zones locked",
+      "soluzione": "Codice 750 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "7P0",
+      "descrizione": "pompa bloccata",
+      "causa": "pompa bloccata",
+      "soluzione": "Codice 7P0 - Segnalazione (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "7P1",
+      "descrizione": "Err. pompa: flusso insufficiente",
+      "causa": "Err. pompa: flusso insufficiente",
+      "soluzione": "Codice 7P1 - Segnalazione (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "801",
+      "descrizione": "Errore calibrazione",
+      "causa": "Errore calibrazione",
+      "soluzione": "Codice 801 - Lista errori (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "804",
+      "descrizione": "Richiesto disaccoppiatore bus",
+      "causa": "Richiesto disaccoppiatore bus",
+      "soluzione": "Codice 804 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "805",
+      "descrizione": "Errore calibrazione",
+      "causa": "Errore calibrazione",
+      "soluzione": "Codice 805 - Lista errori (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "875",
+      "descrizione": "Deviazione corrente ioniz.",
+      "causa": "Deviazione corrente ioniz.",
+      "soluzione": "Codice 875 - Reset / Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "876",
+      "descrizione": "Errore calibrazione",
+      "causa": "Errore calibrazione",
+      "soluzione": "Codice 876 - Display (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "877",
+      "descrizione": "Err. attuatori caldaia",
+      "causa": "Err. attuatori caldaia",
+      "soluzione": "Codice 877 - Reset (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 3,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "8P1",
+      "descrizione": "Deviazione corrente ioniz.",
+      "causa": "Deviazione corrente ioniz.",
+      "soluzione": "Codice 8P1 - Segnalazione (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "8P2",
+      "descrizione": "Prova compensazione incompleta",
+      "causa": "Prova compensazione incompleta",
+      "soluzione": "Codice 8P2 - Segnalazione (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "8P7",
+      "descrizione": "Logica calibrazione comfort",
+      "causa": "Logica calibrazione comfort",
+      "soluzione": "Codice 8P7 - Lista errori (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "8P8",
+      "descrizione": "Logica calibrazione comfort",
+      "causa": "Logica calibrazione comfort",
+      "soluzione": "Codice 8P8 - Lista errori (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
+    {
+      "codice": "8P9",
+      "descrizione": "Logica calibrazione comfort",
+      "causa": "Logica calibrazione comfort",
+      "soluzione": "Codice 8P9 - Lista errori (vedi tabella riepilogativa codici errori, pag. 28 del libretto installatore).",
+      "gravita": 2,
+      "modelli": [
+        "Genus One+ NET 24",
+        "Genus One+ NET 30",
+        "Genus One+ NET 35"
+      ],
+      "fonte": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/genus-one-net-it/libretto-installatore-genus-one-2b-net.pdf"
+    },
   ],
   "Chaffoteaux": [
     {
@@ -4731,7 +5394,157 @@ const BOSCH_THERM4000S_CODES = [
         "ecoTEC plus VMW IT 346/5-5 P"
       ],
       "fonte": "https://supporto.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/murali-condensing-4/istruzioni-installazione-ecotec-plus-2020-1752517.pdf"
-    }
+    },
+    {
+      "codice": "F.11",
+      "descrizione": "Cortocircuito sonda di ritorno",
+      "causa": "Sonda della temperatura di ritorno difettosa o in cortocircuito; connettore, cablaggio o mantello in corto.",
+      "soluzione": "Controllare connettore NTC, cablaggio, cavi/mantello, scheda elettronica e sonda di ritorno; sostituire la sonda se difettosa.",
+      "gravita": 2,
+      "modelli": [
+        "ecoTEC plus VMW IT 256/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 P",
+        "ecoTEC plus VMW IT 346/5-5 H",
+        "ecoTEC plus VMW IT 346/5-5 P"
+      ],
+      "fonte": "https://supporto.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/murali-condensing-4/istruzioni-installazione-ecotec-plus-2020-1752517.pdf"
+    },
+    {
+      "codice": "F.12",
+      "descrizione": "Cortocircuito sensore acqua calda sanitaria",
+      "causa": "Sonda della temperatura dell'acqua calda sanitaria difettosa o in cortocircuito; connettore o cablaggio in corto.",
+      "soluzione": "Controllare connettore e cablaggio della sonda ACS; sostituire la sonda se in corto.",
+      "gravita": 2,
+      "modelli": [
+        "ecoTEC plus VMW IT 256/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 P",
+        "ecoTEC plus VMW IT 346/5-5 H",
+        "ecoTEC plus VMW IT 346/5-5 P"
+      ],
+      "fonte": "https://supporto.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/murali-condensing-4/istruzioni-installazione-ecotec-plus-2020-1752517.pdf"
+    },
+    {
+      "codice": "F.13",
+      "descrizione": "Cortocircuito sensore accumulo",
+      "causa": "Sonda dell'accumulo (serbatoio ACS) difettosa o in cortocircuito; connettore o cablaggio in corto.",
+      "soluzione": "Controllare connettore e cablaggio della sonda di accumulo; sostituire la sonda se in corto.",
+      "gravita": 2,
+      "modelli": [
+        "ecoTEC plus VMW IT 256/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 P",
+        "ecoTEC plus VMW IT 346/5-5 H",
+        "ecoTEC plus VMW IT 346/5-5 P"
+      ],
+      "fonte": "https://supporto.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/murali-condensing-4/istruzioni-installazione-ecotec-plus-2020-1752517.pdf"
+    },
+    {
+      "codice": "F.35",
+      "descrizione": "Guasto aria nel circuito o condotto fumi ostruito",
+      "causa": "Condotto fumi ostruito, scarico condensa ostruito o presenza d'aria nel circuito.",
+      "soluzione": "Controllare condotto fumi, scarico condensa e presenza d'aria; attivare programma di spurgo P.0.",
+      "gravita": 3,
+      "modelli": [
+        "ecoTEC plus VMW IT 256/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 P",
+        "ecoTEC plus VMW IT 346/5-5 H",
+        "ecoTEC plus VMW IT 346/5-5 P"
+      ],
+      "fonte": "https://supporto.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/murali-condensing-4/istruzioni-installazione-ecotec-plus-2020-1752517.pdf"
+    },
+    {
+      "codice": "F.52",
+      "descrizione": "Guasto sensore di flusso massa",
+      "causa": "Sensore di flusso massa non collegato o difettoso; connettore o cablaggio interrotti.",
+      "soluzione": "Controllare connettore, cablaggio e sensore di flusso massa; sostituire il sensore se difettoso.",
+      "gravita": 2,
+      "modelli": [
+        "ecoTEC plus VMW IT 256/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 P",
+        "ecoTEC plus VMW IT 346/5-5 H",
+        "ecoTEC plus VMW IT 346/5-5 P"
+      ],
+      "fonte": "https://supporto.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/murali-condensing-4/istruzioni-installazione-ecotec-plus-2020-1752517.pdf"
+    },
+    {
+      "codice": "F.53",
+      "descrizione": "Guasto regolazione combustione",
+      "causa": "Sistema di regolazione combustione non funzionante; pressione gas o codifica resistora errati.",
+      "soluzione": "Verificare pressione gas, codifica resistora (metano/GPL) e sistema di regolazione combustione.",
+      "gravita": 3,
+      "modelli": [
+        "ecoTEC plus VMW IT 256/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 P",
+        "ecoTEC plus VMW IT 346/5-5 H",
+        "ecoTEC plus VMW IT 346/5-5 P"
+      ],
+      "fonte": "https://supporto.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/murali-condensing-4/istruzioni-installazione-ecotec-plus-2020-1752517.pdf"
+    },
+    {
+      "codice": "F.62",
+      "descrizione": "Spegnimento fiamma rilevato con ritardo",
+      "causa": "Valvola gas o PCB difettosa; il rilevamento dello spegnimento fiamma avviene con ritardo.",
+      "soluzione": "Controllare valvola gas, cablaggio e PCB; resettare l'errore dopo la verifica.",
+      "gravita": 3,
+      "modelli": [
+        "ecoTEC plus VMW IT 256/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 P",
+        "ecoTEC plus VMW IT 346/5-5 H",
+        "ecoTEC plus VMW IT 346/5-5 P"
+      ],
+      "fonte": "https://supporto.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/murali-condensing-4/istruzioni-installazione-ecotec-plus-2020-1752517.pdf"
+    },
+    {
+      "codice": "F.70",
+      "descrizione": "Dispositivo specifico (DSN) errato, mancante o non conforme",
+      "causa": "Dispositivo specifico (DSN) non impostato o errato; cablaggio o connettore difettoso.",
+      "soluzione": "Verificare e reimpostare il dispositivo specifico (DSN); controllare cablaggio e connettori.",
+      "gravita": 2,
+      "modelli": [
+        "ecoTEC plus VMW IT 256/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 P",
+        "ecoTEC plus VMW IT 346/5-5 H",
+        "ecoTEC plus VMW IT 346/5-5 P"
+      ],
+      "fonte": "https://supporto.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/murali-condensing-4/istruzioni-installazione-ecotec-plus-2020-1752517.pdf"
+    },
+    {
+      "codice": "F.72",
+      "descrizione": "Differenza temperatura mandata/ritorno non plausibile",
+      "causa": "Sonde di mandata e ritorno scambiate o montate male; differenza di temperatura non plausibile.",
+      "soluzione": "Verificare montaggio e collegamento delle sonde di mandata e ritorno; invertirle se scambiate.",
+      "gravita": 3,
+      "modelli": [
+        "ecoTEC plus VMW IT 256/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 P",
+        "ecoTEC plus VMW IT 346/5-5 H",
+        "ecoTEC plus VMW IT 346/5-5 P"
+      ],
+      "fonte": "https://supporto.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/murali-condensing-4/istruzioni-installazione-ecotec-plus-2020-1752517.pdf"
+    },
+    {
+      "codice": "F.88",
+      "descrizione": "Interruzione connessione elettrica valvola gas",
+      "causa": "Connettore o alloggiamento della valvola gas difettosi; cablaggio o contatto difettoso.",
+      "soluzione": "Controllare cablaggio, connettori e alloggiamento della valvola gas; sostituire la valvola se necessario.",
+      "gravita": 3,
+      "modelli": [
+        "ecoTEC plus VMW IT 256/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 P",
+        "ecoTEC plus VMW IT 346/5-5 H",
+        "ecoTEC plus VMW IT 346/5-5 P"
+      ],
+      "fonte": "https://supporto.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/murali-condensing-4/istruzioni-installazione-ecotec-plus-2020-1752517.pdf"
+    },
   ],
   "Hermann Saunier Duval": [
     {
@@ -5196,7 +6009,117 @@ const BOSCH_THERM4000S_CODES = [
       "gravita": 1,
       "modelli": [],
       "fonte": "https://www.westen.hu/wp-content/uploads/2021/09/13-710729002-Quasar-D-it-en-es-ru-hu-ro-el.pdf"
-    }
+    },
+    {
+      "codice": "E10",
+      "descrizione": "Sensore sonda esterna guasto",
+      "causa": "Sonda esterna guasta o fuori range.",
+      "soluzione": "Chiamare il centro di assistenza tecnica autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Star Condens 24"
+      ],
+      "fonte": "https://www.westen.hu/wp-content/uploads/2021/09/3-710363801-Star-condens-ed.4-05-13.pdf"
+    },
+    {
+      "codice": "E20",
+      "descrizione": "Sensore NTC di mandata guasto",
+      "causa": "Sonda NTC di mandata guasta o fuori range.",
+      "soluzione": "Chiamare il centro di assistenza tecnica autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Star Condens 24"
+      ],
+      "fonte": "https://www.westen.hu/wp-content/uploads/2021/09/3-710363801-Star-condens-ed.4-05-13.pdf"
+    },
+    {
+      "codice": "E28",
+      "descrizione": "Sensore NTC fumi guasto",
+      "causa": "Sonda NTC fumi guasta o fuori range.",
+      "soluzione": "Chiamare il centro di assistenza tecnica autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Star Condens 24"
+      ],
+      "fonte": "https://www.westen.hu/wp-content/uploads/2021/09/3-710363801-Star-condens-ed.4-05-13.pdf"
+    },
+    {
+      "codice": "E50",
+      "descrizione": "Sensore NTC sanitario guasto",
+      "causa": "Sonda NTC sanitario guasta o fuori range.",
+      "soluzione": "Chiamare il centro di assistenza tecnica autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Star Condens 24"
+      ],
+      "fonte": "https://www.westen.hu/wp-content/uploads/2021/09/3-710363801-Star-condens-ed.4-05-13.pdf"
+    },
+    {
+      "codice": "E125",
+      "descrizione": "Intervento di sicurezza per mancanza di circolazione acqua o presenza aria nell'impianto",
+      "causa": "Mancanza di circolazione acqua o presenza aria nell'impianto.",
+      "soluzione": "Posizionare per almeno 1 secondo il selettore su R. Se l'anomalia persiste chiamare il centro di assistenza tecnica autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Star Condens 24"
+      ],
+      "fonte": "https://www.westen.hu/wp-content/uploads/2021/09/3-710363801-Star-condens-ed.4-05-13.pdf"
+    },
+    {
+      "codice": "E130",
+      "descrizione": "Intervento NTC fumi per sovratemperatura",
+      "causa": "Sovratemperatura della sonda NTC fumi.",
+      "soluzione": "Posizionare per almeno 1 secondo il selettore su R. Se l'anomalia persiste chiamare il centro di assistenza tecnica autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Star Condens 24"
+      ],
+      "fonte": "https://www.westen.hu/wp-content/uploads/2021/09/3-710363801-Star-condens-ed.4-05-13.pdf"
+    },
+    {
+      "codice": "E131",
+      "descrizione": "Tolta alimentazione elettrica a seguito di anomalia E125 o E130",
+      "causa": "Intervento ripetuto dei dispositivi di sicurezza E125/E130.",
+      "soluzione": "Posizionare per almeno 1 secondo il selettore su R. In caso di intervento ripetuto contattare il centro di assistenza tecnica autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Star Condens 24"
+      ],
+      "fonte": "https://www.westen.hu/wp-content/uploads/2021/09/3-710363801-Star-condens-ed.4-05-13.pdf"
+    },
+    {
+      "codice": "E133",
+      "descrizione": "Mancanza gas",
+      "causa": "Assenza di gas o pressione gas insufficiente.",
+      "soluzione": "Posizionare per almeno 1 secondo il selettore su R. Se l'anomalia persiste chiamare il centro di assistenza tecnica autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Star Condens 24"
+      ],
+      "fonte": "https://www.westen.hu/wp-content/uploads/2021/09/3-710363801-Star-condens-ed.4-05-13.pdf"
+    },
+    {
+      "codice": "E151",
+      "descrizione": "Errore interno scheda di caldaia",
+      "causa": "Errore interno della scheda elettronica della caldaia.",
+      "soluzione": "Chiamare il centro di assistenza tecnica autorizzato. Verificare il posizionamento degli elettrodi di accensione.",
+      "gravita": 3,
+      "modelli": [
+        "Star Condens 24"
+      ],
+      "fonte": "https://www.westen.hu/wp-content/uploads/2021/09/3-710363801-Star-condens-ed.4-05-13.pdf"
+    },
+    {
+      "codice": "E193",
+      "descrizione": "Presenza d'aria nel circuito",
+      "causa": "Presenza d'aria nel circuito di riscaldamento.",
+      "soluzione": "La segnalazione di anomalia e' temporanea. Il ripristino e' automatico.",
+      "gravita": 2,
+      "modelli": [
+        "Star Condens 24"
+      ],
+      "fonte": "https://www.westen.hu/wp-content/uploads/2021/09/3-710363801-Star-condens-ed.4-05-13.pdf"
+    },
   ],
   "Immergas": [
     {
@@ -5378,7 +6301,535 @@ const BOSCH_THERM4000S_CODES = [
         "Victrix Tera 28"
       ],
       "fonte": "https://www.immergas.com/media/Prodotto/63f6441e1638a283b25589a7/Victrix-Tera-24-28%20V2.pdf"
-    }
+    },
+    {
+      "codice": "01",
+      "descrizione": "Blocco mancata accensione",
+      "causa": "L'apparecchio in caso di richiesta di riscaldamento o produzione ACS non si accende entro il tempo prestabilito; dopo prolungata inattivita' puo' essere necessario intervenire per eliminare il blocco.",
+      "soluzione": "Premere il pulsante di Reset (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "02",
+      "descrizione": "Blocco termostato di sicurezza (sovratemperatura)",
+      "causa": "Durante il normale regime di funzionamento per un'anomalia si verifica un eccessivo surriscaldamento interno; l'apparecchio va in blocco.",
+      "soluzione": "Premere il pulsante di Reset (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "03",
+      "descrizione": "Blocco termostato fumi",
+      "causa": "Durante il normale regime di funzionamento per un'anomalia si verifica un eccessivo surriscaldamento dei fumi; l'apparecchio va in blocco.",
+      "soluzione": "Premere il pulsante di Reset (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "04",
+      "descrizione": "Blocco resistenza contatti/Hardware scheda danneggiato",
+      "causa": "La scheda elettronica rileva un'anomalia sull'alimentazione della valvola gas; verificare il collegamento. Se l'anomalia non e' relativa alla valvola gas, sostituire la scheda elettronica.",
+      "soluzione": "Premere il pulsante di Reset (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "05",
+      "descrizione": "Anomalia sonda mandata",
+      "causa": "La scheda rileva un'anomalia sulla sonda NTC mandata. L'apparecchio non parte.",
+      "soluzione": "Controllare cablaggio e sonda NTC mandata; sostituire la sonda se guasta (1).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "06",
+      "descrizione": "Anomalia sonda sanitario",
+      "causa": "La scheda rileva un'anomalia sulla sonda NTC sanitario; inibita la funzione antigelo. L'apparecchio continua a produrre ACS con prestazioni non ottimali.",
+      "soluzione": "Controllare cablaggio e sonda NTC sanitario; sostituire la sonda se guasta (1).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "08",
+      "descrizione": "N. massimo di reset",
+      "causa": "Numero di reset disponibili gia' eseguiti (max 5 consecutivi; poi inibito per almeno un'ora).",
+      "soluzione": "Togliere e riapplicare l'alimentazione per riacquistare i 5 tentativi (1).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "10",
+      "descrizione": "Pressione impianto insufficiente",
+      "causa": "Non viene rilevata una pressione dell'acqua nel circuito di riscaldamento sufficiente (1-1,2 bar).",
+      "soluzione": "Verificare sul manometro che la pressione sia compresa tra 1 e 1,2 bar e ripristinare la corretta pressione.",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "16",
+      "descrizione": "Anomalia ventilatore",
+      "causa": "Il ventilatore ha un guasto meccanico o elettronico.",
+      "soluzione": "Premere il pulsante di Reset (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "20",
+      "descrizione": "Blocco fiamma parassita",
+      "causa": "Dispersione nel circuito di rilevazione o anomalia nel controllo fiamma.",
+      "soluzione": "Premere il pulsante di Reset (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "23",
+      "descrizione": "Anomalia sonda ritorno",
+      "causa": "La scheda rileva un'anomalia sulla sonda NTC di ritorno.",
+      "soluzione": "Premere il pulsante di Reset (1).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "24",
+      "descrizione": "Anomalia pulsantiera",
+      "causa": "La scheda rileva un'anomalia sulla pulsantiera. In caso di ripristino delle condizioni normali l'apparecchio riparte senza reset.",
+      "soluzione": "Ripristinare le condizioni normali; l'apparecchio riparte senza reset (1).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "27",
+      "descrizione": "Circolazione insufficiente",
+      "causa": "Surriscaldamento del modulo idronico per scarsa circolazione (circolatore bloccato, flussimetro danneggiato).",
+      "soluzione": "Controllare circolazione impianto e flussimetro; premere Reset (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "29",
+      "descrizione": "Anomalia sonda fumi",
+      "causa": "La scheda rileva un'anomalia sulla sonda fumi. L'apparecchio non parte.",
+      "soluzione": "Controllare cablaggio e sonda fumi (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "31",
+      "descrizione": "Perdita comunicazione col comando remoto",
+      "causa": "Collegamento a controllo remoto non compatibile o caduta di comunicazione tra caldaia e comando remoto.",
+      "soluzione": "Togliere e ridare tensione; se non rilevato il comando remoto passa a funzionamento locale (1).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "36",
+      "descrizione": "Caduta comunicazione IMG Bus",
+      "causa": "Anomalia sulla centralina, sulla scheda a zone o sull'IMG Bus; si interrompe la comunicazione tra i componenti.",
+      "soluzione": "L'apparecchio non soddisfa le richieste di riscaldamento (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "37",
+      "descrizione": "Basso valore tensione alimentazione",
+      "causa": "La tensione di alimentazione e' inferiore ai limiti consentiti.",
+      "soluzione": "In caso di ripristino delle condizioni normali l'apparecchio riparte senza reset (1).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "38",
+      "descrizione": "Perdita segnale di fiamma",
+      "causa": "L'apparecchio acceso correttamente subisce uno spegnimento inaspettato della fiamma; viene eseguito un nuovo tentativo di riaccensione.",
+      "soluzione": "In caso di ripristino delle condizioni normali l'apparecchio riparte senza reset (1)(2).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "43",
+      "descrizione": "Blocco per perdita segnale di fiamma",
+      "causa": "Si presenta per piu' volte consecutive l'errore 'Perdita segnale di fiamma (38)'.",
+      "soluzione": "Premere Reset; l'apparecchio prima di ripartire effettua un ciclo di postventilazione (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "44",
+      "descrizione": "Blocco per superamento accumulo tempo massimo aperture ravvicinate valvola gas",
+      "causa": "La valvola gas rimane aperta per un tempo superiore a quello previsto senza che l'apparecchio si accenda.",
+      "soluzione": "Premere il pulsante di Reset (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "45",
+      "descrizione": "Delta T elevato",
+      "causa": "Innalzamento improvviso e non previsto del delta T tra sonda mandata e sonda ritorno impianto.",
+      "soluzione": "Verificare circolazione, configurazione circolatore e funzionamento sonda ritorno (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "47",
+      "descrizione": "Limitazione potenza bruciatore",
+      "causa": "Rilevata elevata temperatura fumi; l'apparecchio riduce la potenza erogata.",
+      "soluzione": "In caso di ripristino delle condizioni normali l'apparecchio riparte (1).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "51",
+      "descrizione": "Caduta comunicazione RF verso CAR v2 RF",
+      "causa": "Caduta di comunicazione tra caldaia e CAR Wireless.",
+      "soluzione": "Verificare funzionamento CAR Wireless e carica batterie (1).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "59",
+      "descrizione": "Anomalia frequenza rete di alimentazione elettrica",
+      "causa": "La scheda rileva una frequenza sull'alimentazione di rete anomala. L'apparecchio non parte.",
+      "soluzione": "Verificare la rete elettrica (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "60",
+      "descrizione": "Anomalia circolatore bloccato",
+      "causa": "Il circolatore risulta fermo per girante bloccata o guasto elettrico.",
+      "soluzione": "Effettuare lo sblocco del circolatore; in caso di ripristino l'apparecchio riparte senza reset (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "61",
+      "descrizione": "Anomalia presenza aria nel circolatore",
+      "causa": "Viene rilevata aria all'interno del circolatore.",
+      "soluzione": "Effettuare lo sfiato del circolatore e del circuito di riscaldamento; riparte senza reset (1).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "62",
+      "descrizione": "Richiesta taratura completa",
+      "causa": "Assenza di taratura della scheda elettronica (sostituzione scheda o variazione parametri aria/gas). L'apparecchio non parte.",
+      "soluzione": "Eseguire la taratura completa (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "69",
+      "descrizione": "Allarme ricircolo clappe danneggiata",
+      "causa": "Tramite sonda fumi viene rilevato un possibile ricircolo fumi (installazione C10) per clappe esterna danneggiata. Anomalia non bloccante.",
+      "soluzione": "Verificare la clappe esterna (1)(2).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "70",
+      "descrizione": "Scambio sonda mandata/ritorno",
+      "causa": "Errore nel collegamento del cablaggio; viene rilevato l'errore.",
+      "soluzione": "Premere il pulsante di Reset (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "72",
+      "descrizione": "Richiesta taratura veloce",
+      "causa": "Modifica di alcuni parametri per cui si rende necessaria la taratura veloce. L'apparecchio non parte.",
+      "soluzione": "Eseguire la taratura veloce (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "76",
+      "descrizione": "Deriva temperature sonde mandata e/o ritorno",
+      "causa": "Malfunzionamento di una o entrambe le sonde di mandata e ritorno impianto. La caldaia non parte.",
+      "soluzione": "Verificare le sonde (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "77",
+      "descrizione": "Anomalia su controllo combustione",
+      "causa": "Corrente fuori range sulla valvola gas. L'apparecchio non parte.",
+      "soluzione": "Verificare la valvola gas (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "78",
+      "descrizione": "Anomalia su controllo combustione",
+      "causa": "Corrente elevata sulla valvola gas. L'apparecchio non parte.",
+      "soluzione": "Verificare la valvola gas (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "79",
+      "descrizione": "Anomalia su controllo combustione",
+      "causa": "Corrente ridotta sulla valvola gas. L'apparecchio non parte.",
+      "soluzione": "Verificare la valvola gas (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "80",
+      "descrizione": "Blocco problema driver valvola gas",
+      "causa": "Malfunzionamento della scheda elettronica che controlla la valvola.",
+      "soluzione": "Premere il pulsante di Reset (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "84",
+      "descrizione": "Anomalia combustione (Riduzione potenza in corso)",
+      "causa": "Bassa pressione di alimentazione sulla rete gas; viene limitata la potenza dell'apparecchio.",
+      "soluzione": "In caso di ripristino delle condizioni normali l'apparecchio riparte (1)(2).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "87",
+      "descrizione": "Blocco controllo valvola gas",
+      "causa": "Malfunzionamento di uno dei componenti che controllano la valvola gas. L'apparecchio non parte.",
+      "soluzione": "Verificare la valvola gas (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "88",
+      "descrizione": "Blocco controllo valvola gas",
+      "causa": "Malfunzionamento di uno dei componenti che controllano la valvola gas. L'apparecchio non parte.",
+      "soluzione": "Verificare la valvola gas (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "89",
+      "descrizione": "Segnale di combustione instabile",
+      "causa": "Fiamma instabile per ricircolo fumi, vento, pressione gas instabile o malfunzionamento del sistema. L'apparecchio continua a funzionare.",
+      "soluzione": "Verificare installazione e condizioni (1)(2).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "90",
+      "descrizione": "Segnale di combustione fuori limite",
+      "causa": "Segnale di combustione fuori dal range di regolazione per tempo prolungato. L'apparecchio continua a funzionare.",
+      "soluzione": "Verificare regolazione (1)(2).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "91",
+      "descrizione": "Blocco accensione non corretta",
+      "causa": "La scheda ha esaurito tutte le azioni per ottenere un'ottimale accensione del bruciatore.",
+      "soluzione": "Premere il pulsante di Reset (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "92",
+      "descrizione": "Limite correzione giri ventilatore",
+      "causa": "Il sistema ha esaurito tutte le correzioni possibili del numero di giri del ventilatore. L'apparecchio continua a funzionare.",
+      "soluzione": "Verificare ventilatore (1)(2).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "93",
+      "descrizione": "Segnale di combustione fuori limite",
+      "causa": "Segnale di combustione fuori dal range di regolazione per tempo limitato. L'apparecchio continua a funzionare.",
+      "soluzione": "Verificare regolazione (1)(2).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "94",
+      "descrizione": "Anomalia combustione",
+      "causa": "Problema sul controllo combustione (bassa pressione gas, ricircolo fumi, valvola gas o scheda difettosa).",
+      "soluzione": "In caso di ripristino delle condizioni normali l'apparecchio riparte (1)(2).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "95",
+      "descrizione": "Segnale di combustione discontinuo",
+      "causa": "Il sistema rileva una discontinuita' nel segnale di combustione. L'apparecchio continua a funzionare.",
+      "soluzione": "Verificare segnale (1)(2).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "96",
+      "descrizione": "Fumisteria ostruita",
+      "causa": "Viene rilevata un'ostruzione nel sistema fumario.",
+      "soluzione": "In caso di ripristino delle condizioni normali l'apparecchio riparte (1).",
+      "gravita": 2,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "98",
+      "descrizione": "Blocco n. massimo errori software",
+      "causa": "Viene raggiunto il numero massimo di errori software ammessi.",
+      "soluzione": "Premere il pulsante di Reset (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
+    {
+      "codice": "99",
+      "descrizione": "Blocco generico",
+      "causa": "Viene rilevata un'anomalia in caldaia.",
+      "soluzione": "Premere il pulsante di Reset (1).",
+      "gravita": 3,
+      "modelli": [
+        "Victrix Omnia V2"
+      ],
+      "fonte": "https://www.immergas.com/media/Prodotto/6798dfea1ed121567392ad16/LI%201.052719.pdf"
+    },
   ],
   "Ferroli": [
     {
@@ -5560,7 +7011,513 @@ const BOSCH_THERM4000S_CODES = [
         "Bluehelix Tech RRT 24 +"
       ],
       "fonte": "https://ferroli.lv/download/BLUEHELIX%20TECH%20RRT%2024.pdf"
-    }
+    },
+{
+      "codice": "A01",
+      "descrizione": "Mancata accensione del bruciatore",
+      "causa": "Mancanza di gas; anomalia elettrodo di rivelazione/accensione; pressione gas di rete insufficiente; sifone ostruito; condotti aria/fumi ostruiti; errata taratura; scheda elettronica difettosa; valvola gas difettosa.",
+      "soluzione": "Controllare afflusso gas ed eliminare aria dalle tubazioni; controllare cablaggio e posizione elettrodo, sostituire se incrostato; verificare pressione gas di rete; verificare/pulire sifone; liberare ostruzioni da camino, condotti fumi, ingresso aria e terminali; effettuare Calibrazione AUTO SETUP; sostituire scheda elettronica se difettosa; verificare/sostituire valvola gas.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A02",
+      "descrizione": "Segnale fiamma presente con bruciatore spento",
+      "causa": "Anomalia elettrodo; elettrodo o cavo di accensione a massa; sifone ostruito; anomalia scheda.",
+      "soluzione": "Verificare cablaggio e integrita' dell'elettrodo di ionizzazione; verificare/pulire sifone; verificare o sostituire la scheda elettronica.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A06",
+      "descrizione": "Mancanza fiamma dopo fase di accensione",
+      "causa": "Anomalia elettrodo di rivelazione/accensione; fiamma instabile; sifone ostruito; condotti aria/fumi ostruiti; errata taratura.",
+      "soluzione": "Controllare posizione elettrodo, liberare incrostazioni, effettuare Calibrazione AUTO SETUP, eventualmente sostituire elettrodo; controllare bruciatore; verificare/pulire sifone; liberare ostruzioni da camino, condotti fumi, ingresso aria e terminali; verificare parametri combustione (CO, CO2) ed effettuare Calibrazione AUTO SETUP.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A07",
+      "descrizione": "Temperatura fumi oltre limite",
+      "causa": "La sonda fumi rileva una temperatura eccessiva.",
+      "soluzione": "Controllare lo scambiatore; verificare la sonda fumi; verificare parametro materiale camino.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A08",
+      "descrizione": "Intervento protezione sovratemperatura",
+      "causa": "Sensori di mandata o ritorno non correttamente posizionati o danneggiati; mancanza di circolazione d'acqua nell'impianto; presenza aria nell'impianto.",
+      "soluzione": "Controllare posizionamento e funzionamento dei sensori, eventualmente sostituirli; verificare circolatore; sfiatare l'impianto.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A09",
+      "descrizione": "Rapido aumento temperatura di mandata",
+      "causa": "Mancanza/scarsa circolazione d'acqua nell'impianto; scambiatore o impianto ostruito.",
+      "soluzione": "Verificare circolatore e impianto di riscaldamento; sfiatare l'impianto; verificare scambiatore ed impianto.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F05",
+      "descrizione": "Anomalia ventilatore",
+      "causa": "Ventilatore non alimentato; segnale tachimetrico interrotto; ventilatore danneggiato.",
+      "soluzione": "Verificare cablaggio del ventilatore; sostituire il ventilatore se danneggiato.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A11",
+      "descrizione": "Connessione valvola gas",
+      "causa": "Connettore della valvola gas non inserito; connessione elettrica tra centralina e valvola gas interrotta; valvola gas danneggiata.",
+      "soluzione": "Inserire il connettore; verificare cablaggio ed eventualmente sostituire la scheda elettronica; verificare ed eventualmente sostituire la valvola gas.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F10",
+      "descrizione": "Anomalia sensore di mandata",
+      "causa": "Cablaggio in corto circuito o interrotto; sensore danneggiato.",
+      "soluzione": "Verificare il cablaggio; sostituire il sensore se danneggiato.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F11",
+      "descrizione": "Anomalia sensore di ritorno",
+      "causa": "Cablaggio in corto circuito o interrotto; sensore danneggiato.",
+      "soluzione": "Verificare il cablaggio; sostituire il sensore se danneggiato.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F12",
+      "descrizione": "Anomalia sensore sanitario",
+      "causa": "Cablaggio in corto circuito o interrotto; sensore danneggiato.",
+      "soluzione": "Verificare il cablaggio; sostituire il sensore se danneggiato.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F13",
+      "descrizione": "Anomalia sensore fumi",
+      "causa": "Cablaggio in corto circuito o interrotto; sensore danneggiato.",
+      "soluzione": "Verificare il cablaggio; sostituire il sensore se danneggiato.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A14",
+      "descrizione": "Intervento sicurezza condotto evacuazione fumi",
+      "causa": "Anomalia A07 generata 3 volte nelle ultime 24 ore.",
+      "soluzione": "Vedi anomalia A07.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F15",
+      "descrizione": "Temperatura fumi elevata (potenza ridotta al 50%)",
+      "causa": "La sonda fumi rileva una temperatura elevata.",
+      "soluzione": "Controllare lo scambiatore; verificare la sonda fumi; verificare parametro materiale camino.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F18",
+      "descrizione": "Problema regolazione combustione",
+      "causa": "Problema regolazione combustione (ricircoli, condotti ostruiti, intasamento scambiatore/sifone, parametri combustione, pressione gas).",
+      "soluzione": "Verificare ricircoli; controllare tipologia scarico (scarico specifico antivento); verificare posizione/stato elettrodo e cavo; verificare ostruzione condotti fumi; verificare intasamento scambiatore e sifone; verificare parametri combustione; eseguire calibrazione completa; verificare pressione gas in ingresso (statica e dinamica). Se persiste, sostituire scheda elettronica o valvola gas.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F19",
+      "descrizione": "Anomalia parametri scheda",
+      "causa": "Errata impostazione parametro scheda.",
+      "soluzione": "Verificare ed eventualmente impostare il parametro b15 a 3.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F20",
+      "descrizione": "Anomalia Pressione (b04=1)",
+      "causa": "Pressione impianto leggermente bassa.",
+      "soluzione": "Caricare leggermente l'impianto fino a 1-1,5 bar.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F21",
+      "descrizione": "Anomalia Pressione (b04=1)",
+      "causa": "Pressione impianto leggermente alta.",
+      "soluzione": "Scaricare parzialmente l'impianto fino a 1-1,5 bar; controllare vaso di espansione.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A23",
+      "descrizione": "Ripristino pressione impianto per oltre 4 minuti (b07=2)",
+      "causa": "Perdite nel circuito idraulico.",
+      "soluzione": "Identificare la perdita e ripristinare la tenuta.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A24",
+      "descrizione": "Piu' di 3 caricamenti impianto in 24h (b07=2)",
+      "causa": "Perdite nel circuito idraulico.",
+      "soluzione": "Identificare la perdita e ripristinare la tenuta.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A26",
+      "descrizione": "Intervento anomalia F40 per piu' di 3 volte in 24 ore (b04=1)",
+      "causa": "Pressione acqua impianto troppo alta; vaso di espansione scarico o danneggiato.",
+      "soluzione": "Scaricare parzialmente l'impianto fino a 1-1,5 bar; caricare o sostituire il vaso di espansione.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F34",
+      "descrizione": "Tensione di alimentazione inferiore a 180V",
+      "causa": "Problemi alla rete elettrica.",
+      "soluzione": "Verificare l'impianto elettrico.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F35",
+      "descrizione": "Frequenza di alimentazione sbagliata",
+      "causa": "Problemi alla rete elettrica.",
+      "soluzione": "Verificare l'impianto elettrico.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F37",
+      "descrizione": "Pressione acqua impianto bassa",
+      "causa": "Pressione troppo bassa; trasduttore di pressione non collegato o danneggiato.",
+      "soluzione": "Caricare impianto; verificare il trasduttore di pressione.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F39",
+      "descrizione": "Anomalia sonda esterna",
+      "causa": "Sonda danneggiata o corto circuito cablaggio; sonda scollegata dopo aver attivato la temperatura scorrevole.",
+      "soluzione": "Verificare cablaggio o sostituire il sensore; ricollegare la sonda esterna o disabilitare la temperatura scorrevole.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F40",
+      "descrizione": "Anomalia sensore pressione (b04=1)",
+      "causa": "Pressione acqua impianto troppo alta; vaso di espansione scarico o danneggiato.",
+      "soluzione": "Scaricare parzialmente l'impianto fino a 1-1,5 bar; caricare o sostituire il vaso di espansione.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A44",
+      "descrizione": "Errore richieste multiple",
+      "causa": "Ripetute richieste di breve durata.",
+      "soluzione": "Verificare picchi di pressione nel circuito DHW; eventualmente modificare il parametro b11.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F47",
+      "descrizione": "Mancata comunicazione Trasduttore di pressione (b04=1)",
+      "causa": "Trasduttore di pressione non collegato elettricamente; trasduttore non funzionante.",
+      "soluzione": "Verificare collegamento elettrico, connettore del trasduttore e cablaggio; sostituire trasduttore di pressione.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F50",
+      "descrizione": "Anomalia termostato limite (b06=1 o 4)",
+      "causa": "Mancanza/scarsa circolazione d'acqua nell'impianto; presenza aria nell'impianto; parametro non corretto.",
+      "soluzione": "Verificare circolatore e impianto di riscaldamento; sfiatare l'impianto; verificare corretta impostazione parametro b06.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F51",
+      "descrizione": "Bassa pressione",
+      "causa": "Ingresso pressostato aperto (b06=3); errata configurazione parametro b06.",
+      "soluzione": "Ripristinare pressione impianto; ripristinare il parametro b06.",
+      "gravita": 2,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F62",
+      "descrizione": "Richiesta calibrazione",
+      "causa": "Scheda nuova oppure caldaia non ancora calibrata.",
+      "soluzione": "Effettuare la procedura di Calibrazione AUTO SETUP.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A64",
+      "descrizione": "Superamento numero massimo di Reset consecutivi",
+      "causa": "Effettuati 5 Reset nell'ultima ora.",
+      "soluzione": "Togliere alimentazione per 60 secondi e successivamente sbloccare la caldaia.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F77",
+      "descrizione": "Superati limiti regolazione combustione",
+      "causa": "Problemi pressione gas; condotti aria/fumi ostruiti; intasamento scambiatore/sifone; ricircoli fumi; anomalia elettrodo.",
+      "soluzione": "Verificare pressione gas in ingresso (statica e dinamica); verificare ostruzione condotti fumi; verificare intasamento scambiatore e sifone; verificare ricircoli; verificare posizione/stato elettrodo e cavo. Effettuare Calibrazione AUTO SETUP. Se persiste, sostituire scheda elettronica o valvola gas.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A80",
+      "descrizione": "Segnale fiamma parassita dopo chiusura valvola",
+      "causa": "Problema all'elettrodo; problema alla scheda elettronica; problema alla valvola gas.",
+      "soluzione": "Verificare posizione/stato elettrodo; verificare scheda elettronica; verificare/sostituire valvola gas.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F84",
+      "descrizione": "Probabile bassa pressione gas",
+      "causa": "Problema pressione gas in ingresso; condotti aria/fumi ostruiti; intasamento scambiatore; intasamento sifone.",
+      "soluzione": "Verificare pressione gas in ingresso (statica e dinamica); verificare ostruzione condotti fumi; verificare intasamento scambiatore e sifone. Se persiste, sostituire scheda elettronica o valvola gas.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A87",
+      "descrizione": "Problema hardware driver valvola gas",
+      "causa": "Problema hardware driver valvola gas; valvola gas non collegata correttamente.",
+      "soluzione": "Sbloccare e verificare funzionamento; verificare collegamenti cavo valvola gas; se persiste sostituire scheda elettronica, poi valvola gas.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A88",
+      "descrizione": "Anomalia hardware circuito valvola gas",
+      "causa": "Possibile guasto valvola gas o scheda elettronica.",
+      "soluzione": "Verificare collegamenti in corto circuito sul cavo valvola gas; verificare pressione gas in ingresso (statica e dinamica). Se persiste, sostituire scheda elettronica, poi valvola gas.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "A91",
+      "descrizione": "Blocco per accensioni non corrette",
+      "causa": "Problema pressione gas sull'impianto; calibrazione non eseguita correttamente; condotti aria/fumi ostruiti; problema valvola gas.",
+      "soluzione": "Verificare pressione gas in ingresso; verificare intasamento sifone; effettuare Calibrazione AUTO SETUP; verificare ostruzione condotti; sostituire valvola gas.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F95",
+      "descrizione": "Anomalia segnale fiamma",
+      "causa": "Problemi di contatto/continuita' elettrica; problemi all'elettrodo; problemi di combustione.",
+      "soluzione": "Verificare cablaggio elettrodo di ionizzazione; controllare integrita' elettrodo; se persiste eseguire Calibrazione.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F96",
+      "descrizione": "Scarichi ostruiti, scambiatore sporco",
+      "causa": "Condotte aria/fumi ostruiti; intasamento scambiatore; intasamento sifone.",
+      "soluzione": "Verificare ostruzione condotti; verificare intasamento scambiatore e sifone.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F89",
+      "descrizione": "Problema regolazione combustione",
+      "causa": "Problema regolazione combustione (ricircoli, condotti ostruiti, intasamento scambiatore/sifone, parametri combustione, pressione gas).",
+      "soluzione": "Verificare ricircoli; controllare tipologia scarico (scarico specifico antivento); verificare posizione/stato elettrodo e cavo; verificare ostruzione condotti fumi; verificare intasamento scambiatore e sifone; verificare parametri combustione; eseguire calibrazione completa; verificare pressione gas in ingresso (statica e dinamica). Se persiste, sostituire scheda elettronica o valvola gas.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F90",
+      "descrizione": "Problema regolazione combustione",
+      "causa": "Problema regolazione combustione (ricircoli, condotti ostruiti, intasamento scambiatore/sifone, parametri combustione, pressione gas).",
+      "soluzione": "Verificare ricircoli; controllare tipologia scarico (scarico specifico antivento); verificare posizione/stato elettrodo e cavo; verificare ostruzione condotti fumi; verificare intasamento scambiatore e sifone; verificare parametri combustione; eseguire calibrazione completa; verificare pressione gas in ingresso (statica e dinamica). Se persiste, sostituire scheda elettronica o valvola gas.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F93",
+      "descrizione": "Problema regolazione combustione",
+      "causa": "Problema regolazione combustione (ricircoli, condotti ostruiti, intasamento scambiatore/sifone, parametri combustione, pressione gas).",
+      "soluzione": "Verificare ricircoli; controllare tipologia scarico (scarico specifico antivento); verificare posizione/stato elettrodo e cavo; verificare ostruzione condotti fumi; verificare intasamento scambiatore e sifone; verificare parametri combustione; eseguire calibrazione completa; verificare pressione gas in ingresso (statica e dinamica). Se persiste, sostituire scheda elettronica o valvola gas.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F78",
+      "descrizione": "Superati limiti regolazione combustione",
+      "causa": "Problemi pressione gas; condotti aria/fumi ostruiti; intasamento scambiatore/sifone; ricircoli fumi; anomalia elettrodo.",
+      "soluzione": "Verificare pressione gas in ingresso (statica e dinamica); verificare ostruzione condotti fumi; verificare intasamento scambiatore e sifone; verificare ricircoli; verificare posizione/stato elettrodo e cavo. Effettuare Calibrazione AUTO SETUP. Se persiste, sostituire scheda elettronica o valvola gas.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F79",
+      "descrizione": "Superati limiti regolazione combustione",
+      "causa": "Problemi pressione gas; condotti aria/fumi ostruiti; intasamento scambiatore/sifone; ricircoli fumi; anomalia elettrodo.",
+      "soluzione": "Verificare pressione gas in ingresso (statica e dinamica); verificare ostruzione condotti fumi; verificare intasamento scambiatore e sifone; verificare ricircoli; verificare posizione/stato elettrodo e cavo. Effettuare Calibrazione AUTO SETUP. Se persiste, sostituire scheda elettronica o valvola gas.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
+    {
+      "codice": "F53",
+      "descrizione": "Anomalia termostato limite (b06=1 o 4)",
+      "causa": "Mancanza/scarsa circolazione d'acqua nell'impianto; presenza aria nell'impianto; parametro non corretto.",
+      "soluzione": "Verificare circolatore e impianto di riscaldamento; sfiatare l'impianto; verificare corretta impostazione parametro b06.",
+      "gravita": 3,
+      "modelli": [
+        "Bluehelix HiTech RRT C"
+      ],
+      "fonte": "https://www.ferroli.com/media/3541V305%20-%20Rev%2000%20-%200625%20-%20HITECH%20C_A5.pdf"
+    },
   ],
   "Beretta": [
     {
@@ -5757,7 +7714,137 @@ const BOSCH_THERM4000S_CODES = [
         "Exclusive Green E 35 C.S.I."
       ],
       "fonte": "https://www.berettaservice.it/istruzioni-e-manuali?action=download&key=Generic+Document%7CDoc-0097784%7C0&name=DOCUMENTS%2Ff2%2Fc6%2Ff2c6yss2ivzcvvd-hjmgk_dqfalzce35vtlujdgebsj.jxv"
-    }
+    },
+    {
+      "codice": "A01",
+      "descrizione": "Blocco definitivo - allarme guasto elettronica ACF",
+      "causa": "Blocco fiamma: guasto alla scheda elettronica ACF o anomalia di comunicazione.",
+      "soluzione": "Posizionare il selettore su spento (OFF), attendere 5-6 secondi e riportarlo nella posizione desiderata. Se i tentativi di sblocco non riattivano la caldaia, chiedere l'intervento del Centro di Assistenza Tecnica.",
+      "gravita": 3,
+      "modelli": [
+        "Ciao Green 25 CSI",
+        "Ciao Green 29 CSI",
+        "Ciao Green 35 CSI"
+      ],
+      "fonte": "https://gimli.freetls.fastly.net/tavolla/Products/Attachments/2551/beretta-ciao-green-25-csi.pdf"
+    },
+    {
+      "codice": "A02",
+      "descrizione": "Blocco definitivo - allarme termostato limite",
+      "causa": "Intervento del termostato limite per sovratemperatura (circolazione insufficiente o pompa bloccata).",
+      "soluzione": "Posizionare il selettore su spento (OFF), attendere 5-6 secondi e riportarlo nella posizione desiderata. Se i tentativi di sblocco non riattivano la caldaia, chiedere l'intervento del Centro di Assistenza Tecnica.",
+      "gravita": 3,
+      "modelli": [
+        "Ciao Green 25 CSI",
+        "Ciao Green 29 CSI",
+        "Ciao Green 35 CSI"
+      ],
+      "fonte": "https://gimli.freetls.fastly.net/tavolla/Products/Attachments/2551/beretta-ciao-green-25-csi.pdf"
+    },
+    {
+      "codice": "A03",
+      "descrizione": "Blocco definitivo - allarme tacho ventilatore",
+      "causa": "Anomalia del tachimetro del ventilatore (ventilatore bloccato o guasto).",
+      "soluzione": "Posizionare il selettore su spento (OFF), attendere 5-6 secondi e riportarlo nella posizione desiderata. Se i tentativi di sblocco non riattivano la caldaia, chiedere l'intervento del Centro di Assistenza Tecnica.",
+      "gravita": 3,
+      "modelli": [
+        "Ciao Green 25 CSI",
+        "Ciao Green 29 CSI",
+        "Ciao Green 35 CSI"
+      ],
+      "fonte": "https://gimli.freetls.fastly.net/tavolla/Products/Attachments/2551/beretta-ciao-green-25-csi.pdf"
+    },
+    {
+      "codice": "A04",
+      "descrizione": "Blocco definitivo - allarme pressostato acqua",
+      "causa": "Intervento del pressostato acqua per pressione impianto insufficiente.",
+      "soluzione": "Verificare il valore di pressione indicato dall'idrometro: se inferiore a 0,3 bar posizionare il selettore su spento (OFF) e agire sul rubinetto di riempimento fino a 1-1,5 bar. Se i cali di pressione sono frequenti, chiedere l'intervento del Centro di Assistenza Tecnica.",
+      "gravita": 3,
+      "modelli": [
+        "Ciao Green 25 CSI",
+        "Ciao Green 29 CSI",
+        "Ciao Green 35 CSI"
+      ],
+      "fonte": "https://gimli.freetls.fastly.net/tavolla/Products/Attachments/2551/beretta-ciao-green-25-csi.pdf"
+    },
+    {
+      "codice": "A06",
+      "descrizione": "Segnalazione - guasto NTC sanitario",
+      "causa": "Guasto alla sonda NTC del circuito dell'acqua sanitaria.",
+      "soluzione": "La caldaia funziona normalmente ma non garantisce la stabilita' della temperatura acqua sanitaria (circa 50 C). Richiesto l'intervento del Centro di Assistenza Tecnica.",
+      "gravita": 2,
+      "modelli": [
+        "Ciao Green 25 CSI",
+        "Ciao Green 29 CSI",
+        "Ciao Green 35 CSI"
+      ],
+      "fonte": "https://gimli.freetls.fastly.net/tavolla/Products/Attachments/2551/beretta-ciao-green-25-csi.pdf"
+    },
+    {
+      "codice": "A07",
+      "descrizione": "Guasto NTC mandata riscaldamento",
+      "causa": "Guasto alla sonda NTC di mandata riscaldamento (arresto temporaneo, poi definitivo per sovratemperatura).",
+      "soluzione": "Chiedere l'intervento del Centro di Assistenza Tecnica.",
+      "gravita": 3,
+      "modelli": [
+        "Ciao Green 25 CSI",
+        "Ciao Green 29 CSI",
+        "Ciao Green 35 CSI"
+      ],
+      "fonte": "https://gimli.freetls.fastly.net/tavolla/Products/Attachments/2551/beretta-ciao-green-25-csi.pdf"
+    },
+    {
+      "codice": "A08",
+      "descrizione": "Guasto NTC ritorno riscaldamento",
+      "causa": "Guasto alla sonda NTC di ritorno riscaldamento (arresto temporaneo, poi definitivo per sovratemperatura).",
+      "soluzione": "Chiedere l'intervento del Centro di Assistenza Tecnica.",
+      "gravita": 3,
+      "modelli": [
+        "Ciao Green 25 CSI",
+        "Ciao Green 29 CSI",
+        "Ciao Green 35 CSI"
+      ],
+      "fonte": "https://gimli.freetls.fastly.net/tavolla/Products/Attachments/2551/beretta-ciao-green-25-csi.pdf"
+    },
+    {
+      "codice": "A09",
+      "descrizione": "Guasto NTC fumi",
+      "causa": "Guasto alla sonda NTC fumi (arresto temporaneo per sovratemperatura; pulizia scambiatore primario).",
+      "soluzione": "Posizionare il selettore su spento (OFF), attendere 5-6 secondi e riportarlo nella posizione desiderata. Se i tentativi di sblocco non riattivano la caldaia, chiedere l'intervento del Centro di Assistenza Tecnica. La caldaia dispone di autodiagnosi per la pulizia dello scambiatore primario (codice 09 con contatore sonda fumi > 2500).",
+      "gravita": 3,
+      "modelli": [
+        "Ciao Green 25 CSI",
+        "Ciao Green 29 CSI",
+        "Ciao Green 35 CSI"
+      ],
+      "fonte": "https://gimli.freetls.fastly.net/tavolla/Products/Attachments/2551/beretta-ciao-green-25-csi.pdf"
+    },
+    {
+      "codice": "A11",
+      "descrizione": "Fiamma parassita",
+      "causa": "Fiamma parassita rilevata (arresto temporaneo).",
+      "soluzione": "Arresto temporaneo; la caldaia continua a funzionare normalmente anche con allarme attivo.",
+      "gravita": 3,
+      "modelli": [
+        "Ciao Green 25 CSI",
+        "Ciao Green 29 CSI",
+        "Ciao Green 35 CSI"
+      ],
+      "fonte": "https://gimli.freetls.fastly.net/tavolla/Products/Attachments/2551/beretta-ciao-green-25-csi.pdf"
+    },
+    {
+      "codice": "A77",
+      "descrizione": "Anomalia autoripristinante",
+      "causa": "Anomalia autoripristinante (es. microinterruzioni).",
+      "soluzione": "L'anomalia e' autoripristinante; se la caldaia non si riattiva chiedere l'intervento del Centro di Assistenza Tecnica.",
+      "gravita": 2,
+      "modelli": [
+        "Ciao Green 25 CSI",
+        "Ciao Green 29 CSI",
+        "Ciao Green 35 CSI"
+      ],
+      "fonte": "https://gimli.freetls.fastly.net/tavolla/Products/Attachments/2551/beretta-ciao-green-25-csi.pdf"
+    },
   ],
   "Baxi": [
     {
@@ -6543,7 +8630,384 @@ const BOSCH_THERM4000S_CODES = [
         "Murelle EV 30"
       ],
       "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=1d3bac03-820a-4831-b79c-c6c67f09b1b8&fileName=6316110%20-Murelle%20EV%20-IT.pdf&lingua=IT"
-    }
+    },
+    {
+      "codice": "ALL 02",
+      "descrizione": "Bassa pressione acqua nell'impianto",
+      "causa": "Pressione rilevata dal trasduttore inferiore a 0,5 bar: impianto scarico o perdita.",
+      "soluzione": "Effettuare il reintegro; controllare eventuali perdite sull'impianto.",
+      "gravita": 2,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 03",
+      "descrizione": "Alta pressione acqua impianto",
+      "causa": "Pressione rilevata dal trasduttore superiore a 2,8 bar: vaso di espansione scarico, rubinetto di carico aperto o surriscaldamento.",
+      "soluzione": "Aprire il rubinetto di scarico presente nel gruppo idraulico e regolare la pressione a 1-1,2 bar.",
+      "gravita": 2,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 04",
+      "descrizione": "Anomalia sonda sanitario (sonda di ritorno per versioni T)",
+      "causa": "Sonda sanitario aperta o cortocircuitata.",
+      "soluzione": "Verificare collegamenti; verificare funzionamento sonda.",
+      "gravita": 2,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 05",
+      "descrizione": "Anomalia sonda di mandata",
+      "causa": "Sonda di mandata aperta o cortocircuitata.",
+      "soluzione": "Verificare collegamenti; verificare funzionamento sonda.",
+      "gravita": 2,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 06",
+      "descrizione": "Mancata rilevazione fiamma",
+      "causa": "Elettrodo di rivelazione/accensione difettoso, valvola gas o pressione gas insufficiente, sifone o condotti ostruiti.",
+      "soluzione": "Verificare integrita' dell'elettrodo o che non sia a massa; verificare disponibilita' e pressione del gas; verificare integrita' della valvola gas e della scheda.",
+      "gravita": 3,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 07",
+      "descrizione": "Intervento del termostato di sicurezza",
+      "causa": "Surriscaldamento per circolazione insufficiente, impianto scarico o valvola a tre vie.",
+      "soluzione": "Verificare collegamenti del termostato; disaerare l'impianto; verificare valvola di sfiato; sostituire il termostato; verificare che il rotore della pompa non sia bloccato.",
+      "gravita": 3,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 08",
+      "descrizione": "Anomalia circuito rilevazione fiamma",
+      "causa": "Elettrodo o cavo di accensione in dispersione, valvola gas o scheda guasta.",
+      "soluzione": "Verificare integrita' dell'elettrodo o che non sia a massa; verificare integrita' della valvola gas e della scheda.",
+      "gravita": 3,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 09",
+      "descrizione": "Mancanza circolazione acqua nell'impianto",
+      "causa": "Pompa bloccata, valvole di zona chiuse o aria nell'impianto.",
+      "soluzione": "Verificare rotazione rotore della pompa; verificare collegamenti elettrici; sostituire la pompa.",
+      "gravita": 3,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 10",
+      "descrizione": "Anomalia sonda ausiliaria",
+      "causa": "Sonda ausiliaria aperta o cortocircuitata.",
+      "soluzione": "Verificare il PAR 02 (configurazione idraulica); verificare il collegamento elettrico.",
+      "gravita": 2,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 11",
+      "descrizione": "Modulatore valvola gas scollegato",
+      "causa": "Modulatore della valvola gas non collegato elettricamente.",
+      "soluzione": "Verificare collegamento elettrico.",
+      "gravita": 3,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 12",
+      "descrizione": "Anomalia sonda sanitario in modalita' bollitore",
+      "causa": "Sonda sanitario in modalita' bollitore aperta o cortocircuitata.",
+      "soluzione": "Impostare il parametro PAR 04 (Configurazione combustione) al valore 0.",
+      "gravita": 2,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 13",
+      "descrizione": "Intervento sonda fumi",
+      "causa": "Sonda fumi guasta o fuori range, intervento del termostato fumi.",
+      "soluzione": "Verificare funzionamento sonda; sostituire sonda fumi.",
+      "gravita": 3,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 14",
+      "descrizione": "Anomalia sonda fumi",
+      "causa": "Sonda fumi guasta o fuori range.",
+      "soluzione": "Sostituire sonda fumi; verificare il collegamento elettrico della sonda fumi; contattare il Centro Assistenza.",
+      "gravita": 3,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 15",
+      "descrizione": "Cavo controllo ventilatore scollegato",
+      "causa": "Cavo di collegamento tra ventilatore e scheda interrotto.",
+      "soluzione": "Verificare i cavi di collegamento tra ventilatore e scheda.",
+      "gravita": 3,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 18",
+      "descrizione": "Anomalia livello condensa",
+      "causa": "Sifone ostruito o tubo di scarico condensa occluso.",
+      "soluzione": "Verificare occlusione del tubo che porta la condensa al sifone; verificare che il sifone non sia occluso.",
+      "gravita": 2,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 28",
+      "descrizione": "Numero massimo di sblocchi consecutivi raggiunto",
+      "causa": "Effettuati troppi sblocchi consecutivi in breve tempo.",
+      "soluzione": "Attendere 1 ora e provare a sbloccare la scheda; contattare il Centro Assistenza.",
+      "gravita": 2,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 30",
+      "descrizione": "Anomalia sonda di ritorno (sonda bollitore per versioni T)",
+      "causa": "Sonda di ritorno aperta o cortocircuitata.",
+      "soluzione": "Sostituire sonda di ritorno; verificare i parametri; contattare il Centro Assistenza.",
+      "gravita": 2,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 37",
+      "descrizione": "Anomalia per basso valore tensione di rete",
+      "causa": "Tensione di alimentazione inferiore ai limiti di funzionamento.",
+      "soluzione": "Verificare tensione; rivolgersi al gestore.",
+      "gravita": 2,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 40",
+      "descrizione": "Rilevazione di errata frequenza di rete",
+      "causa": "Frequenza di alimentazione non conforme.",
+      "soluzione": "Rivolgersi al gestore.",
+      "gravita": 2,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 41",
+      "descrizione": "Perdita fiamma per piu' di 6 volte consecutive",
+      "causa": "Ripetute perdite del segnale di fiamma in un tempo prestabilito.",
+      "soluzione": "Verificare elettrodo di accensione/rilevazione; verificare disponibilita' gas (rubinetto aperto); verificare pressione del gas in rete.",
+      "gravita": 3,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 42",
+      "descrizione": "Anomalia pulsanti",
+      "causa": "Pulsantiera della caldaia guasta o non funzionante.",
+      "soluzione": "Verificare funzionalita' dei pulsanti.",
+      "gravita": 2,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 43",
+      "descrizione": "Anomalia comunicazione Open Therm",
+      "causa": "Comunicazione Open Therm interrotta o non funzionante.",
+      "soluzione": "Verificare connessione elettrica OT.",
+      "gravita": 2,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 44",
+      "descrizione": "Anomalia sopraggiunto timeout valvola gas senza fiamma",
+      "causa": "Timeout della valvola gas senza rilevazione fiamma.",
+      "soluzione": "Verificare valvola gas e scheda.",
+      "gravita": 3,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 72",
+      "descrizione": "Errato posizionamento sonda di mandata",
+      "causa": "Sonda di mandata non correttamente posizionata o guasta.",
+      "soluzione": "Verificare funzionamento e posizionamento sonda di mandata.",
+      "gravita": 2,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 80",
+      "descrizione": "Guasto lungo la linea logica di comando valvola / cavo valvola danneggiato",
+      "causa": "Linea logica di comando valvola gas interrotta o cavo valvola danneggiato.",
+      "soluzione": "Verificare valvola gas e scheda.",
+      "gravita": 3,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 88",
+      "descrizione": "Errore interno (protezione di un componente in scheda)",
+      "causa": "Protezione di un componente della scheda elettronica intervenuta.",
+      "soluzione": "Verificare funzionamento scheda; sostituire scheda.",
+      "gravita": 3,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 95",
+      "descrizione": "Errore microinterruzioni su segnale di fiamma",
+      "causa": "Microinterruzioni sul segnale di fiamma per problemi di contatto o combustione.",
+      "soluzione": "Verificare elettrodo; verificare scheda; verificare alimentazione elettrica; verificare taratura gas.",
+      "gravita": 3,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 98",
+      "descrizione": "Errore sw, startup scheda",
+      "causa": "Errore software all'avvio della scheda elettronica.",
+      "soluzione": "Contattare il Centro Assistenza.",
+      "gravita": 3,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
+    {
+      "codice": "ALL 99",
+      "descrizione": "Errore generico scheda",
+      "causa": "Errore generico della scheda elettronica.",
+      "soluzione": "Contattare il Centro Assistenza.",
+      "gravita": 3,
+      "modelli": [
+        "Edea HM 25",
+        "Edea HM 30",
+        "Edea HM 35"
+      ],
+      "fonte": "https://doc.sime.it/SimeWSPortale/DownloadPdf?docId=ae055aee-94b9-45c7-9130-d1db3f37842b&fileName=6330900C_EDEA_HM_R1%20(IT).pdf&lingua=EN"
+    },
   ],
   "Unical": [
     {
@@ -8677,7 +11141,1283 @@ const BOSCH_THERM4000S_CODES = [
         "Vitodens 100-W B1HF 32"
       ],
       "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20100-W%20installation%20instructions.pdf"
-    }
+    },
+    {
+      "codice": "F.5",
+      "descrizione": "Flow rate not being monitored. System continues operating in normal mode with replacement value.",
+      "causa": "Lead break or short circuit, flow sensor.",
+      "soluzione": "Check plug 33/X6 and cable between BCU burner control unit and flow sensor: Check voltage level, to see if 5 V present at plug 33, pins 1 and 2. Turn the gas condensing boiler ON/OFF switch off and back on again.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.7",
+      "descrizione": "No DHW heating.",
+      "causa": "Lead break, cylinder temperature sensor.",
+      "soluzione": "Check DHW setting in the commissioning assistant and correct if required. Check cylinder temperature sensor (plug 5, wires 3 and 4). Measure voltage at sensor input on electronics module. Setpoint: 3.3 V with sensor disconnected Replace faulty component if required.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.8",
+      "descrizione": "No DHW heating.",
+      "causa": "Short circuit, cylinder temperature sensor.",
+      "soluzione": "Check cylinder temperature sensor (plug 5, wires 3 and 4). Replace faulty component if required.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.11",
+      "descrizione": "No solar DHW heating or central heating backup.",
+      "causa": "Lead break, collector temperature sensor.",
+      "soluzione": "Check collector temperature sensor. Measure voltage at sensor input on electronics module. Setpoint: 3.3 V with sensor disconnected",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.12",
+      "descrizione": "No solar DHW heating or central heating backup.",
+      "causa": "Short circuit, collector temperature sensor.",
+      "soluzione": "Check collector temperature sensor. Measure voltage at sensor input on electronics module. Setpoint: 3.3 V with sensor disconnected",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.13",
+      "descrizione": "Regulates as if the outside temperature were 0 °C.",
+      "causa": "Lead break, outside temperature sensor.",
+      "soluzione": "Check the operating mode setting in the commissioning assistant. Correct if necessary. Check outside temperature sensor and connection to sensor (external plug, contacts 1 and 2). Note Depending on appliance version, on floorstanding compact appliances the plug is located inside the appliance. Measure voltage at sensor input on electronics module. Setpoint: 3.3 V with sensor disconnected Replace faulty component if required.  ===== PAGE 91 ===== 91 Displayed fault code System characteristics Cause Measures",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.14",
+      "descrizione": "Regulates as if the outside temperature were 0 °C.",
+      "causa": "Short circuit, outside temperature sensor.",
+      "soluzione": "Check outside temperature sensor and connection to sensor (external plug and contacts 1 and 2). Replace faulty components if necessary. Note Depending on appliance version, on floorstanding compact appliances the plug is located inside the appliance.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.15",
+      "descrizione": "No solar DHW heating or central heating backup.",
+      "causa": "Lead break, cylinder temperature sensor.",
+      "soluzione": "Check cylinder temperature sensor. Measure voltage at sensor input on electronics module. Setpoint: 3.3 V with sensor disconnected",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.16",
+      "descrizione": "No solar DHW heating or central heating backup.",
+      "causa": "Short circuit, cylinder temperature sensor.",
+      "soluzione": "Check cylinder temperature sensor. Measure voltage at sensor input on electronics module. Setpoint: 3.3 V with sensor disconnected",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.19",
+      "descrizione": "No DHW heating.",
+      "causa": "Lead break, bottom cylinder temperature sensor.",
+      "soluzione": "Check bottom cylinder temperature sensor.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.29",
+      "descrizione": "Regulates without flow temperature sensor for low loss header.",
+      "causa": "Lead break, low loss header sensor.",
+      "soluzione": "Check commissioning assistant setting, low loss header. Check flow temperature sensor, low loss header. Measure voltage at sensor input on electronics module. Setpoint: 3.3 V with sensor disconnected",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.30",
+      "descrizione": "Regulates without flow temperature sensor for low loss header.",
+      "causa": "Short circuit, low loss header sensor.",
+      "soluzione": "Check flow temperature sensor, low loss header. Measure voltage at sensor input on electronics module. Setpoint: 3.3 V with sensor disconnected",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.49",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Lead break, flue gas temperature sensor.",
+      "soluzione": "Check flue gas temperature sensor. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.50",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Short circuit, flue gas temperature sensor.",
+      "soluzione": "Check flue gas temperature sensor. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.57",
+      "descrizione": "Normal operation without room influence.",
+      "causa": "Lead break, room temperature sensor.",
+      "soluzione": "Check commissioning setting of remote control. Check plug and cable of external room temperature sensor, heating circuit. If no external room temperature sensor is installed, replace Vitotrol programming unit.  ===== PAGE 92 ===== 92 Displayed fault code System characteristics Cause Measures",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.58",
+      "descrizione": "Normal operation without room influence.",
+      "causa": "Short circuit, room temperature sensor.",
+      "soluzione": "Check plug and cable of external room temperature sensor, heating circuit. If no external room temperature sensor is installed, replace Vitotrol programming unit.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.59",
+      "descrizione": "Burner locked out. Internal circulation pump off. No central heating, no DHW heating.",
+      "causa": "Power supply, low voltage.",
+      "soluzione": "Check mains voltage. If voltage is correct and the fault occurs repeatedly, replace the fan unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.62",
+      "descrizione": "Burner in a fault state.",
+      "causa": "High limit safety cut-out has responded.",
+      "soluzione": "Check heating system fill level. Check pre-charge pressure in diaphragm expansion vessel. Adjust to required system pressure. Check whether flow rate is sufficient (flow sensor and circulation pump). Check 3-way diverter valve function in actuator test. Vent the system. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.63",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Flue gas temperature limiter has responded.",
+      "soluzione": "Check heating system fill level. Check pre-charge pressure in diaphragm expansion vessel. Adjust to required system pressure. Check whether flow rate is sufficient (flow sensor and circulation pump). Check 3-way diverter valve function in actuator test. Vent the system. Reset the appliance once the flue system has cooled down.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.64",
+      "descrizione": "Normal operation Burner restarts. Flame loss during stabilisation or operating phase",
+      "causa": "Normal operation Burner restarts. Flame loss during stabilisation or operating phase",
+      "soluzione": "Check gas supply (gas pressure and gas flow switch). Check balanced flue system for flue gas recirculation. Check ionisation electrode. Check distance to burner gauze assembly. Check electrode/burner gauze assembly for contamination.  ===== PAGE 93 ===== 93 Displayed fault code System characteristics Cause Measures",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.65",
+      "descrizione": "Burner in a fault state. Flame signal is not present or insufficient at burner start.",
+      "causa": "Burner in a fault state. Flame signal is not present or insufficient at burner start.",
+      "soluzione": "Check gas supply (gas pressure and gas flow switch). Check gas solenoid valve. Check system for condensate backup. Check condensate drain. Note Prevent water damage. Detach fan unit before removing the burner. Check ionisation electrode and connecting cable. Check ignition: Connecting cables to ignition module and ignition electrode. Check distance from ignition electrode to burner gauze assembly. Check the electrode/burner gauze assembly for dirt. Check ignition electrode for broken insulation.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.67",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Ionisation current outside the permissible range.",
+      "soluzione": "Check gas supply (gas pressure and gas flow switch), check gas solenoid valve and inlet strainer. Check ionisation electrode for the following: Clearance to burner gauze assembly Check electrode/burner gauze assembly for contamination. If specified measures don't help, replace fan unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.68",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Flame signal is already present at burner start.",
+      "soluzione": "Close the gas shut-off valve. Remove connecting cable of the ionisation electrode. Reset the appliance. If the fault persists, replace the BCU burner control unit.  ===== PAGE 94 ===== 94 Displayed fault code System characteristics Cause Measures",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.69",
+      "descrizione": "Normal operation Fault is entered in fault history.",
+      "causa": "Ionisation current outside the permissible range.",
+      "soluzione": "Check ionisation electrode for the following: Check whether insulation block is touching electrode ceramic. Check gas solenoid valve: Activate \"Minimum heating output\" for approx. 4 min in actuator test. If this causes a fault to occur, replace BCU burner control unit. In the actuator test, switch from \"Minimum heating output\" to \"Maximum heating output\". If this fault occurs during modulation, check the intake screen for contamination. Replace the fan unit if necessary.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.70",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Internal error, burner control unit.",
+      "soluzione": "Replace the BCU burner control unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.71",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Fan speed too low.",
+      "soluzione": "Check fan for blockage. Check setting for gas type and flue system. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.72",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Fan idle state not reached.",
+      "soluzione": "Reset the appliance. If fault occurs repeatedly, replace fan unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.73",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Internal communication error.",
+      "soluzione": "Reset the appliance. If the fault recurs, replace the BCU burner control unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.74",
+      "descrizione": "Burner locked out. Internal circulation pump off. No central heating and no DHW heating.",
+      "causa": "System pressure too low.",
+      "soluzione": "Top up with water. Vent the system. If the fault occurs repeatedly: Check system pressure sensor with external pressure gauge. Check diaphragm expansion vessel pre-charge pressure. Check settings for set system pressure and range.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.75",
+      "descrizione": "Burner in a fault state. Internal circulation pump off. No central heating and no DHW heating.",
+      "causa": "No flow rate.",
+      "soluzione": "Open BDF valves. Top up with water. If the fault occurs repeatedly: Replace the flow sensor (if installed). Check pump. Replace if necessary.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.77",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Data memory burner control unit.",
+      "soluzione": "Reset the appliance. If the fault recurs, replace the BCU burner control unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.78",
+      "descrizione": "Normal operation Communication between heat management unit and programming unit faulty.",
+      "causa": "Normal operation Communication between heat management unit and programming unit faulty.",
+      "soluzione": "Check cables and plug-in connections between heat management unit and programming unit. Check cables for correct routing and positioning.  ===== PAGE 95 ===== 95 Displayed fault code System characteristics Cause Measures",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.80",
+      "descrizione": "Normal operation Short circuit, analogue sensor input 2 on ADIO.",
+      "causa": "Normal operation Short circuit, analogue sensor input 2 on ADIO.",
+      "soluzione": "Check/replace sensor.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.87",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Water pressure too high.",
+      "soluzione": "Open BDF valves. Check expansion vessel function. Correct the amount of water in the system. Replace water pressure sensor. Replace safety assembly.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.89",
+      "descrizione": "No central heating and no DHW heating. Internal pump not functioning.",
+      "causa": "Internal circulation pump blocked.",
+      "soluzione": "Check circulation pump. Replace if necessary.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.91",
+      "descrizione": "Function of affected extension in emergency mode.",
+      "causa": "DIO electronics module communication error.",
+      "soluzione": "Check connections on DIO electronics module and connection to heat management unit.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.92",
+      "descrizione": "Function of the relevant electronics module in emergency mode.",
+      "causa": "ADIO electronics module communication error.",
+      "soluzione": "Check setting in the commissioning assistant and correct if required. Check connections and leads to the ADIO electronics module. Check PlusBus voltage level (24 to 28 V). Check subscriber number on rotary switch S1 and correct if required.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.93",
+      "descrizione": "Function of affected extension in emergency mode.",
+      "causa": "M2IO electronics module communication error.",
+      "soluzione": "Check connections on M2IO electronics module and connection to HMU heat management unit.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.94",
+      "descrizione": "Function of the relevant electronics module in emergency mode. No solar central heating backup.",
+      "causa": "SDIO electronics module communication error.",
+      "soluzione": "Check setting in the commissioning assistant and correct if required. Check connections and leads to the SDIO electronics module. Check PlusBus voltage level (24 to 28 V).",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.100",
+      "descrizione": "Electronics modules connected to PlusBus not working.",
+      "causa": "Voltage error PlusBus.",
+      "soluzione": "Check whether the PlusBus power supply on the HMU heat management unit is OK: Remove all connected PlusBus components and reconnect one by one. Check that there aren't more than 2 Vitotrol 200-E connected to the HMU. Check whether there is a short circuit at the PlusBus cable.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.104",
+      "descrizione": "Depending on configuration of EM-EA1 extension (DIO electronics module).",
+      "causa": "Depending on configuration of EM-EA1 extension (DIO electronics module).",
+      "soluzione": "If \"block system\" is configured, the burner switches/ remains off. If \"fault message output\" is configured, the fault message output is switched on. External fault message input active. Check connected external device.  ===== PAGE 96 ===== 96 Displayed fault code System characteristics Cause Measures",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.142",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Communication error, CAN bus.",
+      "soluzione": "Check the fan unit for correct function. For this, check the stepper motor of the fan unit (reference run with mains ON). If the fault still persists, visually check the plug-in connections and cables of the CAN bus. Check further CAN bus subscribers. If fault still persists, replace the fan unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.160",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Communication error, CAN bus.",
+      "soluzione": "If \"Connection error\" is displayed, check the internal CAN bus subscriber connections. If only F.160 is displayed, check the connections of the external CAN bus subscribers. Check the connecting cables for secure seating and corrosion. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.161",
+      "descrizione": "Burner in a fault state.",
+      "causa": "BCU data memory access error.",
+      "soluzione": "Reset the appliance. If the fault recurs, replace the BCU burner control unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.162",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Processor low voltage.",
+      "soluzione": "Turn the appliance off and on again. Check the connecting cable. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.163",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Memory access checksum error BCU.",
+      "soluzione": "Reset the appliance. If the fault recurs, replace the BCU burner control unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.180",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Gas pressure too low.",
+      "soluzione": "Check gas pressure. Inform the gas supplier if necessary. If the fault occurs repeatedly: Check the gas pressure switch and replace the gas valve if necessary. Direct replacement of the gas pressure switch is not permissible!",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.182",
+      "descrizione": "No DHW heating.",
+      "causa": "Short circuit, outlet temperature sensor (if installed).",
+      "soluzione": "Check outlet temperature sensor (plug X1, wires 13 and 14). Measure sensor input on electronics module. Setpoint: 3.3 V with sensor disconnected.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.183",
+      "descrizione": "No DHW heating.",
+      "causa": "Lead break, outlet temperature sensor (if installed).",
+      "soluzione": "Check outlet temperature sensor (plug X1, wires 13 and 14).",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.184",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Short circuit, flow temperature sensor/high limit safety cut-out.",
+      "soluzione": "Check the flow temperature sensor/high limit safety cut-out. Check sensor lead. Replace faulty component if required. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.185",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Lead break, flow temperature sensor/high limit safety cut-out.",
+      "soluzione": "Check the flow temperature sensor/high limit safety cut-out. Replace faulty component if required. Reset the appliance.  ===== PAGE 97 ===== 97 Displayed fault code System characteristics Cause Measures",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.299",
+      "descrizione": "Time/date incorrect.",
+      "causa": "Real time clock setting incorrect.",
+      "soluzione": "Set the time and date.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.342",
+      "descrizione": "No central heating, no DHW heating.",
+      "causa": "Communication error, BCU burner control unit.",
+      "soluzione": "Check connecting cable to the burner control unit plug X4 on BCU. Check all plug-in connections and cables of the internal CAN. Remove all plugs except X4, X2, X16 and X18 from the BCU burner control unit. Check whether fault persists. Note Several other fault messages will be added due to the removed plugs. Ignore these. If fault message F.342 is no longer shown, reinsert the plugs one by one and establish which component is faulty. Reset the appliance.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.345",
+      "descrizione": "Burner locked out, automatic enabling after appliance cooldown. Independent restart.",
+      "causa": "Temperature limiter has responded.",
+      "soluzione": "See heat generator specification. Ensure adequate heat transfer. Check heating system fill level. Check pre-charge pressure in diaphragm expansion vessel. Adjust to required system pressure. Check whether flow rate is sufficient (flow sensor and pump). Check 3-way diverter valve function in actuator test. Vent the system. If the fault occurs during DHW heating: Check DHW cylinder or plate heat exchanger for contamination and scaling.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.346",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Ionisation current calibration error.",
+      "soluzione": "Check the gas supply pressure. Check gas solenoid valve strainer on the inlet side for contamination. Check ionisation electrode for contamination. Check flue system. Remove flue gas recirculation if required. Check the connecting cable to the fan unit. Check impeller for ease of operation. Reset the appliance.  ===== PAGE 98 ===== 98 Displayed fault code System characteristics Cause Measures",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.348",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Gas modulation valve calibration failed.",
+      "soluzione": "If several heat generators are connected to a common flue system: Check whether \"Multiple connections\" is set in the commissioning assistant. Check the flue system for unrestricted flow. If fault remains, replace gas fan unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.349",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Air mass rate flow not detected correctly in fan unit.",
+      "soluzione": "Check for dust contamination in the supply air. Check burner gauze assembly for contamination. Reset the appliance. If the fault occurs repeatedly, replace the gas fan unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.350",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Ionisation current outside the permissible range.",
+      "soluzione": "Replace BCU burner control unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.351",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Ionisation current outside the permissible range.",
+      "soluzione": "Replace BCU burner control unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.352",
+      "descrizione": "Burner in a fault state.",
+      "causa": "CO limit within appliance exceeded.",
+      "soluzione": "Check entire flue gas path for the following: Flue gas recirculation Leaks Flue gas back pressure caused by water pocket (if flue system fall is insufficient) Constrictions Blockages Repair flue system if necessary. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.353",
+      "descrizione": "Burner shutdown with restart if demand exists.",
+      "causa": "Insufficient gas supply, burner output reduced.",
+      "soluzione": "Check the gas supply. Optically check input-side screen in the gas solenoid valve for contamination. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.354",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Gas modulation valve tolerance outside permissible range.",
+      "soluzione": "Replace gas fan unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.355",
+      "descrizione": "Burner in a fault state. Condensate backed up or analogue signal reference check: Flame signal is already present at burner start.",
+      "causa": "Function of ignition transformer.",
+      "soluzione": "If condensate is backed up: Replace insulation blocks, electrodes and burner gauze assembly. Note Remove the fan unit before opening the burner. Protect the PCB from water damage. Replace the BCU burner control unit. Check ignition transformer and ignition cable. Replace if necessary.  ===== PAGE 99 ===== 99 Displayed fault code System characteristics Cause Measures",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.357",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Insufficient gas supply.",
+      "soluzione": "Check that the gas shut-off valve is open. Optically check input-side screen in the gas solenoid valve for contamination. Test static gas pressure and gas flow pressure. Check that on-site gas line and gas flow switch are correctly sized. Note If the building pressure regulator has a leak, you may notice rising pressure when the burner is idle. When the system is restarted, the gas flow switch may trip. If the static pressure does not drop, check the cable to the fan unit. Check that the coil resistance at the fuel valve is approx. 4 kΩ. Check the ignition electrode for damaged insulation. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.359",
+      "descrizione": "Burner in a fault state.",
+      "causa": "No ignition spark.",
+      "soluzione": "Check whether the ignition electrode insulation is damaged. Check whether 230 V∼ is present at the ignition module during the ignition phase. If not, replace the BCU burner control unit. If 230 V~ is present at the ignition module input but there is still a fault, replace the ignition module. Check connection cables and leads from ignition module and ignition electrode. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.361",
+      "descrizione": "Burner in a fault state. Flame signal is not present or insufficient at burner start.",
+      "causa": "Burner in a fault state. Flame signal is not present or insufficient at burner start.",
+      "soluzione": "Check ionisation electrode and connecting cable. Check plug-in connections for loose contacts. Note Deposits on the electrodes indicate foreign bodies in the combustion air. Check the installation room and flue system for causes of the deposits. For example laundry detergents, cleaning agents, toiletries, deposits in the ventilation air supply (chimney). Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.365",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Gas valve electricity supply does not turn off.",
+      "soluzione": "Replace BCU burner control unit.  ===== PAGE 100 ===== 100 Displayed fault code System characteristics Cause Measures",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.366",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Gas valve electricity supply does not turn off.",
+      "soluzione": "Replace BCU burner control unit.  ===== PAGE 100 ===== 100 Displayed fault code System characteristics Cause Measures",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.367",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Gas valve electricity supply does not turn off.",
+      "soluzione": "Replace BCU burner control unit.  ===== PAGE 100 ===== 100 Displayed fault code System characteristics Cause Measures",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.368",
+      "descrizione": "Burner in a fault state. Gas pressure switch fault.",
+      "causa": "Forced ventilation time expired.",
+      "soluzione": "Check gas supply (gas pressure). Check gas pressure switch (if installed). If necessary, disconnect the gas pressure switch connector and check whether the burner starts. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.369",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Flame loss immediately after flame formation (during safety time).",
+      "soluzione": "Check gas supply (gas pressure and gas flow switch). Check balanced flue system for flue gas recirculation. Check ionisation electrode for the following: Clearance to burner gauze assembly. Contamination on electrode. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.370",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Fuel valve or modulation valve will not close.",
+      "soluzione": "Reset the appliance. If fault occurs repeatedly, replace fan unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.371",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Fan speed too low.",
+      "soluzione": "Check the fan. Check the fan connecting cables. Check the fan power supply. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.372",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Repeated flame loss during calibration.",
+      "soluzione": "Check ionisation electrode and connecting cable. Check plug-in connections for loose contacts. Check flue system. Remove flue gas recirculation if required. Check system for condensate backup. Visually inspect gas solenoid valve inlet and strainer on the inlet side for contamination. Note To prevent water damage, detach fan unit before removing the burner. Deposits on the electrodes indicate foreign bodies in the combustion air. Check the installation room and flue system for causes of the deposits. For example laundry detergents, cleaning agents, toiletries, deposits in the ventilation air supply (chimney). If burner gauze assembly and ionisation electrode have been replaced, also clean fan unit, gas/air channel and Venturi extension. Reset the appliance.  ===== PAGE 101 ===== 101 Displayed fault code System characteristics Cause Measures",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.373",
+      "descrizione": "Burner in a fault state. Heat transfer too low during calibration.",
+      "causa": "Temperature limiter has shut down.",
+      "soluzione": "Ensure adequate heat transfer. Check circulation pump for faults, scale or blockages. Check 3-way diverter valve function in actuator test. Vent the system. Check function of flow sensor. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.375",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Ionisation current calibration error.",
+      "soluzione": "Check gas flow pressure. Check gas solenoid valve inlet strainer for dirt. Check ionisation electrode for contamination. Check flue system; remove flue gas recirculation if required. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.377",
+      "descrizione": "Burner in a fault state. Post-processing of ionisation current calibration: Stabilisation conditions for post-calibration not met.",
+      "causa": "Burner in a fault state. Post-processing of ionisation current calibration: Stabilisation conditions for post-calibration not met.",
+      "soluzione": "Check gas type setting. If fault recurs, replace BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.378",
+      "descrizione": "Burner in a fault state. Flame loss in the stabilisation or operating phase.",
+      "causa": "Burner in a fault state. Flame loss in the stabilisation or operating phase.",
+      "soluzione": "Check gas supply (gas pressure and gas flow switch). Check flue gas recirculation. Check for contamination of ionisation electrode and burner gauze assembly. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.379",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Flame signal not present or insufficient.",
+      "soluzione": "Check ionisation electrode connecting cable for damage and ensure it is secure. Check ionisation electrode. Replace if necessary. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.380",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Flame loss immediately after flame formation (during safety time).",
+      "soluzione": "Check gas supply (gas pressure and gas flow switch). Check balanced flue system for flue gas recirculation. Check ionisation electrode, burner gauze assembly: Clearance to burner gauze assembly Contamination on electrode Reset the appliance.  ===== PAGE 102 ===== 102 Displayed fault code System characteristics Cause Measures",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.381",
+      "descrizione": "Burner in a fault state. Flame loss during operating phase.",
+      "causa": "Burner in a fault state. Flame loss during operating phase.",
+      "soluzione": "Check gas supply (gas pressure and gas flow switch). Check balanced flue system for flue gas recirculation. Check ionisation electrode, burner gauze assembly: Clearance to burner gauze assembly. Contamination on electrode Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.382",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Fault counter has exceeded limit.",
+      "soluzione": "Reset the appliance. Work through fault analysis using fault history.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.383",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Possible contamination of gas line.",
+      "soluzione": "Check gas line for contamination. Check the gas supply pressure. Replace gas fan if required. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.384",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Possible contamination of gas line.",
+      "soluzione": "Check gas line for contamination. Check the gas supply pressure. Replace gas fan if required. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.385",
+      "descrizione": "Burner in a fault state. Short circuit, signal 1, ionisation current.",
+      "causa": "BCU burner control unit faulty.",
+      "soluzione": "Check IO electrode for earth fault. If the fault persists, replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.386",
+      "descrizione": "Burner in a fault state.",
+      "causa": "BCU burner control unit faulty.",
+      "soluzione": "Replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.387",
+      "descrizione": "Burner in a fault state. Earth fault, ionisation current.",
+      "causa": "BCU burner control unit faulty.",
+      "soluzione": "Check ionisation electrode and connecting cable. If the fault persists, replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.388",
+      "descrizione": "Burner in a fault state.",
+      "causa": "BCU burner control unit faulty.",
+      "soluzione": "Replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.394",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Lead break, flue gas temperature sensor 2.",
+      "soluzione": "Check sensor and connecting cable. Replace sensor if necessary. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.395",
+      "descrizione": "Burner in a fault state.",
+      "causa": "IO electrode earth fault, BCU burner control unit faulty.",
+      "soluzione": "Check ignition electrode for earth fault. If the fault persists, replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.396",
+      "descrizione": "Burner in a fault state.",
+      "causa": "BCU burner control unit faulty.",
+      "soluzione": "Replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.399",
+      "descrizione": "Burner in a fault state.",
+      "causa": "IO electrode earth fault, BCU burner control unit faulty.",
+      "soluzione": "Check IO electrode for earth fault. If the fault persists, replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.400",
+      "descrizione": "Burner in a fault state.",
+      "causa": "BCU burner control unit faulty.",
+      "soluzione": "Replace the BCU burner control unit. Reset the appliance.  ===== PAGE 103 ===== 103 Displayed fault code System characteristics Cause Measures",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.401",
+      "descrizione": "Burner in a fault state.",
+      "causa": "IO electrode earth fault, BCU burner control unit faulty.",
+      "soluzione": "Check IO electrode for earth fault. If the fault persists, replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.402",
+      "descrizione": "Burner in a fault state.",
+      "causa": "BCU burner control unit faulty.",
+      "soluzione": "Replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.403",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Ionisation electrode earth fault, BCU burner control unit faulty.",
+      "soluzione": "Check IO electrode for earth fault. If the fault persists, replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.404",
+      "descrizione": "Burner in a fault state.",
+      "causa": "BCU burner control unit faulty.",
+      "soluzione": "Replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.405",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Ionisation electrode earth fault, BCU burner control unit faulty.",
+      "soluzione": "Check IO electrode for earth fault. If the fault persists, replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.406",
+      "descrizione": "Burner in a fault state.",
+      "causa": "BCU burner control unit faulty.",
+      "soluzione": "Replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.408",
+      "descrizione": "Burner in a fault state.",
+      "causa": "BCU burner control unit faulty.",
+      "soluzione": "Replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.410",
+      "descrizione": "Burner in a fault state.",
+      "causa": "BCU burner control unit faulty.",
+      "soluzione": "Replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.416",
+      "descrizione": "Burner locked out.",
+      "causa": "Flue gas temperature sensor incorrectly positioned.",
+      "soluzione": "Install flue gas temperature sensor correctly: See \"Repairs\". Carry out mains reset after fault has been remedied.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.417",
+      "descrizione": "Burner in a fault state.",
+      "causa": "BCU burner control unit faulty.",
+      "soluzione": "Replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.418",
+      "descrizione": "Burner in a fault state.",
+      "causa": "BCU burner control unit faulty.",
+      "soluzione": "Replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.425",
+      "descrizione": "System in normal operation, calculation out of operation.",
+      "causa": "Time synchronisation failed.",
+      "soluzione": "Set the time. If external time is used, check parameters 1504 and 508.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.430",
+      "descrizione": "Normal operation in line with set values of heat generator.",
+      "causa": "Communication error gateway.",
+      "soluzione": "Check gateway module connecting cable and power supply.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.431",
+      "descrizione": "Normal operation in line with set values of heat generator.",
+      "causa": "Communication error KNX gateway.",
+      "soluzione": "Check gateway module connecting cable and power supply.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.436",
+      "descrizione": "Normal operation Short circuit, flow sensor.",
+      "causa": "Normal operation Short circuit, flow sensor.",
+      "soluzione": "Check flow sensor.",
+      "gravita": 2,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.437",
+      "descrizione": "Flow rate not being monitored. System continues operating in normal mode with replacement value.",
+      "causa": "Lead break or short circuit, flow sensor.",
+      "soluzione": "Check connecting cable between BCU and flow sensor. Check voltage level to see if 5 V is present. Turn the ON/OFF switch on the gas condensing boiler off and back on again.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.446",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Deviation, heat generator flow temperature sensor/ high limit safety cut-out.",
+      "soluzione": "Check the flow temperature sensor/high limit safety cut-out. Check plug-in connection and lead to sensor. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.447",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Deviation, ionisation voltage signal.",
+      "soluzione": "Replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.448",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Deviation, ionisation voltage signal.",
+      "soluzione": "Replace the BCU burner control unit. Reset the appliance.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.449",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Error in scheduled program run monitoring.",
+      "soluzione": "Reset the appliance. If the fault recurs, replace the BCU burner control unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.450",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Error in scheduled program run monitoring.",
+      "soluzione": "Reset the appliance. If the fault recurs, replace the BCU burner control unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.451",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Error in scheduled program run monitoring.",
+      "soluzione": "Reset the appliance. If the fault recurs, replace the BCU burner control unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
+    {
+      "codice": "F.452",
+      "descrizione": "Burner in a fault state.",
+      "causa": "Error in scheduled program run monitoring.",
+      "soluzione": "Reset the appliance. If the fault recurs, replace the BCU burner control unit.",
+      "gravita": 3,
+      "modelli": [
+        "Vitodens 200-W"
+      ],
+      "fonte": "https://www.viessmann.co.uk/content/dam/public-brands/gb/pdf/instructions/Vitodens%20200-W%20installation%20instructions.pdf"
+    },
   ]
 };
 
@@ -8838,6 +12578,9 @@ const BOSCH_THERM4000S_CODES = [
   // "nuovo" | "dati" | "modifica" | "correzione". La pagina #/aggiornamenti
   // del sito e dell'app le mostra automaticamente.
   const versioni = [
+    { build: "v3.4.109+109", data: "28/11/2026", titolo: "Nuovi codici errore: Vaillant, Immergas, Ariston, Viessmann, Ferroli, Sime, Westen", voci: [
+      { tipo: "dati", testo: "Aggiunti 320 nuovi codici errore verificati da manuali ufficiali per 8 marche: Vaillant ecoTEC plus (+10), Immergas Victrix Omnia V2 (+48), Ariston Genus One+ NET (+51), Viessmann Vitodens 200-W (+116), Ferroli Bluehelix HiTech RRT C (+46), Sime Edea HM (+29), Westen Star Condens (+10), Beretta Ciao Green (+10). Totale catalogo: 2213 codici." }
+    ]},
     { build: "v3.4.108+108", data: "27/11/2026", titolo: "Prestazioni: scroll più fluido e dati senza duplicati", voci: [
       { tipo: "modifica", testo: "Le liste lunghe di codici errore ora vengono disegnate solo per la parte visibile (content-visibility): scorrimento più rapido nelle marche con molti codici." },
       { tipo: "dati", testo: "Unite 7 voci identiche (stesso codice e stesso contenuto) che comparivano due volte. Le varianti legittime con lo stesso codice ma contenuto diverso restano separate." }
