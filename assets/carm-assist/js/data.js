@@ -12578,6 +12578,9 @@ const BOSCH_THERM4000S_CODES = [
   // "nuovo" | "dati" | "modifica" | "correzione". La pagina #/aggiornamenti
   // del sito e dell'app le mostra automaticamente.
   const versioni = [
+    { build: "v3.4.110+110", data: "28/11/2026", titolo: "Nuovi codici errore pompe di calore: Vaillant aroTHERM, Panasonic Aquarea, Mitsubishi Ecodan, Daikin Altherma", voci: [
+      { tipo: "dati", testo: "Aggiunti 194 nuovi codici errore verificati da manuali ufficiali per 4 marche heat pump: Vaillant aroTHERM (+54), Panasonic Aquarea (+52), Mitsubishi Ecodan (+22), Daikin Altherma (+66). Totale catalogo: 2372 codici." }
+    ]},
     { build: "v3.4.109+109", data: "28/11/2026", titolo: "Nuovi codici errore: Vaillant, Immergas, Ariston, Viessmann, Ferroli, Sime, Westen", voci: [
       { tipo: "dati", testo: "Aggiunti 320 nuovi codici errore verificati da manuali ufficiali per 8 marche: Vaillant ecoTEC plus (+10), Immergas Victrix Omnia V2 (+48), Ariston Genus One+ NET (+51), Viessmann Vitodens 200-W (+116), Ferroli Bluehelix HiTech RRT C (+46), Sime Edea HM (+29), Westen Star Condens (+10), Beretta Ciao Green (+10). Totale catalogo: 2213 codici." }
     ]},

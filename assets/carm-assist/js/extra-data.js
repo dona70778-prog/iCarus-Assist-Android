@@ -3824,7 +3824,655 @@ window.CARM_EXTRA = {
             "aroTHERM VWL 85/3 A 230 V"
           ],
           "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
-        }
+        },
+    {
+      "codice": "F.022",
+      "descrizione": "Pressione acqua troppo bassa",
+      "causa": "Acqua insufficiente dell'impianto di riscaldamento.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 34 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.037",
+      "descrizione": "Errore divergenza velocita' ventilatore",
+      "causa": "Ostacolo al passaggio dell'aria del prodotto; motore del ventilatore guasto o non collegato; collegamento tra il circuito stampato principale e il circuito stampato della ventola danneggiato o interrotto.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 34 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.042",
+      "descrizione": "Errore: resistenza di codifica",
+      "causa": "La resistenza di codifica del prodotto e' guasta o manca; il valore della resistenza di codifica e' al di fuori del campo consentito; connettore X25 non collegato o non collegato correttamente.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 34 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.073",
+      "descrizione": "Errore: sensore press. acqua",
+      "causa": "Il cavo verso il sensore di pressione dell'acqua e' interrotto o e' cortocircuitato.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 34 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.086",
+      "descrizione": "Il termostato a contatto si e' aperto",
+      "causa": "Temperatura del pavimento eccessiva; il flusso attraverso il circuito del riscaldamento e' troppo basso; il circuito di riscaldamento a pannelli radianti e' chiuso.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 34 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.103",
+      "descrizione": "Errore: codice ricambio",
+      "causa": "Il parametro 'Massima interruzione corrente compressore' impostato in modo errato; il circuito stampato principale montato come ricambio o l'inverter non sono compatibili con il prodotto.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 34 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.514",
+      "descrizione": "Errore sonda: temp. entrata compressore",
+      "causa": "Sensore guasto o non collegato correttamente al circuito stampato principale.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.517",
+      "descrizione": "Errore sonda: temp. uscita compressore",
+      "causa": "Sensore guasto o non collegato correttamente al circuito stampato principale.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.519",
+      "descrizione": "Errore sonda: temperatura di ritorno",
+      "causa": "Sensore guasto o non collegato correttamente al circuito stampato principale.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.520",
+      "descrizione": "Errore sonda: temperatura di mandata",
+      "causa": "Sensore guasto o non collegato correttamente al circuito stampato principale.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.523",
+      "descrizione": "Errore sonda: VF1",
+      "causa": "Il cavo verso il sensore di temperatura VF1 e' interrotto o e' cortocircuitato.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.526",
+      "descrizione": "Errore sonda: temp. circuito ambiente EEV",
+      "causa": "Sensore guasto o non collegato correttamente al circuito stampato principale.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.539",
+      "descrizione": "Press. fluido term. troppo basso",
+      "causa": "Quantita' di refrigerante troppo piccola; portata d'aria insufficiente; nessuno sbrinamento; resistenza di riscaldamento nella vasca di raccolta della condensa difettosa; valvola deviatrice a 4 vie difettosa; motore della valvola di espansione elettronica guasto o collegamento guasto.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.554",
+      "descrizione": "Press. fluido term. non in campo operativo",
+      "causa": "Quantita' di refrigerante troppo grande o troppo piccola; particelle non condensabili nel circuito del refrigerante; valvola di espansione elettronica guasta; espansione anticipata nel campo liquido; portata troppo elevata; scambio di calore insufficiente nello scambiatore; valvola deviatrice a 4 vie difettosa; sensore di temperatura difettoso.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.585",
+      "descrizione": "Errore sonda: temper. circ. EEV",
+      "causa": "Sensore guasto o non collegato correttamente al circuito stampato principale.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.685",
+      "descrizione": "Errore di comunicazione: eBus",
+      "causa": "Prodotto non collegato alla centralina; polarita' scambiata.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 36 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.750",
+      "descrizione": "Errore connessione: compressore",
+      "causa": "Isolamento del cavo guasto; collegamento interrotto.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 36 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.751",
+      "descrizione": "Compressore: errore sovracorrente",
+      "causa": "Alimentazione di tensione del prodotto troppo bassa; scambiatore di calore lamellare o scambiatore di calore sporco.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 36 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.752",
+      "descrizione": "Errore: inverter",
+      "causa": "Il parametro 'Massima interruzione corrente compressore' impostato in modo errato; box inverter danneggiato; raffreddatore del box inverter bloccato; alimentazione di tensione difettosa.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 36 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.753",
+      "descrizione": "Errore connessione: inverter non riconosciuto",
+      "causa": "Il parametro 'Massima interruzione corrente compressore' impostato in modo errato; il collegamento tra circuito stampato principale e box inverter e' danneggiato o interrotto; il box inverter non viene acceso.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 36 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.754",
+      "descrizione": "Errore: unita' ventilatore",
+      "causa": "Il collegamento tra il circuito stampato principale e il circuito stampato della ventola e' danneggiato o interrotto; circuito stampato del ventilatore guasto.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 36 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.755",
+      "descrizione": "Errore: posizione valvola deviatrice a 4 vie non corretta",
+      "causa": "Problema meccanico o elettrico. Comandare la valvola deviatrice a 4 vie dalla centralina.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 36 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.774",
+      "descrizione": "Errore sensore: temperatura di entrata aria",
+      "causa": "La sonda di temperatura e' guasta o non e' collegata correttamente al circuito stampato principale.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 36 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "F.1288",
+      "descrizione": "Errore: sonda della temperatura del bollitore SP1",
+      "causa": "Sensore difettoso o non collegato correttamente al modulo di controllo pompa di calore VWZ AI; errore connessione: modulo accessori; errore connessione: pompa di calore.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 36 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "550",
+      "descrizione": "Errore compensazione pressione",
+      "causa": "Compensazione della pressione fuori range.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "551",
+      "descrizione": "Errore pressostato",
+      "causa": "Pressostato guasto o non collegato.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "552",
+      "descrizione": "Errore riconosciuto: pressione di esercizio",
+      "causa": "Pressione di esercizio fuori range.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "553",
+      "descrizione": "Errore riconosciuto: avvio pressione di esercizio",
+      "causa": "Pressione di esercizio all'avvio fuori range.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "561",
+      "descrizione": "Errore sensore di temperatura ingresso compressore",
+      "causa": "Sensore guasto o non collegato correttamente al circuito stampato.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "562",
+      "descrizione": "Errore sensore di temperatura uscita compressore",
+      "causa": "Sensore guasto o non collegato correttamente al circuito stampato.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "563",
+      "descrizione": "Errore sensore di temperatura scambiatore",
+      "causa": "Sensore guasto o non collegato correttamente al circuito stampato.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "564",
+      "descrizione": "Errore sensore di temperatura scambiatore",
+      "causa": "Sensore guasto o non collegato correttamente al circuito stampato.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "565",
+      "descrizione": "Errore sensore di temperatura esterna",
+      "causa": "Sensore guasto o non collegato correttamente al circuito stampato.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "566",
+      "descrizione": "Errore sensore di temperatura mandata",
+      "causa": "Sensore guasto o non collegato correttamente al circuito stampato.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "567",
+      "descrizione": "Errore sensore di temperatura ritorno",
+      "causa": "Sensore guasto o non collegato correttamente al circuito stampato.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "568",
+      "descrizione": "Errore sensore alta pressione nel circuito del refrigerante",
+      "causa": "Sensore guasto o non collegato correttamente al circuito stampato.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "569",
+      "descrizione": "Errore Bus bassa tensione inverter",
+      "causa": "Bus a bassa tensione verso inverter interrotto o guasto.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "570",
+      "descrizione": "Errore inverter spento",
+      "causa": "Inverter non alimentato o guasto.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "571",
+      "descrizione": "Errore surriscaldamento inverter",
+      "causa": "Surriscaldamento dell'inverter.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "572",
+      "descrizione": "Errore sovratensione inverter",
+      "causa": "Tensione inverter troppo elevata.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "573",
+      "descrizione": "Errore tensione troppo bassa inverter",
+      "causa": "Tensione inverter troppo bassa.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "574",
+      "descrizione": "Errore tensione troppo elevata inverter",
+      "causa": "Tensione inverter troppo elevata.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "575",
+      "descrizione": "Errore convertitore interno",
+      "causa": "Convertitore interno guasto.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "576",
+      "descrizione": "Errore sensore riscaldamento dell'inverter",
+      "causa": "Sensore di riscaldamento dell'inverter guasto.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "577",
+      "descrizione": "Errore sovraccarico dell'inverter",
+      "causa": "Sovraccarico dell'inverter.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "578",
+      "descrizione": "Errore scheda elettronica ventola",
+      "causa": "Scheda elettronica della ventola guasta.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "579",
+      "descrizione": "Errore di comunicazione: eBus",
+      "causa": "Comunicazione eBus interrotta.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "580",
+      "descrizione": "Errore portata",
+      "causa": "Portata nel circuito insufficiente.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "581",
+      "descrizione": "Errore comunicazione con inverter",
+      "causa": "Comunicazione con inverter interrotta.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "584",
+      "descrizione": "Errore valvola di espansione elettronica",
+      "causa": "Valvola di espansione elettronica guasta.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "588",
+      "descrizione": "Errore resistenza di codifica",
+      "causa": "Resistenza di codifica guasta o mancante.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "589",
+      "descrizione": "Errore circuito di protezione pavimento",
+      "causa": "Circuito di protezione pavimento intervenuto.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "590",
+      "descrizione": "Errore valvola a 4 vie",
+      "causa": "Valvola a 4 vie guasta o non funzionante.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
+    {
+      "codice": "599",
+      "descrizione": "Errore prodotto",
+      "causa": "Errore generico del prodotto.",
+      "soluzione": "Per la diagnosi consultare la tabella del manuale a pagina 35 e rivolgersi a un tecnico qualificato.",
+      "gravita": 3,
+      "modelli": [
+        "aroTHERM VWL 55/3 A 230 V",
+        "aroTHERM VWL 85/3 A 230 V"
+      ],
+      "fonte": "https://www.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/pompe-di-calore-1/installazione-arotherm-vwl-5-8-kw-0020218068-04-2034362.pdf"
+    },
       ],
       "documents": [
         {
@@ -4964,6 +5612,1066 @@ window.CARM_EXTRA.updates.push(...[
       {"nome": "Daikin Altherma 4 H F", "tipo": "Pompa di calore aria/acqua", "combustibile": "Elettrica", "potenza": "7-14", "note": "R290, mandata fino a 75 °C. Versioni Integrated da 8 e 10 kW con accumulo ACS 180/230 L."},
       {"nome": "Daikin Altherma 3 H HT", "tipo": "Pompa di calore aria/acqua alta temperatura", "combustibile": "Elettrica", "note": "Alta temperatura per sostituzione di caldaie; potenza da confermare sul listino IT."}
     ],
+      "codes": [
+    {
+      "codice": "L3",
+      "descrizione": "Circulation water temperature overheat protection",
+      "causa": "Circulation water temperature overheat protection (THW1/THW2 >= 80 C).",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "L4",
+      "descrizione": "Tank water temperature overheat protection",
+      "causa": "Tank water temperature overheat protection (THW5B >= 75 C).",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "P1",
+      "descrizione": "Room temperature thermistor (TH1A/TH1B)",
+      "causa": "Room temperature thermistor TH1A/TH1B open or short circuit.",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "P2",
+      "descrizione": "Liquid temperature thermistor (TH2)",
+      "causa": "Liquid temperature thermistor TH2 open or short circuit.",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "L5",
+      "descrizione": "Flow water temperature thermistor (THW1)",
+      "causa": "Flow water temperature thermistor THW1 open or short circuit.",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "LD",
+      "descrizione": "Boiler flow water temperature thermistor (THWB1)",
+      "causa": "Boiler flow water temperature thermistor THWB1 open or short circuit.",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "L6",
+      "descrizione": "Circulation water freeze protection",
+      "causa": "Circulation water freeze protection activated.",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "L8",
+      "descrizione": "Heating operation error",
+      "causa": "Heating operation error.",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "L9",
+      "descrizione": "Low primary circuit (Heat source side) flow",
+      "causa": "Low primary circuit (heat source side) flow rate detected by flow sensor.",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "LA",
+      "descrizione": "Pressure sensor failure",
+      "causa": "Pressure sensor failure (disconnected or loose wiring).",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "LB",
+      "descrizione": "High pressure protection",
+      "causa": "High pressure protection activated.",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "LC",
+      "descrizione": "Boiler circulation water temperature overheat protection",
+      "causa": "Boiler circulation water temperature overheat protection.",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "LE",
+      "descrizione": "Boiler operation error",
+      "causa": "Boiler operation error.",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "LF",
+      "descrizione": "Flow sensor failure",
+      "causa": "Flow sensor failure (disconnection or loose connection).",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "LH",
+      "descrizione": "Boiler circulation water freeze protection",
+      "causa": "Boiler circulation water freeze protection (flow rate reduced).",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "LJ",
+      "descrizione": "DHW operation error (type of external plate HEX)",
+      "causa": "DHW operation error (type of external plate heat exchanger).",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "LL",
+      "descrizione": "Setting errors of DIP switches on FTC control board",
+      "causa": "Setting errors of DIP switches on FTC control board.",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 2,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "P6",
+      "descrizione": "Anti-freeze protection of plate heat exchanger",
+      "causa": "Anti-freeze protection of plate heat exchanger activated.",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "E6",
+      "descrizione": "Indoor/outdoor communication failure (Reception error)",
+      "causa": "Indoor/outdoor communication failure (reception error).",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "E7",
+      "descrizione": "Indoor/outdoor communication failure (Transmission error)",
+      "causa": "Indoor/outdoor communication failure (transmission error).",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "J0",
+      "descrizione": "Indoor unit/wireless receiver communication failure",
+      "causa": "Indoor unit/wireless receiver communication failure.",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+    {
+      "codice": "EE",
+      "descrizione": "Combination error between FTC and outdoor unit",
+      "causa": "Combination error between FTC and outdoor unit (R410A outdoor unit combined incorrectly).",
+      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Mitsubishi Ecodan PUZ-WZ50VAA",
+        "Mitsubishi Ecodan PUZ-WZ60VAA"
+      ],
+      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
+    },
+      ],
+    "codes": [
+    {
+      "codice": "A1 00",
+      "descrizione": "Fasi incrociate",
+      "causa": "Fasi incrociate",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "A5 00",
+      "descrizione": "UE: Interruzione per picco di alta pressione / problema di protezione dal gelo",
+      "causa": "UE: Interruzione per picco di alta pressione / problema di protezione dal gelo",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "E1 00",
+      "descrizione": "UE: scheda difettosa",
+      "causa": "UE: scheda difettosa",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "E3 00",
+      "descrizione": "UE: Attivazione del pressostato di alta pressione (HPS)",
+      "causa": "UE: Attivazione del pressostato di alta pressione (HPS)",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "E5 00",
+      "descrizione": "UE: surriscaldamento del del compressore inverter",
+      "causa": "UE: surriscaldamento del del compressore inverter",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "E6 00",
+      "descrizione": "UE: Anomalia alla partenza del compressore",
+      "causa": "UE: Anomalia alla partenza del compressore",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "E7 00",
+      "descrizione": "UE: difetto del motore ventilatore dell'unità esterna",
+      "causa": "UE: difetto del motore ventilatore dell'unità esterna",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "E8 00",
+      "descrizione": "UE: sovratensione ingresso di alimentazione",
+      "causa": "UE: sovratensione ingresso di alimentazione",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "EA 00",
+      "descrizione": "UE: problemi di commutazione raffreddamento/riscaldamento",
+      "causa": "UE: problemi di commutazione raffreddamento/riscaldamento",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "H0 00",
+      "descrizione": "UE: problemi al sensore di tensione/corrente",
+      "causa": "UE: problemi al sensore di tensione/corrente",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "H3 00",
+      "descrizione": "OU: difetto del pressostato di alta pressione (HPS)",
+      "causa": "OU: difetto del pressostato di alta pressione (HPS)",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "H6 00",
+      "descrizione": "UE: difetto del sensore di rilevamento della posizione",
+      "causa": "UE: difetto del sensore di rilevamento della posizione",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "H8 00",
+      "descrizione": "UE: difetto del sistema di input del compressore (CT)",
+      "causa": "UE: difetto del sistema di input del compressore (CT)",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "H9 00",
+      "descrizione": "UE: difetto del termistore aria esterna",
+      "causa": "UE: difetto del termistore aria esterna",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "F3 00",
+      "descrizione": "UE: malfunzionamento del termistore di scarico 12 | Individuazione e risoluzione dei problemi Codice di errore Codice di errore dettagliato Descrizione",
+      "causa": "UE: malfunzionamento del termistore di scarico 12 | Individuazione e risoluzione dei problemi Codice di errore Codice di errore dettagliato Descrizione",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "F6 00",
+      "descrizione": "UE: Alta pressione anomala in raffreddamento",
+      "causa": "UE: Alta pressione anomala in raffreddamento",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "FA 00",
+      "descrizione": "UE: alta pressione anomala, attivazione dell' HPS",
+      "causa": "UE: alta pressione anomala, attivazione dell' HPS",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "JA 00",
+      "descrizione": "UE: difetto del sensore di alta pressione",
+      "causa": "UE: difetto del sensore di alta pressione",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "J3 00",
+      "descrizione": "UE: difetto del termistore del tubo di scarico",
+      "causa": "UE: difetto del termistore del tubo di scarico",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "J6 00",
+      "descrizione": "UE: difetto del termistore sullo scambiatore di calore",
+      "causa": "UE: difetto del termistore sullo scambiatore di calore",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "J6 07",
+      "descrizione": "UE: difetto del termistore dello scambiatore di calore",
+      "causa": "UE: difetto del termistore dello scambiatore di calore",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "L3 00",
+      "descrizione": "UE:elevata temperatura del quadro elettrico",
+      "causa": "UE:elevata temperatura del quadro elettrico",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "L4 00",
+      "descrizione": "UE: elevata temperatura del corpo alettato sulla scheda inverter",
+      "causa": "UE: elevata temperatura del corpo alettato sulla scheda inverter",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "L5 00",
+      "descrizione": "UE: sovracorrente istantanea sull' inverter (DC)",
+      "causa": "UE: sovracorrente istantanea sull' inverter (DC)",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "P4 00",
+      "descrizione": "UE: difetto del sensore di temperatura sul corpo alettato",
+      "causa": "UE: difetto del sensore di temperatura sul corpo alettato",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "U0 00",
+      "descrizione": "UE: quantità di refrigerante insufficiente",
+      "causa": "UE: quantità di refrigerante insufficiente",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "U2 00",
+      "descrizione": "UE: difetto nella tensione di alimentazione elettrica",
+      "causa": "UE: difetto nella tensione di alimentazione elettrica",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "U7 00",
+      "descrizione": "UE: difetto di comunicazione tra CPU principale e CPU INV",
+      "causa": "UE: difetto di comunicazione tra CPU principale e CPU INV",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "7H 01",
+      "descrizione": "Problemi con il flusso dell' acqua",
+      "causa": "Problemi con il flusso dell' acqua",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "7H 04",
+      "descrizione": "Problemi di flusso durante la produzione di acqua calda sanitaria",
+      "causa": "Problemi di flusso durante la produzione di acqua calda sanitaria",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "7H 05",
+      "descrizione": "Problemi con la portata acqua durante il riscaldamento/ campionamento",
+      "causa": "Problemi con la portata acqua durante il riscaldamento/ campionamento",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "7H 06",
+      "descrizione": "Problemi con il flusso dell' acqua durante il raffreddamento/sbrinamento 12 | Individuazione e risoluzione dei problemi Codice di errore Codice di errore dettagliato Descrizione",
+      "causa": "Problemi con il flusso dell' acqua durante il raffreddamento/sbrinamento 12 | Individuazione e risoluzione dei problemi Codice di errore Codice di errore dettagliato Descrizione",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "7H 07",
+      "descrizione": "Problemi con il flusso dell' acqua. Sblocco della pompa attivo",
+      "causa": "Problemi con il flusso dell' acqua. Sblocco della pompa attivo",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "80 00",
+      "descrizione": "Problemi al sensore di temperatura acqua di ritorno",
+      "causa": "Problemi al sensore di temperatura acqua di ritorno",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "81 00",
+      "descrizione": "Problemi al sensore di temperatura acqua di mandata",
+      "causa": "Problemi al sensore di temperatura acqua di mandata",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "89 01",
+      "descrizione": "Scambiatore di calore congelato",
+      "causa": "Scambiatore di calore congelato",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "89 02",
+      "descrizione": "Scambiatore di calore congelato",
+      "causa": "Scambiatore di calore congelato",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "89 03",
+      "descrizione": "Scambiatore di calore congelato",
+      "causa": "Scambiatore di calore congelato",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "8F 00",
+      "descrizione": "Aumento anomalo della temperatura dell'acqua di uscita (ACS)",
+      "causa": "Aumento anomalo della temperatura dell'acqua di uscita (ACS)",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "8H 00",
+      "descrizione": "Aumento anomalo della temperatura dell'acqua di uscita",
+      "causa": "Aumento anomalo della temperatura dell'acqua di uscita",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "8H 03",
+      "descrizione": "Surriscaldamento circuito acqua (termostato)",
+      "causa": "Surriscaldamento circuito acqua (termostato)",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "AA 01",
+      "descrizione": "Surriscaldamento del riscaldatore di riserva",
+      "causa": "Surriscaldamento del riscaldatore di riserva",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "AA 02",
+      "descrizione": "Surriscaldamento del riscaldatore di riserva esterno",
+      "causa": "Surriscaldamento del riscaldatore di riserva esterno",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "AC 00",
+      "descrizione": "Temperatura eccessiva del surriscaldatore",
+      "causa": "Temperatura eccessiva del surriscaldatore",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "AH 00",
+      "descrizione": "La funzione di disinfezione del serbatoio non è stata completata correttamente",
+      "causa": "La funzione di disinfezione del serbatoio non è stata completata correttamente",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "AJ 03",
+      "descrizione": "Troppo tempo richiesto per la produzione di ACS",
+      "causa": "Troppo tempo richiesto per la produzione di ACS",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "C0 00",
+      "descrizione": "Rilevata portata acqua mentre la pompa è su DISATTIVATO",
+      "causa": "Rilevata portata acqua mentre la pompa è su DISATTIVATO",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "C0 01",
+      "descrizione": "Difetto di rilevazione del flussostato",
+      "causa": "Difetto di rilevazione del flussostato",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "C0 02",
+      "descrizione": "Difetto di rilevazione del flussostato",
+      "causa": "Difetto di rilevazione del flussostato",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "C4 00",
+      "descrizione": "Problemi al sensore di temperatura dello scambiatore di calore",
+      "causa": "Problemi al sensore di temperatura dello scambiatore di calore",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "CJ 02",
+      "descrizione": "Problemi al sensore della temperatura ambiente 12 | Individuazione e risoluzione dei problemi Codice di errore Codice di errore dettagliato Descrizione",
+      "causa": "Problemi al sensore della temperatura ambiente 12 | Individuazione e risoluzione dei problemi Codice di errore Codice di errore dettagliato Descrizione",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "EC 00",
+      "descrizione": "Aumento anomalo della temperatura serbatoio",
+      "causa": "Aumento anomalo della temperatura serbatoio",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "EC 04",
+      "descrizione": "Preriscaldamento del serbatoio",
+      "causa": "Preriscaldamento del serbatoio",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "H1 00",
+      "descrizione": "Problemi al sensore della temperatura esterna",
+      "causa": "Problemi al sensore della temperatura esterna",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "HC 00",
+      "descrizione": "Problemi al sensore di temperatura serbatoio",
+      "causa": "Problemi al sensore di temperatura serbatoio",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "HJ 10",
+      "descrizione": "Anomalia del sensore di pressione acqua",
+      "causa": "Anomalia del sensore di pressione acqua",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "JA 17",
+      "descrizione": "Anomalia al sensore di pressione del refrigerante",
+      "causa": "Anomalia al sensore di pressione del refrigerante",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "U3 00",
+      "descrizione": "Funzione di asciugatura del massetto non completata",
+      "causa": "Funzione di asciugatura del massetto non completata",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "U4 00",
+      "descrizione": "Problemi di comunicazione tra unità interna ed esterna",
+      "causa": "Problemi di comunicazione tra unità interna ed esterna",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "U5 00",
+      "descrizione": "Problemi di comunicazione dell'interfaccia utente",
+      "causa": "Problemi di comunicazione dell'interfaccia utente",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "U8 01",
+      "descrizione": "Connessione persa con l'adattatore LAN",
+      "causa": "Connessione persa con l'adattatore LAN",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "U8 02",
+      "descrizione": "Connessione persa con il termostato ambiente",
+      "causa": "Connessione persa con il termostato ambiente",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "U8 03",
+      "descrizione": "Nessun collegamento con il termostato ambiente",
+      "causa": "Nessun collegamento con il termostato ambiente",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "UA 17",
+      "descrizione": "Problema scelta tipo di serbatoio",
+      "causa": "Problema scelta tipo di serbatoio",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "UA 21",
+      "descrizione": "Incompatibilità tra scheda Hydrobox e scheda aggiuntiva",
+      "causa": "Incompatibilità tra scheda Hydrobox e scheda aggiuntiva",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    {
+      "codice": "UA 22",
+      "descrizione": "Problemi di comunicazione tra Control Box e Option Box INFORMAZIONI Se un surriscaldatore si surriscalda e viene disabilitato dalla sicurezza termostatica, l'unità non segnalerà direttamente un errore. Controllare se il surriscaldatore è ancora in funzione qualora si dovessero rilevare uno o più fra gli errori seguenti: ▪Il funzionamento Powerful impiega un tempo molto lungo per effettuare il riscaldamento e viene visualizzato il codice errore AJ-03. ▪Durante il funzionamento anti-legionella (settimanale), appare il codice AH-00 perché l'unità non riesce a raggiungere la temperatura richiesta necessaria per la disinfezione del serbatoio. INFORMAZIONI Un surriscaldatore difettoso avrà un impatto sulla misurazione energia e sul controllo consumo elettrico. 12 | Individuazione e risoluzione dei problemi NOTA Se la portata acqua minima è più bassa del valore riportato nella tabella sotto, l'unità interrompe momentaneamente il funzionamento e l'interfaccia utente visualizza l'errore 7H-01. Dopo un certo tempo, questo errore si resetta automaticamente e l'unità riprende il funzionamento. Portata minima richiesta 12 l/min INFORMAZIONI L'errore AJ-03 viene resettato automaticamente a partire dal momento in cui è presente un riscaldamento serbatoio normale. INFORMAZIONI L'interfaccia utente dell'unità interna mostrerà come resettare il codice di errore. 13 | Smaltimento 13 Smaltimento NOTA NON cercare di smontare il sistema da soli: lo smontaggio del sistema, nonché il trattamento del refrigerante, dell'olio e di qualsiasi altra parte, DEVONO essere eseguiti in conformità alla legislazione applicabile. Le unità DEVONO essere trattate presso una struttura specializzata per il riutilizzo, il riciclaggio e il recupero dei materiali. 13.1 Panoramica: Smaltimento Flusso di lavoro tipico Lo smaltimento del sistema, tipicamente, si compone delle fasi seguenti: 1 Evacuazione del sistema con la pompa. 2 Consegna del sistema a una struttura specializzata. INFORMAZIONI Per maggiori informazioni, consultare il manuale di riparazione. 13.2 Per l'evacuazione con la pompa Esempio: Per proteggere l'ambiente, arrestare la pompa quando si deve spostare l'unità o la si deve rottamare. PERICOLO: RISCHIO DI ESPLOSIONE Arresto della pompa – Perdita di refrigerante. Qualora si voglia arrestare la pompa e vi sia una perdita nel circuito del refrigerante: ▪NON utilizzare la funzione automatica di evacuazione mediante pompa, con cui è possibile raccogliere tutto il refrigerante del sistema nell'unità esterna. Conseguenza possibile: Autocombustione ed esplosione del compressore poiché dell'aria è entrata nel compressore in funzione. ▪Utilizzare un sistema di recupero separato affinché il compressore dell'unità NON debba essere messo in funzione. NOTA Durante l'operazione di evacuazione del refrigerante con la pompa, arrestare il compressore prima di rimuovere la tubazione del refrigerante. Se il compressore è ancora in funzione e la valvola di arresto è aperta durante l'evacuazione del refrigerante con la pompa, verrà aspirata aria nel sistema. A causa della pressione anomala nel ciclo del refrigerante si può verificare la rottura del compressore o il danneggiamento del sistema. L'operazione di evacuazione del refrigerante con la pompa estrae tutto il refrigerante dal sistema e lo invia nell'unità esterna. 1 Rimuovere il coperchio della valvola di arresto del liquido e dalla valvola di arresto del gas. 2 Installare un collettore sulla valvola di arresto del gas. 3 Eseguire l'operazione di raffreddamento forzato. Vedere \"13.3 Avvio e arresto del raffreddamento forzato\" [4 223]. 13 | Smaltimento 4 Trascorsi da 5 a 10 minuti (bastano 1 o 2 minuti in presenza di temperature ambiente molto rigide (<−10°C)), chiudere la valvola di arresto del liquido con una chiave esagonale. 5 Controllare sul manometro se è stato raggiunto il vuoto. 6 Dopo 2-3 minuti, chiudere la valvola di arresto del gas e interrompere l'operazione di raffreddamento forzato. a c b d d e a Valvola di arresto del liquido b Direzione di chiusura c Chiave esagonale d Coperchio delle valvole e Valvola di arresto del gas 13.3 Avvio e arresto del raffreddamento forzato 1 Portare l'alimentazione su DISATTIVATO. 2 Rimuovere il coperchio del quadro elettrico. 2× 3 Rimuovere il coperchio della scheda di servizio. 1 2 3 L N L N PWR HEAT COOL 4 3 2 1 2 1 E D C B A A 1 2 3 4 5 SW1 SW3 SW2 SW5 SW6 SW4 S501 S502 S2 1× 4 Impostare i microinterruttori SW5 e SW6 su DISATTIVATO. 5 Impostare il microinterruttore SW2 su FREDDO. 6 Ricollegare il coperchio della scheda di servizio. 7 Riportare l'alimentazione su ATTIVATO. Passare alla fase seguente entro 3 minuti dal riavvio. 8 Per avviare il raffreddamento forzato, premere l'interruttore del funzionamento del raffreddamento forzato SW1. 9 Per arrestare il raffreddamento forzato, premere nuovamente l'interruttore del funzionamento del raffreddamento forzato SW1. 13 | Smaltimento 10 Portare l'alimentazione su DISATTIVATO, rimuovere il coperchio del quadro elettrico e il coperchio della scheda di servizio e riportare i microinterruttori SW5, SW6 e SW2 nella loro posizione originale. 11 Riattaccare il coperchio della scheda di servizio e il coperchio del quadro elettrico e riportare l'alimentazione su ATTIVATO. NOTA Prestare attenzione a che, durante l'esecuzione dell'operazione di raffreddamento forzato, la temperatura dell'acqua rimanga più alta di 5°C (vedere la lettura della temperatura data dall'unità interna). Per ottenere questa condizione, si possono attivare per esempio tutti i ventilatori dei ventilconvettori. 14 | Dati tecnici 14 Dati tecnici È disponibile un sottoinsieme dei dati tecnici più recenti sul sito web regionale Daikin (accessibile al pubblico). L'insieme completo dei dati tecnici più recenti è disponibile sul Daikin Business Portal (richiesta autenticazione). 14.1 Schema delle tubazioni: Unità esterna R2T 7.0 CuT 7.0 CuT 7.0 CuT 7.0 CuT 7.0 CuT 7.0 CuT 12.7 CuT 12.7 CuT 12.7 CuT 6.4 CuT 6.4 CuT 6.4 CuT 6.4 CuT 4.0 CuT 4.0 CuT 9.5 CuT 15.9 CuT 3D110394 9.5 CuT 12.7 CuT 15.9 CuT 6.4 CuT S1PH Y1E R1T R3T M1C Y1S 4.0 CuT M1F b a c d e f g h i j k k g g a Tubazioni da posare in loco (liquido: connessione svasata Ø6,4 mm) b Tubazioni in loco (gas: connessione svasata Ø15,9 mm) c Valvola di arresto (liquido) d Valvola di arresto con apertura di servizio (gas) e Filtro f Silenziatore con filtro g Tubo capillare h Scambiatore di calore i Accumulatore j Accumulatore del compressore k Silenziatore M1C Compressore M1F Ventola R1T Termistore (aria esterna) R2T Termistore (scambiatore di calore) R3T Termistore (scarico compressore) S1PH Pressostato alta pressione (resettaggio automatico) Y1E Valvola d'espansione elettronica Y1S Elettrovalvola (valvola a 4 vie)(ATTIVATA: raffreddamento) Riscaldamento Raffreddamento 14 | Dati tecnici 14.2 Schema delle tubazioni: Unità interna 3D111541A R2T R4T B1PW B2PR R1T R3T A C e e C f i g m a2 a1 h l k d h j c1 b2 c2 b1 B i A Lato acqua B Lato refrigerante C Installato in loco a1 ENTRATA acqua riscaldamento ambiente a2 USCITA acqua riscaldamento ambiente b1 ENTRATA refrigerante gassoso (modo riscaldamento; condensatore) b2 USCITA refrigerante liquido (modo riscaldamento; condensatore) c1 ENTRATA refrigerante liquido (modo raffreddamento; evaporatore) c2 USCITA refrigerante gassoso (modo raffreddamento; evaporatore) d Scambiatore di calore a piastre e Valvola di intercettazione per l'assistenza f Filtro magnetico/separatore di sporcizia g Valvola di sicurezza h Spurgo aria i Valvola di scarico j Sensore flusso k Serbatoio di espansione l Riscaldatore di riserva m Pompa B1PW Sensore pressione acqua riscaldamento ambiente B2PR Sensore di pressione refrigerante R1T Termistore (scambiatore di calore – USCITA acqua) R2T Termistore (riscaldatore di riserva – USCITA acqua) R3T Termistore (refrigerante liquido) R4T Termistore (scambiatore di calore – ENTRATA acqua) Connessione a vite Connessione svasata Connettore a sganciamento rapido Connessione brasata 14 | Dati tecnici",
+      "causa": "Problemi di comunicazione tra Control Box e Option Box INFORMAZIONI Se un surriscaldatore si surriscalda e viene disabilitato dalla sicurezza termostatica, l'unità non segnalerà direttamente un errore. Controllare se il surriscaldatore è ancora in funzione qualora si dovessero rilevare uno o più fra gli errori seguenti: ▪Il funzionamento Powerful impiega un tempo molto lungo per effettuare il riscaldamento e viene visualizzato il codice errore AJ-03. ▪Durante il funzionamento anti-legionella (settimanale), appare il codice AH-00 perché l'unità non riesce a raggiungere la temperatura richiesta necessaria per la disinfezione del serbatoio. INFORMAZIONI Un surriscaldatore difettoso avrà un impatto sulla misurazione energia e sul controllo consumo elettrico. 12 | Individuazione e risoluzione dei problemi NOTA Se la portata acqua minima è più bassa del valore riportato nella tabella sotto, l'unità interrompe momentaneamente il funzionamento e l'interfaccia utente visualizza l'errore 7H-01. Dopo un certo tempo, questo errore si resetta automaticamente e l'unità riprende il funzionamento. Portata minima richiesta 12 l/min INFORMAZIONI L'errore AJ-03 viene resettato automaticamente a partire dal momento in cui è presente un riscaldamento serbatoio normale. INFORMAZIONI L'interfaccia utente dell'unità interna mostrerà come resettare il codice di errore. 13 | Smaltimento 13 Smaltimento NOTA NON cercare di smontare il sistema da soli: lo smontaggio del sistema, nonché il trattamento del refrigerante, dell'olio e di qualsiasi altra parte, DEVONO essere eseguiti in conformità alla legislazione applicabile. Le unità DEVONO essere trattate presso una struttura specializzata per il riutilizzo, il riciclaggio e il recupero dei materiali. 13.1 Panoramica: Smaltimento Flusso di lavoro tipico Lo smaltimento del sistema, tipicamente, si compone delle fasi seguenti: 1 Evacuazione del sistema con la pompa. 2 Consegna del sistema a una struttura specializzata. INFORMAZIONI Per maggiori informazioni, consultare il manuale di riparazione. 13.2 Per l'evacuazione con la pompa Esempio: Per proteggere l'ambiente, arrestare la pompa quando si deve spostare l'unità o la si deve rottamare. PERICOLO: RISCHIO DI ESPLOSIONE Arresto della pompa – Perdita di refrigerante. Qualora si voglia arrestare la pompa e vi sia una perdita nel circuito del refrigerante: ▪NON utilizzare la funzione automatica di evacuazione mediante pompa, con cui è possibile raccogliere tutto il refrigerante del sistema nell'unità esterna. Conseguenza possibile: Autocombustione ed esplosione del compressore poiché dell'aria è entrata nel compressore in funzione. ▪Utilizzare un sistema di recupero separato affinché il compressore dell'unità NON debba essere messo in funzione. NOTA Durante l'operazione di evacuazione del refrigerante con la pompa, arrestare il compressore prima di rimuovere la tubazione del refrigerante. Se il compressore è ancora in funzione e la valvola di arresto è aperta durante l'evacuazione del refrigerante con la pompa, verrà aspirata aria nel sistema. A causa della pressione anomala nel ciclo del refrigerante si può verificare la rottura del compressore o il danneggiamento del sistema. L'operazione di evacuazione del refrigerante con la pompa estrae tutto il refrigerante dal sistema e lo invia nell'unità esterna. 1 Rimuovere il coperchio della valvola di arresto del liquido e dalla valvola di arresto del gas. 2 Installare un collettore sulla valvola di arresto del gas. 3 Eseguire l'operazione di raffreddamento forzato. Vedere \"13.3 Avvio e arresto del raffreddamento forzato\" [4 223]. 13 | Smaltimento 4 Trascorsi da 5 a 10 minuti (bastano 1 o 2 minuti in presenza di temperature ambiente molto rigide (<−10°C)), chiudere la valvola di arresto del liquido con una chiave esagonale. 5 Controllare sul manometro se è stato raggiunto il vuoto. 6 Dopo 2-3 minuti, chiudere la valvola di arresto del gas e interrompere l'operazione di raffreddamento forzato. a c b d d e a Valvola di arresto del liquido b Direzione di chiusura c Chiave esagonale d Coperchio delle valvole e Valvola di arresto del gas 13.3 Avvio e arresto del raffreddamento forzato 1 Portare l'alimentazione su DISATTIVATO. 2 Rimuovere il coperchio del quadro elettrico. 2× 3 Rimuovere il coperchio della scheda di servizio. 1 2 3 L N L N PWR HEAT COOL 4 3 2 1 2 1 E D C B A A 1 2 3 4 5 SW1 SW3 SW2 SW5 SW6 SW4 S501 S502 S2 1× 4 Impostare i microinterruttori SW5 e SW6 su DISATTIVATO. 5 Impostare il microinterruttore SW2 su FREDDO. 6 Ricollegare il coperchio della scheda di servizio. 7 Riportare l'alimentazione su ATTIVATO. Passare alla fase seguente entro 3 minuti dal riavvio. 8 Per avviare il raffreddamento forzato, premere l'interruttore del funzionamento del raffreddamento forzato SW1. 9 Per arrestare il raffreddamento forzato, premere nuovamente l'interruttore del funzionamento del raffreddamento forzato SW1. 13 | Smaltimento 10 Portare l'alimentazione su DISATTIVATO, rimuovere il coperchio del quadro elettrico e il coperchio della scheda di servizio e riportare i microinterruttori SW5, SW6 e SW2 nella loro posizione originale. 11 Riattaccare il coperchio della scheda di servizio e il coperchio del quadro elettrico e riportare l'alimentazione su ATTIVATO. NOTA Prestare attenzione a che, durante l'esecuzione dell'operazione di raffreddamento forzato, la temperatura dell'acqua rimanga più alta di 5°C (vedere la lettura della temperatura data dall'unità interna). Per ottenere questa condizione, si possono attivare per esempio tutti i ventilatori dei ventilconvettori. 14 | Dati tecnici 14 Dati tecnici È disponibile un sottoinsieme dei dati tecnici più recenti sul sito web regionale Daikin (accessibile al pubblico). L'insieme completo dei dati tecnici più recenti è disponibile sul Daikin Business Portal (richiesta autenticazione). 14.1 Schema delle tubazioni: Unità esterna R2T 7.0 CuT 7.0 CuT 7.0 CuT 7.0 CuT 7.0 CuT 7.0 CuT 12.7 CuT 12.7 CuT 12.7 CuT 6.4 CuT 6.4 CuT 6.4 CuT 6.4 CuT 4.0 CuT 4.0 CuT 9.5 CuT 15.9 CuT 3D110394 9.5 CuT 12.7 CuT 15.9 CuT 6.4 CuT S1PH Y1E R1T R3T M1C Y1S 4.0 CuT M1F b a c d e f g h i j k k g g a Tubazioni da posare in loco (liquido: connessione svasata Ø6,4 mm) b Tubazioni in loco (gas: connessione svasata Ø15,9 mm) c Valvola di arresto (liquido) d Valvola di arresto con apertura di servizio (gas) e Filtro f Silenziatore con filtro g Tubo capillare h Scambiatore di calore i Accumulatore j Accumulatore del compressore k Silenziatore M1C Compressore M1F Ventola R1T Termistore (aria esterna) R2T Termistore (scambiatore di calore) R3T Termistore (scarico compressore) S1PH Pressostato alta pressione (resettaggio automatico) Y1E Valvola d'espansione elettronica Y1S Elettrovalvola (valvola a 4 vie)(ATTIVATA: raffreddamento) Riscaldamento Raffreddamento 14 | Dati tecnici 14.2 Schema delle tubazioni: Unità interna 3D111541A R2T R4T B1PW B2PR R1T R3T A C e e C f i g m a2 a1 h l k d h j c1 b2 c2 b1 B i A Lato acqua B Lato refrigerante C Installato in loco a1 ENTRATA acqua riscaldamento ambiente a2 USCITA acqua riscaldamento ambiente b1 ENTRATA refrigerante gassoso (modo riscaldamento; condensatore) b2 USCITA refrigerante liquido (modo riscaldamento; condensatore) c1 ENTRATA refrigerante liquido (modo raffreddamento; evaporatore) c2 USCITA refrigerante gassoso (modo raffreddamento; evaporatore) d Scambiatore di calore a piastre e Valvola di intercettazione per l'assistenza f Filtro magnetico/separatore di sporcizia g Valvola di sicurezza h Spurgo aria i Valvola di scarico j Sensore flusso k Serbatoio di espansione l Riscaldatore di riserva m Pompa B1PW Sensore pressione acqua riscaldamento ambiente B2PR Sensore di pressione refrigerante R1T Termistore (scambiatore di calore – USCITA acqua) R2T Termistore (riscaldatore di riserva – USCITA acqua) R3T Termistore (refrigerante liquido) R4T Termistore (scambiatore di calore – ENTRATA acqua) Connessione a vite Connessione svasata Connettore a sganciamento rapido Connessione brasata 14 | Dati tecnici",
+      "soluzione": "Consultare il manuale Daikin Altherma e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Daikin Altherma 4 H F",
+        "Daikin Altherma 3 H HT"
+      ],
+      "fonte": "https://my.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/EHBHX-D6V9W,ERGA04-08DVA_4PIT618958-1_Installer%20reference%20guide_Italian.pdf"
+    },
+    ],
     "documents": [
       {"titolo": "Daikin - Catalogo Residenziale 2026 (IT)", "tipo": "Catalogo", "pdf": "https://daikin.it/content/dam/global-assets/DACI-Internet/Download/residenziale/Catalogo%20Residenziale%202026_%2009-04.pdf"}
     ]
@@ -4981,6 +6689,632 @@ window.CARM_EXTRA.updates.push(...[
       {"nome": "Panasonic Aquarea Generazione L", "tipo": "Pompa di calore aria/acqua", "combustibile": "Elettrica", "note": "R290 (GWP 0,02), A+++ a 35 °C; versioni monoblocco e split idraulico. Taglie da completare dal catalogo 2026."},
       {"nome": "Panasonic Aquarea DHW", "tipo": "Pompa di calore per ACS", "combustibile": "Elettrica", "note": "Produzione di acqua calda sanitaria con refrigerante naturale R290."}
     ],
+      "codes": [
+    {
+      "codice": "H12",
+      "descrizione": "Capacity mismatch",
+      "causa": "Capacity mismatch between indoor and outdoor units.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H15",
+      "descrizione": "Compressor sensor error",
+      "causa": "Compressor sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H20",
+      "descrizione": "Pump error",
+      "causa": "Pump error (water pump abnormality).",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H23",
+      "descrizione": "Refrigerant sensor error",
+      "causa": "Refrigerant sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H27",
+      "descrizione": "Service valve error",
+      "causa": "Service valve error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H28",
+      "descrizione": "Solar sensor error",
+      "causa": "Solar sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H31",
+      "descrizione": "Pool sensor error",
+      "causa": "Pool sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H36",
+      "descrizione": "Buffer tank sensor error",
+      "causa": "Buffer tank sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H38",
+      "descrizione": "Brand mismatch error",
+      "causa": "Brand mismatch error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H42",
+      "descrizione": "Low pressure protection",
+      "causa": "Low pressure protection.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H43",
+      "descrizione": "Zone 1 sensor error",
+      "causa": "Zone 1 sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H44",
+      "descrizione": "Zone 2 sensor error",
+      "causa": "Zone 2 sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H62",
+      "descrizione": "Water flow error",
+      "causa": "Water flow error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H63",
+      "descrizione": "Low pressure sensor error",
+      "causa": "Low pressure sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H64",
+      "descrizione": "High pressure sensor error",
+      "causa": "High pressure sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H65",
+      "descrizione": "Deice water circulation error",
+      "causa": "Deice water circulation error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H67",
+      "descrizione": "External thermistor 1 error",
+      "causa": "External thermistor 1 error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H68",
+      "descrizione": "External thermistor 2 error",
+      "causa": "External thermistor 2 error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H70",
+      "descrizione": "Back-up heater OLP error",
+      "causa": "Back-up heater OLP error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H72",
+      "descrizione": "Tank sensor error",
+      "causa": "Tank sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H74",
+      "descrizione": "PCB communication error",
+      "causa": "PCB communication error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H75",
+      "descrizione": "Low water temp protection",
+      "causa": "Low water temp protection.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H76",
+      "descrizione": "RC-Indoor communication error",
+      "causa": "RC-Indoor communication error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H90",
+      "descrizione": "Indoor-Outdoor communication error",
+      "causa": "Indoor-Outdoor communication error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H91",
+      "descrizione": "Tank heater OLP error",
+      "causa": "Tank heater OLP error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H95",
+      "descrizione": "Voltage connection error",
+      "causa": "Voltage connection error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H98",
+      "descrizione": "High pressure protection",
+      "causa": "High pressure protection.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "H99",
+      "descrizione": "Indoor freeze prevention",
+      "causa": "Indoor freeze prevention.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F12",
+      "descrizione": "Pressure switch activate",
+      "causa": "Pressure switch activate.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F14",
+      "descrizione": "Poor compressor rotation",
+      "causa": "Poor compressor rotation.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F15",
+      "descrizione": "Fan motor lock error",
+      "causa": "Fan motor lock error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F16",
+      "descrizione": "Current protection",
+      "causa": "Current protection.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F20",
+      "descrizione": "Compressor overload protection",
+      "causa": "Compressor overload protection.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F22",
+      "descrizione": "Transistor module overload protection",
+      "causa": "Transistor module overload protection.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F23",
+      "descrizione": "DC peak",
+      "causa": "DC peak.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F24",
+      "descrizione": "Refrigerant cycle error",
+      "causa": "Refrigerant cycle error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F25",
+      "descrizione": "Cool / heat cycle error",
+      "causa": "Cool / heat cycle error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F27",
+      "descrizione": "Pressure switch error",
+      "causa": "Pressure switch error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F29",
+      "descrizione": "Low discharge super heat",
+      "causa": "Low discharge super heat.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F30",
+      "descrizione": "Water outlet sensor 2 error",
+      "causa": "Water outlet sensor 2 error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F32",
+      "descrizione": "Internal thermostat error",
+      "causa": "Internal thermostat error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F36",
+      "descrizione": "Outdoor ambient sensor error",
+      "causa": "Outdoor ambient sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F37",
+      "descrizione": "Water inlet sensor error",
+      "causa": "Water inlet sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F40",
+      "descrizione": "Outdoor discharge sensor error",
+      "causa": "Outdoor discharge sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F41",
+      "descrizione": "Power factor correction error",
+      "causa": "Power factor correction error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F42",
+      "descrizione": "Outdoor heat exchanger sensor error",
+      "causa": "Outdoor heat exchanger sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F43",
+      "descrizione": "Outdoor defrost sensor error",
+      "causa": "Outdoor defrost sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F45",
+      "descrizione": "Water outlet sensor error",
+      "causa": "Water outlet sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F46",
+      "descrizione": "Current transformer disconnection",
+      "causa": "Current transformer disconnection.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F48",
+      "descrizione": "Evaporator outlet sensor error",
+      "causa": "Evaporator outlet sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F49",
+      "descrizione": "Bypass outlet sensor error",
+      "causa": "Bypass outlet sensor error.",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+    {
+      "codice": "F95",
+      "descrizione": "Cooling high pressure error",
+      "causa": "Cooling high pressure error (system locked in COOL mode).",
+      "soluzione": "Consultare il manuale Panasonic Aquarea e rivolgersi al centro assistenza autorizzato.",
+      "gravita": 3,
+      "modelli": [
+        "Panasonic Aquarea Generazione L",
+        "Panasonic Aquarea DHW"
+      ],
+      "fonte": "https://www.livin.co.uk/media/12656/panasonic-aquarea-handover-pack.pdf"
+    },
+      ],
     "documents": [
       {"titolo": "Panasonic Aquarea - Leaflet 2026 (IT)", "tipo": "Catalogo", "pdf": "https://www.panasonicproclub.com/uploads/IT/catalogues/Leaflet_Aquarea_2026.pdf"}
     ]
