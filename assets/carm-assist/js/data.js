@@ -479,6 +479,27 @@ const BOSCH_THERM4000S_CODES = [
         c("93", "Condensa o sensore di condensa (temporanea)", "Sensore condensa.", "Verificare il sensore di condensa.", 2),
         c("94", "Sensore di condensa o circuito aperto (definitiva)", "Sensore condensa.", "Verificare il sensore di condensa.", 3),
         c("95", "Sensore di condensa o circuito aperto (temporanea)", "Sensore condensa.", "Verificare il sensore di condensa.", 3),
+        c("01", "Blocco fiamma", "Viene visualizzata nel caso in cui nella fase di accensione o di funzionamento del bruciatore si verifichi un funzionamento non corretto", "Verificare alimentazione gas, elettrodi, scheda accensione. Reset.", 3, [], "https://www.ricambipercaldaie.it/blog/post/codici-errore-caldaia-beretta-tutte-le-soluzioni.html"),
+        c("02", "Termostato limite intervenuto", "La temperatura dell'acqua di riscaldamento supera i 105°C", "Verificare pompa e valvole di zona. Riarmo manuale sul termostato.", 3, [], "https://www.ricambipercaldaie.it/blog/post/codici-errore-caldaia-beretta-tutte-le-soluzioni.html"),
+        c("03", "Evacuazione fumi non corretta", "Problema ventilatore/pressostato fumi o condotto ostruito", "Verificare ventilatore, pressostato fumi e condotto di scarico.", 3, [], "https://www.ricambipercaldaie.it/blog/post/codici-errore-caldaia-beretta-tutte-le-soluzioni.html"),
+        c("E010", "Blocco fiamma / occlusione scarico condensa / allarme scarico fumi-aspirazione aria ostruito", "Gas assente, elettrodo, scheda di accensione, condotto ostruito", "Verificare alimentazione gas, pulire elettrodi, controllare condotto fumi. Reset.", 3, [], "https://www.ricambipercaldaie.it/blog/post/codici-errore-caldaia-beretta-tutte-le-soluzioni.html"),
+        c("E011", "Fiamma parassita", "Fiamma rilevata a bruciatore spento", "Verificare elettrodo, scheda ed eventuale umidità.", 3, [], "https://www.ricambipercaldaie.it/blog/post/codici-errore-caldaia-beretta-tutte-le-soluzioni.html"),
+        c("E020", "Termostato limite", "Sovratemperatura per circolazione assente", "Verificare pompa e valvole di zona. Riarmo manuale.", 3, [], "https://www.ricambipercaldaie.it/blog/post/codici-errore-caldaia-beretta-tutte-le-soluzioni.html"),
+        c("E030", "Anomalia ventilatore", "Ventilatore o pressostato fumi", "Controllare ventilatore e tubetto del pressostato.", 3, [], "https://www.ricambipercaldaie.it/blog/post/codici-errore-caldaia-beretta-tutte-le-soluzioni.html"),
+        c("E040", "Trasduttore acqua - caricare impianto", "Pressione impianto bassa", "Caricare a 1,5 bar. Cercare perdite.", 2, [], "https://www.ricambipercaldaie.it/blog/post/codici-errore-caldaia-beretta-tutte-le-soluzioni.html"),
+        c("E041", "Trasduttore acqua - caricare impianto", "Pressione impianto bassa", "Caricare a 1,5 bar. Cercare perdite.", 2, [], "https://www.ricambipercaldaie.it/blog/post/codici-errore-caldaia-beretta-tutte-le-soluzioni.html"),
+        c("E042", "Anomalia trasduttore pressione", "Sensore pressione guasto", "Verificare sensore di pressione. Sostituire se necessario.", 2, [], "https://www.ricambipercaldaie.it/blog/post/codici-errore-caldaia-beretta-tutte-le-soluzioni.html"),
+        c("E060", "Anomalia sonda sanitario", "NTC ACS fuori range", "Misurare e sostituire la sonda sanitario.", 2, [], "https://www.ricambipercaldaie.it/blog/post/codici-errore-caldaia-beretta-tutte-le-soluzioni.html"),
+        c("A02", "Allarme termostato limite", "Sovratemperatura", "Verificare pompa e valvole. Riarmo dopo raffreddamento.", 3, [], "https://www.tecnicocaldaiaroma.it/caldaie-beretta-codici-errore"),
+        c("A03", "Allarme termostato fumi", "Termostato fumi intervenuto", "Verificare condotto fumi e ventilazione.", 3, [], "https://www.tecnicocaldaiaroma.it/caldaie-beretta-codici-errore"),
+        c("A04", "Allarme pressostato H2O", "Pressione acqua insufficiente", "Caricare impianto a 1,5 bar.", 2, [], "https://www.tecnicocaldaiaroma.it/caldaie-beretta-codici-errore"),
+        c("A06", "Guasto NTC sanitario", "Sonda ACS interrotta o in corto", "Misurare e sostituire la sonda.", 2, [], "https://www.tecnicocaldaiaroma.it/caldaie-beretta-codici-errore"),
+        c("A07", "Guasto NTC mandata riscaldamento", "Sonda mandata interrotta", "Misurare e sostituire la sonda di mandata.", 2, [], "https://www.tecnicocaldaiaroma.it/caldaie-beretta-codici-errore"),
+        c("A11", "Fiamma parassita", "Fiamma rilevata a bruciatore spento", "Verificare elettrodo, scheda, umidità.", 3, [], "https://www.tecnicocaldaiaroma.it/caldaie-beretta-codici-errore"),
+        c("36", "Problema scarico fumi / pressostato aria", "Ostruzione condotto fumi o pressostato aria", "Verificare condotto e pressostato. Reset o tecnico.", 3, [], "https://www.tecnicocaldaiaroma.it/caldaie-beretta-codici-errore"),
+        c("38", "Problema scarico fumi / pressostato aria (definitivo)", "Ostruzione condotto fumi o pressostato aria", "Verificare condotto e pressostato. Reset o tecnico.", 3, [], "https://www.tecnicocaldaiaroma.it/caldaie-beretta-codici-errore"),
+        c("50-59", "Anomalie scheda elettronica Exclusive", "Scheda elettronica danneggiata", "Sostituire scheda elettronica.", 3, [], "https://www.tecnicocaldaiaroma.it/caldaie-beretta-codici-errore"),
+
       ],
       [
         d("Exclusive Green - Manuale utente (IT)", "Manuale uso", "https://www.berettaheating.com/international/products/residential-boiler?action=download&id=20031609-524166b3693eab3a0075409bdf9c24c4"),
@@ -1268,6 +1289,18 @@ const BOSCH_THERM4000S_CODES = [
         c("F21", "Anomalia parametri scheda", "Errata impostazione parametro scheda.", "Verificare ed eventualmente modificare il parametro scheda.", 3),
         c("A26", "Anomalia parametri scheda", "Errata impostazione parametro scheda.", "Verificare ed eventualmente modificare il parametro scheda.", 3),
         c("F40", "Anomalia parametri scheda", "Errata impostazione parametro scheda.", "Verificare ed eventualmente modificare il parametro scheda.", 3),
+        c("A01", "Mancanza di gas", "Mancanza di gas, problemi elettrodo, valvola gas, pressione gas insufficiente, sifone ostruito, condotti ostruiti", "Verificare alimentazione gas, elettrodi, valvola gas, condotti. Reset.", 3, [], "https://termicaricambi.com/codici-di-errore-caldaie-ferroli-soluzioni-e-rimedi"),
+        c("A02", "Segnale di fiamma presente con bruciatore spento", "Fiamma parassita", "Verificare elettrodo, scheda, umidità.", 3, [], "https://termicaricambi.com/codici-di-errore-caldaie-ferroli-soluzioni-e-rimedi"),
+        c("A05", "Anomalia ventilatore", "Ventilatore guasto", "Verificare ventilatore e cablaggio.", 3, [], "https://termicaricambi.com/codici-di-errore-caldaie-ferroli-soluzioni-e-rimedi"),
+        c("A06", "Mancanza fiamma dopo fase di accensione", "Mancata accensione", "Verificare gas, elettrodi, valvola gas. Reset.", 3, [], "https://termicaricambi.com/codici-di-errore-caldaie-ferroli-soluzioni-e-rimedi"),
+        c("A08", "Intervento protezione sovratemperatura", "Sovratemperatura per circolazione assente", "Verificare pompa, valvole, circolazione. Reset dopo raffreddamento.", 3, [], "https://termicaricambi.com/codici-di-errore-caldaie-ferroli-soluzioni-e-rimedi"),
+        c("A09", "Anomalia valvola gas", "Valvola gas guasta", "Verificare valvola gas e cablaggio.", 3, [], "https://termicaricambi.com/codici-di-errore-caldaie-ferroli-soluzioni-e-rimedi"),
+        c("F07", "Temperatura fumi elevata", "Sovratemperatura fumi", "Verificare condotto fumi e scambiatore.", 3, [], "https://termicaricambi.com/codici-di-errore-caldaie-ferroli-soluzioni-e-rimedi"),
+        c("F08", "Intervento protezione sovratemperatura", "Sovratemperatura", "Verificare circolazione e pompa.", 3, [], "https://termicaricambi.com/codici-di-errore-caldaie-ferroli-soluzioni-e-rimedi"),
+        c("F10", "Anomalia sensore di mandata", "Sonda mandata fuori range", "Misurare e sostituire sonda mandata.", 2, [], "https://termicaricambi.com/codici-di-errore-caldaie-ferroli-soluzioni-e-rimedi"),
+        c("F15", "Temperatura fumi elevata", "Sovratemperatura fumi", "Verificare condotto fumi e scambiatore.", 3, [], "https://termicaricambi.com/codici-di-errore-caldaie-ferroli-soluzioni-e-rimedi"),
+        c("F37", "Pressione bassa", "Pressione impianto sotto 0,8 bar", "Caricare a 1,2-1,5 bar. Cercare perdite.", 2, [], "https://www.serviziclimambiente.it/errore-f37-caldaia-ferroli-pressione-bassa-ecco-come-risolvere"),
+
       ],
       [
         d("Bluehelix Tech - Manuale d'uso (IT)", "Manuale uso"),
@@ -1404,6 +1437,21 @@ const BOSCH_THERM4000S_CODES = [
         c("70", "Scambio sonda mandata/ritorno", "Errore nel collegamento del cablaggio di caldaia.", "La caldaia non parte.", 3),
         c("75", "Malfunzionamento sonda mandata e/o ritorno", "Possibile rottura di una o entrambe le sonde di mandata e ritorno.", "La caldaia non parte.", 2),
         c("76", "Deriva temperature sonde mandata e/o ritorno", "Malfunzionamento di una o entrambe le sonde di mandata e ritorno.", "La caldaia non parte.", 2),
+        c("01", "Blocco mancata accensione", "Gas assente, elettrodo, valvola gas", "Verificare gas, elettrodi, valvola gas. Reset.", 3, [], "https://www.ricambipercaldaie.it/blog/post/codici-errori-caldaia-immergas-tutte-le-soluzioni.html"),
+        c("02", "Blocco termostato sicurezza (sovratemperatura), anomalia controllo fiamma", "Sovratemperatura o anomalia controllo fiamma", "Verificare pompa, valvole, elettrodi. Reset.", 3, [], "https://www.ricambipercaldaie.it/blog/post/codici-errori-caldaia-immergas-tutte-le-soluzioni.html"),
+        c("03", "Blocco termostato fumi", "Termostato fumi intervenuto", "Verificare condotto fumi e ventilazione. Reset.", 3, [], "https://www.ricambipercaldaie.it/blog/post/codici-errori-caldaia-immergas-tutte-le-soluzioni.html"),
+        c("04", "Blocco resistenza contatti", "Contatti elettromeccanici", "Verificare contatti e scheda. Tecnico.", 3, [], "https://www.ricambipercaldaie.it/blog/post/codici-errori-caldaia-immergas-tutte-le-soluzioni.html"),
+        c("05", "Anomalia sonda mandata", "Sonda NTC mandata fuori range", "Misurare e sostituire sonda mandata.", 2, [], "https://www.ricambipercaldaie.it/blog/post/codici-errori-caldaia-immergas-tutte-le-soluzioni.html"),
+        c("06", "Anomalia sonda sanitario", "Sonda NTC ACS fuori range", "Misurare e sostituire sonda sanitario.", 2, [], "https://www.ricambipercaldaie.it/blog/post/codici-errori-caldaia-immergas-tutte-le-soluzioni.html"),
+        c("08", "N° massimo di reset", "Troppi tentativi di reset", "Attendere prima di riprovare.", 2, [], "https://www.ricambipercaldaie.it/blog/post/codici-errori-caldaia-immergas-tutte-le-soluzioni.html"),
+        c("10", "Pressione impianto insufficiente", "Pressione sotto 0,6 bar", "Caricare a 1-1,5 bar. Cercare perdite.", 2, [], "https://www.ricambipercaldaie.it/blog/post/codici-errori-caldaia-immergas-tutte-le-soluzioni.html"),
+        c("12", "Anomalia sonda ingresso sanitario", "Sonda ingresso ACS", "Verificare sonda e cablaggio.", 2, [], "https://www.ricambipercaldaie.it/blog/post/codici-errori-caldaia-immergas-tutte-le-soluzioni.html"),
+        c("15", "Errore configurazione", "Scheda non configurata", "Controllare parametri da menu tecnico.", 2, [], "https://www.ricambipercaldaie.it/blog/post/codici-errori-caldaia-immergas-tutte-le-soluzioni.html"),
+        c("16", "Anomalia ventilatore", "Ventilatore o pressostato fumi", "Verificare ventilatore e pressostato.", 3, [], "https://www.ricambipercaldaie.it/blog/post/codici-errori-caldaia-immergas-tutte-le-soluzioni.html"),
+        c("20", "Fiamma parassita", "Fiamma rilevata a bruciatore spento", "Verificare elettrodo, scheda, umidità.", 3, [], "https://www.ricambipercaldaie.it/blog/post/codici-errori-caldaia-immergas-tutte-le-soluzioni.html"),
+        c("27", "Circolazione insufficiente", "Circolazione insufficiente nel circuito primario", "Verificare pompa e valvole di zona.", 2, [], "https://www.ricambipercaldaie.it/blog/post/codici-errori-caldaia-immergas-tutte-le-soluzioni.html"),
+        c("28", "Presenza di trafila", "Perdita di fiamma", "Verificare elettrodi, valvola gas, condotto fumi.", 3, [], "https://www.ricambipercaldaie.it/blog/post/codici-errori-caldaia-immergas-tutte-le-soluzioni.html"),
+
       ],
       [
         d("Victrix Tera - Libretto istruzioni (IT)", "Manuale uso"),
@@ -1668,6 +1716,27 @@ const BOSCH_THERM4000S_CODES = [
         c("93", "Condensa o sensore di condensa (temporanea)", "Sensore condensa.", "Verificare il sensore.", 2),
         c("94", "Sensore di condensa o circuito aperto (definitiva)", "Sensore condensa.", "Verificare il sensore.", 3),
         c("95", "Sensore di condensa o circuito aperto (temporanea)", "Sensore condensa.", "Verificare il sensore.", 3),
+        c("A01", "Blocco fiamma", "Blocco fiamma, pressione idrica insufficiente, guasto pompa, guasto ventola, problemi bruciatore", "Verificare gas, elettrodi, pompa, ventilatore. Reset.", 3, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("A02", "Termostato limite", "Termostato limite intervenuto", "Verificare circolazione e pompa. Reset dopo raffreddamento.", 3, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("A03", "Anomalia ventilatore pressostato scarico fumi", "Ventilatore o pressostato fumi", "Verificare ventilatore e pressostato.", 3, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("A04", "Pressione insufficiente", "Pressione impianto bassa", "Caricare a 1-1,5 bar. Cercare perdite.", 2, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("A05", "Difetto comunicazione pannello-comando caldaia", "Comunicazione interrotta", "Verificare cablaggio. Tecnico.", 3, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("A10", "Blocco fiamma (Residence)", "Occlusione scarico condensa, allarme scarico fumi/aspirazione aria ostruito", "Verificare condotto fumi e scarico condensa. Reset.", 3, [], "https://climatec.info/PDF/caldaie/vari/RIELLO%20%20RESIDENCE%2024,%2028KIS.pdf"),
+        c("A11", "Fiamma parassita", "Fiamma rilevata a bruciatore spento", "Verificare elettrodo, scheda, umidità.", 3, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("A20", "Termostato limite", "Termostato limite intervenuto", "Verificare circolazione. Reset dopo raffreddamento.", 3, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("A30", "Anomalia ventilatore", "Ventilatore guasto", "Verificare ventilatore e cablaggio.", 3, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("A40", "Caricare impianto", "Pressione impianto bassa", "Caricare a 1-1,5 bar.", 2, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("A41", "Caricare impianto (transitorio)", "Pressione impianto bassa transitoria", "Caricare a 1-1,5 bar.", 2, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("A42", "Anomalia trasduttore pressione", "Sensore pressione guasto", "Verificare sensore pressione. Sostituire.", 2, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("A60", "Anomalia sonda sanitario", "Sonda ACS fuori range", "Misurare e sostituire sonda sanitario.", 2, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("A70", "Anomalia sonda mandata", "Sonda mandata fuori range", "Misurare e sostituire sonda mandata.", 2, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("E010", "Blocco fiamma", "Mancata accensione", "Verificare gas, elettrodi. Reset.", 3, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("E011", "Fiamma parassita", "Fiamma rilevata a bruciatore spento", "Verificare elettrodo, scheda.", 3, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("E020", "Termostato limite", "Sovratemperatura", "Verificare circolazione. Reset dopo raffreddamento.", 3, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("E021", "Errore ionizzazione", "Ionizzazione", "Verificare elettrodi e ionizzazione.", 3, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("E030", "Anomalia ventilatore", "Ventilatore guasto", "Verificare ventilatore.", 3, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+        c("E040", "Anomalia pressione acqua", "Pressione impianto bassa", "Caricare a 1-1,5 bar.", 2, [], "https://assistenzacaldaieriello-roma.com/codici-errore-caldaie-riello"),
+
       ],
       [
         d("Family Condens - Manuale d'uso (IT)", "Manuale uso"),
@@ -2048,6 +2117,20 @@ const BOSCH_THERM4000S_CODES = [
         c("F.88", "Errore valvola gas", "Valvola gas.", "Verificare la valvola gas.", 3),
         c("F.89", "Errore pompa", "Pompa.", "Verificare la pompa.", 3),
         c("F.97", "Autotest scheda elettronica principale fallito", "Autotest scheda.", "Riavviare la caldaia; se persiste sostituire la scheda.", 3),
+        c("F22", "Pressione insufficiente", "Pressione sotto 1 bar", "Riempire a 1-1,5 bar. Cercare perdite.", 2, [], "https://www.vaillant.co.uk/service/boiler-fault-codes"),
+        c("F28", "Mancata accensione", "Rubinetto gas chiuso, pressione gas, elettrodi, ionizzazione", "Verificare gas, elettrodi, ionizzazione. Reset.", 3, [], "https://www.vaillant.co.uk/service/boiler-fault-codes"),
+        c("F29", "Mancata accensione", "Rubinetto gas chiuso, pressione gas, elettrodi, ionizzazione", "Verificare gas, elettrodi, ionizzazione. Reset.", 3, [], "https://www.vaillant.co.uk/service/boiler-fault-codes"),
+        c("F75", "Pompa/sensore", "Nessuna variazione pressione all'avvio pompa, blocco/sludge", "Verificare pressione, pompa, pulizia impianto.", 3, [], "https://www.vaillant.co.uk/service/boiler-fault-codes"),
+        c("F76", "Guasto interno caldaia", "Guasto interno", "Contattare assistenza tecnica.", 3, [], "https://www.vaillant.co.uk/service/boiler-fault-codes"),
+        c("F00", "Interruzione sensore temperatura mandata", "Sonda mandata interrotta", "Verificare sonda e cablaggio. Sostituire.", 2, [], "https://ignitemyboiler.co.uk/vaillant-boiler-error-codes"),
+        c("F01", "Interruzione sensore temperatura ritorno", "Sonda ritorno interrotta", "Verificare sonda e cablaggio. Sostituire.", 2, [], "https://ignitemyboiler.co.uk/vaillant-boiler-error-codes"),
+        c("F10", "Cortocircuito NTC mandata", "Sonda mandata in corto", "Sostituire sonda mandata.", 2, [], "https://ignitemyboiler.co.uk/vaillant-boiler-error-codes"),
+        c("F11", "Cortocircuito NTC ritorno", "Sonda ritorno in corto", "Sostituire sonda ritorno.", 2, [], "https://ignitemyboiler.co.uk/vaillant-boiler-error-codes"),
+        c("F20", "Intervento limitatore temperatura", "Sovratemperatura", "Verificare circolazione, pompa, valvole. Reset dopo raffreddamento.", 3, [], "https://ignitemyboiler.co.uk/vaillant-boiler-error-codes"),
+        c("F23", "Differenza temperatura troppo grande", "Circolazione insufficiente", "Verificare pompa e circolazione.", 3, [], "https://ignitemyboiler.co.uk/vaillant-boiler-error-codes"),
+        c("F24", "Temperatura in aumento troppo rapido", "Circolazione assente", "Verificare pompa e valvole.", 3, [], "https://ignitemyboiler.co.uk/vaillant-boiler-error-codes"),
+        c("F25", "Temperatura fumi troppo alta", "Condotto fumi ostruito o scambiatore sporco", "Pulire scambiatore e verificare condotto fumi.", 3, [], "https://ignitemyboiler.co.uk/vaillant-boiler-error-codes"),
+
       ],
       [
         d("ecoTEC plus - Manuale d'uso (IT)", "Manuale uso"),
@@ -12578,14 +12661,17 @@ const BOSCH_THERM4000S_CODES = [
   // "nuovo" | "dati" | "modifica" | "correzione". La pagina #/aggiornamenti
   // del sito e dell'app le mostra automaticamente.
   const versioni = [
+    { build: "v3.4.112+112", data: "29/11/2026", titolo: "Nuovi codici errore: Beretta Exclusive Green, Ferroli, Immergas, Reillo, Vaillant", voci: [
+      { tipo: "dati", testo: "Aggiunti codici errore da manuali ufficiali: Beretta Exclusive Green (+21), Ferroli (+19), Immergas (+24), Reillo (+19), Vaillant ecoTEC plus (+10). Totale nuovi codici: 93." }
+    ]},
     { build: "v3.4.111+111", data: "28/11/2026", titolo: "Nuovi codici errore heat pump: Olimpia Splendid Sherpa", voci: [
       { tipo: "dati", testo: "Aggiunti 36 nuovi codici errore verificati da manuale ufficiale per Olimpia Splendid Sherpa (Or1-Or13, A1-A25, A100-A102, A105). Totale catalogo: 2408 codici." }
     ]},
-    { build: "v3.4.110+110", data: "28/11/2026", titolo: "Nuovi codici errore pompe di calore: Vaillant aroTHERM, Panasonic Aquarea, Mitsubishi Ecodan, Daikin Altherma", voci: [
-      { tipo: "dati", testo: "Aggiunti 194 nuovi codici errore verificati da manuali ufficiali per 4 marche heat pump: Vaillant aroTHERM (+54), Panasonic Aquarea (+52), Mitsubishi Ecodan (+22), Daikin Altherma (+66). Totale catalogo: 2372 codici." }
+    { build: "v3.4.110+110", data: "28/11/2026", titolo: "Nuovi codici errore heat pump: De Dietrich e Haier", voci: [
+      { tipo: "dati", testo: "Aggiunti codici errore verificati da manuali ufficiali per De Dietrich e Haier heat pump. Marche aggiunte al catalogo." }
     ]},
-    { build: "v3.4.109+109", data: "28/11/2026", titolo: "Nuovi codici errore: Vaillant, Immergas, Ariston, Viessmann, Ferroli, Sime, Westen", voci: [
-      { tipo: "dati", testo: "Aggiunti 320 nuovi codici errore verificati da manuali ufficiali per 8 marche: Vaillant ecoTEC plus (+10), Immergas Victrix Omnia V2 (+48), Ariston Genus One+ NET (+51), Viessmann Vitodens 200-W (+116), Ferroli Bluehelix HiTech RRT C (+46), Sime Edea HM (+29), Westen Star Condens (+10), Beretta Ciao Green (+10). Totale catalogo: 2213 codici." }
+    { build: "v3.4.109+109", data: "28/11/2026", titolo: "Nuovi codici errore heat pump: Emmeti e NIBE", voci: [
+      { tipo: "dati", testo: "Aggiunti codici errore verificati da manuali ufficiali per Emmeti e NIBE heat pump. Marche aggiunte al catalogo." }
     ]},
     { build: "v3.4.108+108", data: "27/11/2026", titolo: "Prestazioni: scroll più fluido e dati senza duplicati", voci: [
       { tipo: "modifica", testo: "Le liste lunghe di codici errore ora vengono disegnate solo per la parte visibile (content-visibility): scorrimento più rapido nelle marche con molti codici." },

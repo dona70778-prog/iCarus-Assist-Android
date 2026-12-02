@@ -2128,6 +2128,18 @@ window.CARM_EXTRA = {
           "combustibile": "Metano/GPL",
           "potenza": "41 kW ACS / 26,8 kW riscaldamento",
           "note": "Taglia massima NCB300, elevata produzione ACS istantanea."
+        },
+        {
+          "nome": "NCB700 ON",
+          "tipo": "Caldaia murale a condensazione combinata",
+          "combustibile": "Metano/GPL",
+          "note": "Famiglia next-gen; kit di conversione GPL di serie."
+        },
+        {
+          "nome": "NCB500 ON",
+          "tipo": "Caldaia murale a condensazione combinata",
+          "combustibile": "Metano/GPL",
+          "note": "Famiglia next-gen; kit di conversione GPL di serie."
         }
       ],
       "codes": [
@@ -2334,6 +2346,276 @@ window.CARM_EXTRA = {
           "descrizione": "Errore di impostazione dei DIP switch",
           "causa": "Configurazione dei microinterruttori non corretta per il modello o l'impianto.",
           "soluzione": "Controllare e ripristinare la corretta impostazione dei DIP switch sul pannello frontale e sulla PCB.",
+          "gravita": 3,
+          "modelli": [
+            "NCB-24LDWE",
+            "NCB-28LDWE",
+            "NCB-34LDWE",
+            "NCB-40LDWE",
+            "NCB300-28K",
+            "NCB300-30K",
+            "NCB300-37K",
+            "NCB300-41K"
+          ],
+          "fonte": "https://navien.co.uk/wp-content/uploads/2025/10/NCB_Service_Manual_Universal-Sep-2-2016.pdf"
+        },
+        {
+          "codice": "E047",
+          "descrizione": "Errore del termistore dei fumi",
+          "causa": "Termistore fumi aperto o in corto circuito, connettore allentato o cablaggio danneggiato.",
+          "soluzione": "Controllare il collegamento e la resistenza del termistore dei fumi; sostituirlo se difettoso.",
+          "gravita": 3,
+          "modelli": [
+            "NCB-24LDWE",
+            "NCB-28LDWE",
+            "NCB-34LDWE",
+            "NCB-40LDWE",
+            "NCB300-28K",
+            "NCB300-30K",
+            "NCB300-37K",
+            "NCB300-41K"
+          ],
+          "fonte": "https://navien.co.uk/wp-content/uploads/2025/10/NCB_Service_Manual_Universal-Sep-2-2016.pdf"
+        },
+        {
+          "codice": "E060",
+          "descrizione": "Errore del pressostato del doppio venturi",
+          "causa": "Pressostato del doppio venturi non commutato, tubi di pressione ostruiti o scollegati, ventilatore inefficiente.",
+          "soluzione": "Verificare i tubi di pressione e il pressostato del doppio venturi; pulire o sostituire il componente difettoso.",
+          "gravita": 2,
+          "modelli": [
+            "NCB-24LDWE",
+            "NCB-28LDWE",
+            "NCB-34LDWE",
+            "NCB-40LDWE",
+            "NCB300-28K",
+            "NCB300-30K",
+            "NCB300-37K",
+            "NCB300-41K"
+          ],
+          "fonte": "https://navien.co.uk/wp-content/uploads/2025/10/NCB_Service_Manual_Universal-Sep-2-2016.pdf"
+        },
+        {
+          "codice": "E110",
+          "descrizione": "Ostruzione dello scarico fumi",
+          "causa": "Scarico fumi o condensa ostruiti, terminale bloccato o percorso fumi non conforme.",
+          "soluzione": "Controllare e liberare lo scarico fumi e la condensa, verificare il terminale e la conformità del percorso.",
+          "gravita": 3,
+          "modelli": [
+            "NCB-24LDWE",
+            "NCB-28LDWE",
+            "NCB-34LDWE",
+            "NCB-40LDWE",
+            "NCB300-28K",
+            "NCB300-30K",
+            "NCB300-37K",
+            "NCB300-41K"
+          ],
+          "fonte": "https://navien.co.uk/wp-content/uploads/2025/10/NCB_Service_Manual_Universal-Sep-2-2016.pdf"
+        },
+        {
+          "codice": "E205",
+          "descrizione": "Errore del termistore di uscita dello scambiatore",
+          "causa": "Termistore di uscita dello scambiatore aperto o in corto circuito, connettore allentato o cablaggio danneggiato.",
+          "soluzione": "Controllare il termistore e il relativo cablaggio; sostituire il sensore se difettoso.",
+          "gravita": 2,
+          "modelli": [
+            "NCB-24LDWE",
+            "NCB-28LDWE",
+            "NCB-34LDWE",
+            "NCB-40LDWE",
+            "NCB300-28K",
+            "NCB300-30K",
+            "NCB300-37K",
+            "NCB300-41K"
+          ],
+          "fonte": "https://navien.co.uk/wp-content/uploads/2025/10/NCB_Service_Manual_Universal-Sep-2-2016.pdf"
+        },
+        {
+          "codice": "E218",
+          "descrizione": "Errore del termistore di ingresso dello scambiatore",
+          "causa": "Termistore di ingresso dello scambiatore aperto o in corto circuito, connettore allentato o cablaggio danneggiato.",
+          "soluzione": "Controllare il termistore e il relativo cablaggio; sostituire il sensore se difettoso.",
+          "gravita": 1,
+          "modelli": [
+            "NCB-24LDWE",
+            "NCB-28LDWE",
+            "NCB-34LDWE",
+            "NCB-40LDWE",
+            "NCB300-28K",
+            "NCB300-30K",
+            "NCB300-37K",
+            "NCB300-41K"
+          ],
+          "fonte": "https://navien.co.uk/wp-content/uploads/2025/10/NCB_Service_Manual_Universal-Sep-2-2016.pdf"
+        },
+        {
+          "codice": "E352",
+          "descrizione": "Errore di alta pressione dell'acqua",
+          "causa": "Pressione dell'impianto troppo elevata, valvola di riempimento difettosa o vaso di espansione scarico.",
+          "soluzione": "Verificare la pressione dell'impianto, il vaso di espansione e la valvola di riempimento; ripristinare i valori corretti.",
+          "gravita": 2,
+          "modelli": [
+            "NCB-24LDWE",
+            "NCB-28LDWE",
+            "NCB-34LDWE",
+            "NCB-40LDWE",
+            "NCB300-28K",
+            "NCB300-30K",
+            "NCB300-37K",
+            "NCB300-41K"
+          ],
+          "fonte": "https://navien.co.uk/wp-content/uploads/2025/10/NCB_Service_Manual_Universal-Sep-2-2016.pdf"
+        },
+        {
+          "codice": "E353",
+          "descrizione": "Errore del sensore di pressione dell'acqua",
+          "causa": "Sensore di pressione guasto, connettore allentato o cablaggio danneggiato.",
+          "soluzione": "Controllare il sensore di pressione e il relativo cablaggio; sostituirlo se difettoso.",
+          "gravita": 2,
+          "modelli": [
+            "NCB-24LDWE",
+            "NCB-28LDWE",
+            "NCB-34LDWE",
+            "NCB-40LDWE",
+            "NCB300-28K",
+            "NCB300-30K",
+            "NCB300-37K",
+            "NCB300-41K"
+          ],
+          "fonte": "https://navien.co.uk/wp-content/uploads/2025/10/NCB_Service_Manual_Universal-Sep-2-2016.pdf"
+        },
+        {
+          "codice": "E421",
+          "descrizione": "Errore del termistore di ingresso acqua fredda",
+          "causa": "Termistore di ingresso acqua fredda aperto o in corto circuito, connettore allentato o cablaggio danneggiato.",
+          "soluzione": "Controllare il termistore e il relativo cablaggio; sostituirlo se difettoso.",
+          "gravita": 2,
+          "modelli": [
+            "NCB-24LDWE",
+            "NCB-28LDWE",
+            "NCB-34LDWE",
+            "NCB-40LDWE",
+            "NCB300-28K",
+            "NCB300-30K",
+            "NCB300-37K",
+            "NCB300-41K"
+          ],
+          "fonte": "https://navien.co.uk/wp-content/uploads/2025/10/NCB_Service_Manual_Universal-Sep-2-2016.pdf"
+        },
+        {
+          "codice": "E480",
+          "descrizione": "Errore del termistore del bollitore esterno",
+          "causa": "Termistore del bollitore esterno aperto o in corto circuito (solo con impostazione caldaia di sistema).",
+          "soluzione": "Controllare il termistore del bollitore esterno e il relativo cablaggio; sostituirlo se difettoso.",
+          "gravita": 1,
+          "modelli": [
+            "NCB-24LDWE",
+            "NCB-28LDWE",
+            "NCB-34LDWE",
+            "NCB-40LDWE",
+            "NCB300-28K",
+            "NCB300-30K",
+            "NCB300-37K",
+            "NCB300-41K"
+          ],
+          "fonte": "https://navien.co.uk/wp-content/uploads/2025/10/NCB_Service_Manual_Universal-Sep-2-2016.pdf"
+        },
+        {
+          "codice": "E594",
+          "descrizione": "Errore di comunicazione parziale della PCB",
+          "causa": "Comunicazione parziale tra le sezioni della scheda elettronica, connettori allentati o scheda difettosa.",
+          "soluzione": "Verificare i connettori della PCB e sostituire la scheda se il guasto persiste.",
+          "gravita": 1,
+          "modelli": [
+            "NCB-24LDWE",
+            "NCB-28LDWE",
+            "NCB-34LDWE",
+            "NCB-40LDWE",
+            "NCB300-28K",
+            "NCB300-30K",
+            "NCB300-37K",
+            "NCB300-41K"
+          ],
+          "fonte": "https://navien.co.uk/wp-content/uploads/2025/10/NCB_Service_Manual_Universal-Sep-2-2016.pdf"
+        },
+        {
+          "codice": "E615",
+          "descrizione": "Errore di ingresso dati e memoria",
+          "causa": "Errore nella memoria o nei dati di ingresso della scheda elettronica.",
+          "soluzione": "Spegnere e riaccendere la caldaia; se il guasto persiste sostituire la PCB.",
+          "gravita": 3,
+          "modelli": [
+            "NCB-24LDWE",
+            "NCB-28LDWE",
+            "NCB-34LDWE",
+            "NCB-40LDWE",
+            "NCB300-28K",
+            "NCB300-30K",
+            "NCB300-37K",
+            "NCB300-41K"
+          ],
+          "fonte": "https://navien.co.uk/wp-content/uploads/2025/10/NCB_Service_Manual_Universal-Sep-2-2016.pdf"
+        },
+        {
+          "codice": "E740",
+          "descrizione": "Errore del sensore esterno",
+          "causa": "Sensore di temperatura esterna guasto, scollegato o cablaggio danneggiato.",
+          "soluzione": "Controllare il sensore esterno e il relativo cablaggio; sostituirlo se difettoso.",
+          "gravita": 2,
+          "modelli": [
+            "NCB-24LDWE",
+            "NCB-28LDWE",
+            "NCB-34LDWE",
+            "NCB-40LDWE",
+            "NCB300-28K",
+            "NCB300-30K",
+            "NCB300-37K",
+            "NCB300-41K"
+          ],
+          "fonte": "https://navien.co.uk/wp-content/uploads/2025/10/NCB_Service_Manual_Universal-Sep-2-2016.pdf"
+        },
+        {
+          "codice": "E782",
+          "descrizione": "Errore di comunicazione con il pannello principale",
+          "causa": "Comunicazione interrotta tra pannello principale e scheda elettronica, connettore allentato o cavo danneggiato.",
+          "soluzione": "Verificare il collegamento tra pannello e PCB; sostituire il cavo o il componente difettoso.",
+          "gravita": 1,
+          "modelli": [
+            "NCB-24LDWE",
+            "NCB-28LDWE",
+            "NCB-34LDWE",
+            "NCB-40LDWE",
+            "NCB300-28K",
+            "NCB300-30K",
+            "NCB300-37K",
+            "NCB300-41K"
+          ],
+          "fonte": "https://navien.co.uk/wp-content/uploads/2025/10/NCB_Service_Manual_Universal-Sep-2-2016.pdf"
+        },
+        {
+          "codice": "E783",
+          "descrizione": "Errore del telecomando OT",
+          "causa": "Telecomando OpenTherm scollegato, non compatibile o guasto.",
+          "soluzione": "Verificare il collegamento del telecomando OT e la compatibilità; sostituirlo se difettoso.",
+          "gravita": 1,
+          "modelli": [
+            "NCB-24LDWE",
+            "NCB-28LDWE",
+            "NCB-34LDWE",
+            "NCB-40LDWE",
+            "NCB300-28K",
+            "NCB300-30K",
+            "NCB300-37K",
+            "NCB300-41K"
+          ],
+          "fonte": "https://navien.co.uk/wp-content/uploads/2025/10/NCB_Service_Manual_Universal-Sep-2-2016.pdf"
+        },
+        {
+          "codice": "E787",
+          "descrizione": "Errore di reset del dispositivo",
+          "causa": "Reset del dispositivo non riuscito o configurazione non valida dopo l'aggiornamento.",
+          "soluzione": "Eseguire un nuovo reset e verificare la configurazione; sostituire la PCB se il guasto persiste.",
           "gravita": 3,
           "modelli": [
             "NCB-24LDWE",
@@ -6043,7 +6325,7 @@ window.CARM_EXTRA.brands.push(...[
         "Sherpa SHW S3"
       ],
       "fonte": "https://www.olimpiasplendid.it/media/files/5100_277415B-1%20MANUALE%20SHERPA%20AQUADUE%20IT-GB-DE.pdf"
-    },,
+    },
       ],
       "documents": []
     }
@@ -6066,6 +6348,152 @@ window.CARM_EXTRA.updates.push(...[
       {"nome": "AMC PRO EVO 45", "tipo": "Caldaia a basamento a condensazione", "combustibile": "Metano/GPL", "potenza": "9,1-42,4", "note": "Nuova serie AMC PRO EVO."},
       {"nome": "AMC PRO EVO 65", "tipo": "Caldaia a basamento a condensazione", "combustibile": "Metano/GPL", "potenza": "13,5-65", "note": "Nuova serie AMC PRO EVO."},
       {"nome": "AMC PRO EVO 90", "tipo": "Caldaia a basamento a condensazione", "combustibile": "Metano/GPL", "potenza": "15,8-89,5", "note": "Nuova serie AMC PRO EVO."}
+    ],
+    "codes": [
+      {
+        "codice": "H.00.70",
+        "descrizione": "Buffer tank top temperature sensor short-circuited or out of range",
+        "causa": "Sensore temperatura bufor cima cortocircuitato o valore al di fuori range.",
+        "soluzione": "Verificare collegamento e resistenza del sensore; sostituire se necessario.",
+        "gravita": 2,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.com/manual/3963121/Dedietrich-Amc-Pro-Evo-35.html?page=84"
+      },
+      {
+        "codice": "H.00.71",
+        "descrizione": "Buffer tank top temperature sensor not connected or out of range low",
+        "causa": "Sensore temperatura bufor cima non collegato o valore al di fuori range basso.",
+        "soluzione": "Verificare collegamento del sensore; connettere correttamente se non collegato.",
+        "gravita": 2,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.fr/manual/993486/De-Dietrich-Amc-Pro-Evo-35.html?page=70"
+      },
+      {
+        "codice": "H.00.72",
+        "descrizione": "Upper buffer tank temperature sensor short-circuited or out of range",
+        "causa": "Sensore temperatura bufer cima cortocircuitato o valore al di fuori range.",
+        "soluzione": "Verificare collegamento e resistenza del sensore; sostituire se necessario.",
+        "gravita": 2,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.com/manual/3963121/Dedietrich-Amc-Pro-Evo-35.html?page=84"
+      },
+      {
+        "codice": "H.00.74",
+        "descrizione": "Buffer tank temperature sensor not detected",
+        "causa": "Sensore temperatura bufor non rilevato; non collegato o collegamento errato.",
+        "soluzione": "Collegare correttamente il sensore o sostituirlo se guasto.",
+        "gravita": 2,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.fr/manual/993486/De-Dietrich-Amc-Pro-Evo-35.html?page=70"
+      },
+      {
+        "codice": "H.00.75",
+        "descrizione": "Upper buffer tank temperature sensor not detected",
+        "causa": "Sensore temperatura bufer cima non rilevato; non collegato o collegamento errato.",
+        "soluzione": "Collegare correttamente il sensore o sostituirlo se guasto.",
+        "gravita": 2,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.fr/manual/993486/De-Dietrich-Amc-Pro-Evo-35.html?page=70"
+      },
+      {
+        "codice": "H.00.76",
+        "descrizione": "Cascade flow temperature sensor open or out of range low",
+        "causa": "Sensore temperatura flusso caskada aperto o valore al di fuori range basso.",
+        "soluzione": "Verificare collegamento del sensore; sostituire se guasto.",
+        "gravita": 2,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.fr/manual/993486/De-Dietrich-Amc-Pro-Evo-35.html?page=70"
+      },
+      {
+        "codice": "H.00.77",
+        "descrizione": "Cascade flow temperature sensor short-circuited or out of range high",
+        "causa": "Sensore temperatura flusso caskada cortocircuitato o valore al di fuori range alto.",
+        "soluzione": "Verificare collegamento e resistenza del sensore; sostituire se necessario.",
+        "gravita": 2,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.fr/manual/993486/De-Dietrich-Amc-Pro-Evo-35.html?page=70"
+      },
+      {
+        "codice": "H.00.78",
+        "descrizione": "Cascade flow temperature sensor not detected",
+        "causa": "Sensore temperatura flusso caskada non rilevato; non collegato o collegamento errato.",
+        "soluzione": "Collegare correttamente il sensore o sostituirlo se guasto.",
+        "gravita": 2,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.fr/manual/993486/De-Dietrich-Amc-Pro-Evo-35.html?page=70"
+      },
+      {
+        "codice": "H.00.81",
+        "descrizione": "Room temperature sensor not detected",
+        "causa": "Sensore temperatura stanza non rilevato; non collegato o collegamento errato.",
+        "soluzione": "Collegare correttamente il sensore o sostituirlo se guasto.",
+        "gravita": 2,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.fr/manual/993486/De-Dietrich-Amc-Pro-Evo-35.html?page=70"
+      },
+      {
+        "codice": "H.01.00",
+        "descrizione": "Communication error",
+        "causa": "Si è verificato un errore di comunicazione con il kernel di sicurezza.",
+        "soluzione": "Riavviare la caldaia; sostituire l'unità di controllo CU-GH se necessario.",
+        "gravita": 2,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.fr/manual/993486/De-Dietrich-Amc-Pro-Evo-35.html?page=70"
+      },
+      {
+        "codice": "E.04.06",
+        "descrizione": "Flue gas temperature too high",
+        "causa": "Temperatura spire di combustione oltre il limite massimo.",
+        "soluzione": "Verificare le impostazioni valvola di controllo gas. Pulire scambiatore e controllare condotti fumi.",
+        "gravita": 3,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.com/manual/3963121/Dedietrich-Amc-Pro-Evo-35.html?page=95"
+      },
+      {
+        "codice": "E.04.07",
+        "descrizione": "Flow temperature sensor deviation",
+        "causa": "Deviazione rilevata nei sensori temperatura acqua mandata 1 e 2.",
+        "soluzione": "Verificare collegamento e funzionamento del sensore; sostituire se difettoso.",
+        "gravita": 2,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.com/manual/3963121/Dedietrich-Amc-Pro-Evo-35.html?page=95"
+      },
+      {
+        "codice": "E.04.08",
+        "descrizione": "Safety input open",
+        "causa": "Input di sicurezza aperto; verificare cablaggio e collegamenti.",
+        "soluzione": "Verificare cablaggio e connessioni; chiudere input di sicurezza.",
+        "gravita": 3,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.com/manual/3963121/Dedietrich-Amc-Pro-Evo-35.html?page=95"
+      },
+      {
+        "codice": "E.04.09",
+        "descrizione": "Flue gas temperature sensor deviation",
+        "causa": "Deviazione rilevata nei sensori temperatura spire 1 e 2.",
+        "soluzione": "Verificare collegamento e funzionamento del sensore; sostituire se difettoso. Pulire condotti fumi.",
+        "gravita": 2,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.com/manual/3963121/Dedietrich-Amc-Pro-Evo-35.html?page=95"
+      },
+      {
+        "codice": "E.04.10",
+        "descrizione": "Unsuccessful start - five failed ignition attempts",
+        "causa": "Cinque tentativi di accensione non riusciti consecutivi.",
+        "soluzione": "Verificare scintilla di accensione e elettrodo; controllare terra e cablaggio. Sostituire CU-GH se necessario.",
+        "gravita": 3,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.com/manual/3963121/Dedietrich-Amc-Pro-Evo-35.html?page=95"
+      },
+      {
+        "codice": "E.04.12",
+        "descrizione": "False flame detected",
+        "causa": "Fiamma falsamente rilevata prima dell'avvio.",
+        "soluzione": "Verificare valvola gas, pressione e terra. Sostituire CU-GH o trasformatore accensione se necessario.",
+        "gravita": 3,
+        "modelli": ["AMC PRO EVO 35", "AMC PRO EVO 45", "AMC PRO EVO 65", "AMC PRO EVO 90"],
+        "fonte": "https://www.manualslib.com/manual/3963121/Dedietrich-Amc-Pro-Evo-35.html?page=95"
+      }
     ]
   },
   {
@@ -6081,272 +6509,6 @@ window.CARM_EXTRA.updates.push(...[
       {"nome": "Daikin Altherma 4 H F", "tipo": "Pompa di calore aria/acqua", "combustibile": "Elettrica", "potenza": "7-14", "note": "R290, mandata fino a 75 °C. Versioni Integrated da 8 e 10 kW con accumulo ACS 180/230 L."},
       {"nome": "Daikin Altherma 3 H HT", "tipo": "Pompa di calore aria/acqua alta temperatura", "combustibile": "Elettrica", "note": "Alta temperatura per sostituzione di caldaie; potenza da confermare sul listino IT."}
     ],
-      "codes": [
-    {
-      "codice": "L3",
-      "descrizione": "Circulation water temperature overheat protection",
-      "causa": "Circulation water temperature overheat protection (THW1/THW2 >= 80 C).",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "L4",
-      "descrizione": "Tank water temperature overheat protection",
-      "causa": "Tank water temperature overheat protection (THW5B >= 75 C).",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "P1",
-      "descrizione": "Room temperature thermistor (TH1A/TH1B)",
-      "causa": "Room temperature thermistor TH1A/TH1B open or short circuit.",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 2,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "P2",
-      "descrizione": "Liquid temperature thermistor (TH2)",
-      "causa": "Liquid temperature thermistor TH2 open or short circuit.",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 2,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "L5",
-      "descrizione": "Flow water temperature thermistor (THW1)",
-      "causa": "Flow water temperature thermistor THW1 open or short circuit.",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 2,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "LD",
-      "descrizione": "Boiler flow water temperature thermistor (THWB1)",
-      "causa": "Boiler flow water temperature thermistor THWB1 open or short circuit.",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 2,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "L6",
-      "descrizione": "Circulation water freeze protection",
-      "causa": "Circulation water freeze protection activated.",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "L8",
-      "descrizione": "Heating operation error",
-      "causa": "Heating operation error.",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "L9",
-      "descrizione": "Low primary circuit (Heat source side) flow",
-      "causa": "Low primary circuit (heat source side) flow rate detected by flow sensor.",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "LA",
-      "descrizione": "Pressure sensor failure",
-      "causa": "Pressure sensor failure (disconnected or loose wiring).",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "LB",
-      "descrizione": "High pressure protection",
-      "causa": "High pressure protection activated.",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "LC",
-      "descrizione": "Boiler circulation water temperature overheat protection",
-      "causa": "Boiler circulation water temperature overheat protection.",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "LE",
-      "descrizione": "Boiler operation error",
-      "causa": "Boiler operation error.",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "LF",
-      "descrizione": "Flow sensor failure",
-      "causa": "Flow sensor failure (disconnection or loose connection).",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "LH",
-      "descrizione": "Boiler circulation water freeze protection",
-      "causa": "Boiler circulation water freeze protection (flow rate reduced).",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "LJ",
-      "descrizione": "DHW operation error (type of external plate HEX)",
-      "causa": "DHW operation error (type of external plate heat exchanger).",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "LL",
-      "descrizione": "Setting errors of DIP switches on FTC control board",
-      "causa": "Setting errors of DIP switches on FTC control board.",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 2,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "P6",
-      "descrizione": "Anti-freeze protection of plate heat exchanger",
-      "causa": "Anti-freeze protection of plate heat exchanger activated.",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "E6",
-      "descrizione": "Indoor/outdoor communication failure (Reception error)",
-      "causa": "Indoor/outdoor communication failure (reception error).",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "E7",
-      "descrizione": "Indoor/outdoor communication failure (Transmission error)",
-      "causa": "Indoor/outdoor communication failure (transmission error).",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "J0",
-      "descrizione": "Indoor unit/wireless receiver communication failure",
-      "causa": "Indoor unit/wireless receiver communication failure.",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-    {
-      "codice": "EE",
-      "descrizione": "Combination error between FTC and outdoor unit",
-      "causa": "Combination error between FTC and outdoor unit (R410A outdoor unit combined incorrectly).",
-      "soluzione": "Consultare il manuale Mitsubishi Ecodan e rivolgersi al centro assistenza autorizzato.",
-      "gravita": 3,
-      "modelli": [
-        "Mitsubishi Ecodan PUZ-WZ50VAA",
-        "Mitsubishi Ecodan PUZ-WZ60VAA"
-      ],
-      "fonte": "https://www.renewableenergyhub.co.uk/uploads/products/1628/product_brochures/Ecodan_ATW_PUHZ-HW140VHA2-BS-PUHZ-HW140YHA2-BS_Service.pdf"
-    },
-      ],
     "codes": [
     {
       "codice": "A1 00",
@@ -7857,6 +8019,1302 @@ window.CARM_EXTRA.updates.push(...[
         "titolo": "Atlantic - Naema 3 Micro - Manuale installazione (IT)",
         "tipo": "Manuale installazione",
         "pdf": "https://www.schede-tecniche.it/schede-tecniche-caldaie/ATLANTIC-manuale-installazione-caldaia-Naema-3-Micro.pdf"
+      }
+    ]
+  }
+]);
+
+
+window.CARM_EXTRA.updates.push(...[
+  {
+    "brand": "Olimpia Splendid",
+    "codes": [
+      {
+        "codice": "b0",
+        "descrizione": "Temperatura ambiente esterna (T_AM) fuori dal campo di funzionamento",
+        "causa": "La sonda esterna legge un valore fuori dal range ammesso per il funzionamento della macchina.",
+        "soluzione": "Verificare la sonda T_AM e riavviare a temperature compatibili con il campo di lavoro.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "C0",
+        "descrizione": "Malfunzionamento del sensore della temperatura di scarico (T_EX)",
+        "causa": "Sensore T_EX non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "C1",
+        "descrizione": "Malfunzionamento del sensore della temperatura di aspirazione (T_SU)",
+        "causa": "Sensore T_SU non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "C2",
+        "descrizione": "Malfunzionamento del sensore della temperatura del refrigerante gassoso (T_SH)",
+        "causa": "Sensore T_SH non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "C3",
+        "descrizione": "Malfunzionamento del sensore della temperatura del refrigerante liquido (T_EV)",
+        "causa": "Sensore T_EV non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "C4",
+        "descrizione": "Malfunzionamento del sensore della temperatura di sbrinamento (T_DE)",
+        "causa": "Sensore T_DE non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "C5",
+        "descrizione": "Malfunzionamento del sensore della temperatura ambiente esterna (T_AM)",
+        "causa": "Sensore T_AM non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "C6",
+        "descrizione": "Malfunzionamento del sensore di temperatura superiore del serbatoio tampone (T_BT)",
+        "causa": "Sensore T_BT non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "C7",
+        "descrizione": "Malfunzionamento del sensore della temperatura di ingresso dell'acqua (T_W)",
+        "causa": "Sensore T_W non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "C8",
+        "descrizione": "Malfunzionamento del sensore della temperatura di uscita dell'acqua (T_OW)",
+        "causa": "Sensore T_OW non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "C9",
+        "descrizione": "Malfunzionamento del sensore di temperatura ambiente (Ta) del controllore a filo",
+        "causa": "Sensore Ta del comando cablato non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "CA",
+        "descrizione": "Malfunzionamento del sensore della temperatura di uscita dell'acqua totale (T_FW)",
+        "causa": "Sensore T_FW non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "Cb",
+        "descrizione": "Malfunzionamento del sensore di temperatura dell'acqua calda sanitaria (T_DHW)",
+        "causa": "Sensore T_DHW non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "CC",
+        "descrizione": "Malfunzionamento del sensore di temperatura solare (T_SP)",
+        "causa": "Sensore T_SP non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "Cd",
+        "descrizione": "Malfunzionamento del sensore di temperatura dell'acqua miscelata zona 2 (T_FW2)",
+        "causa": "Sensore T_FW2 non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "CE",
+        "descrizione": "Malfunzionamento del sensore di temperatura inferiore del serbatoio tampone (T_BT2)",
+        "causa": "Sensore T_BT2 non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "CF",
+        "descrizione": "Malfunzionamento del sensore di temperatura del secondo serbatoio dell'acqua calda",
+        "causa": "Sensore del secondo serbatoio non collegato, in cortocircuito o fuori tolleranza.",
+        "soluzione": "Controllare il collegamento e la resistenza del sensore; sostituire il sensore se fuori tolleranza.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "CH",
+        "descrizione": "Malfunzionamento del sensore di perdita di refrigerante",
+        "causa": "Il sensore di perdita refrigerante non risponde o rileva un valore anomalo.",
+        "soluzione": "Verificare il sensore e il circuito refrigerante; intervento tecnico.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "F5",
+        "descrizione": "Differenza di temperatura tra l'acqua in ingresso e quella in uscita troppo elevata",
+        "causa": "Portata d'acqua insufficiente, filtro ostruito o scambiatore sporco.",
+        "soluzione": "Verificare circolazione, filtro e pompa; sfiatare l'impianto e ripristinare la portata.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "F6",
+        "descrizione": "Protezione del modulo inverter",
+        "causa": "Il modulo inverter interviene per sovracorrente o surriscaldamento.",
+        "soluzione": "Verificare alimentazione e dissipazione del modulo; reset e controllo tecnico.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "F7",
+        "descrizione": "Differenza di temperatura tra l'acqua in ingresso e in uscita anormale",
+        "causa": "Scambio termico anomalo o lettura errata dei sensori T_W e T_OW.",
+        "soluzione": "Verificare portata, sensori di temperatura e presenza di aria nel circuito.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "F8",
+        "descrizione": "Protezione da temperatura elevata della temperatura di sbrinamento (T_DE)",
+        "causa": "T_DE supera la soglia ammessa durante lo sbrinamento.",
+        "soluzione": "Verificare il sensore T_DE e il ciclo di sbrinamento.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "F9",
+        "descrizione": "Malfunzionamento della EEPROM della scheda del modulo inverter o interruttore DIP",
+        "causa": "EEPROM non leggibile o configurazione degli interruttori DIP errata.",
+        "soluzione": "Verificare i DIP e la scheda inverter; sostituire la scheda se necessario.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "FC",
+        "descrizione": "Protezione da bassa potenza del fotovoltaico",
+        "causa": "Il contributo fotovoltaico non basta a sostenere la richiesta; la macchina limita la potenza.",
+        "soluzione": "Verificare l'impianto fotovoltaico e la configurazione; nessun intervento sull'unità se il FV rientra.",
+        "gravita": 2,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "Fd",
+        "descrizione": "Protezione contro il superamento delle perdite di refrigerante",
+        "causa": "Il sistema rileva una perdita di refrigerante oltre la soglia ammessa.",
+        "soluzione": "Ricerca perdite e ripristino della carica; intervento tecnico.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "H2",
+        "descrizione": "Protezione del modulo IPM dell'inverter",
+        "causa": "Il driver segnala sovracorrente hardware, istantanea o effettiva del compressore, mancato avvio, guasto del circuito di rilevamento corrente o surriscaldamento del modulo IPM.",
+        "soluzione": "Verificare alimentazione, cablaggio e avviamento del compressore; reset; intervento tecnico sul driver.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "H3",
+        "descrizione": "Protezione da bassa tensione del bus CC",
+        "causa": "La tensione del bus a corrente continua scende sotto la soglia.",
+        "soluzione": "Verificare alimentazione e condensatori del bus; intervento tecnico.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "H4",
+        "descrizione": "Protezione da alta tensione del bus CC",
+        "causa": "La tensione del bus a corrente continua supera la soglia.",
+        "soluzione": "Verificare alimentazione e scaricatori del bus; intervento tecnico.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "H5",
+        "descrizione": "Anomalia nel campionamento della corrente PFC",
+        "causa": "Il circuito di misura della corrente del PFC legge un valore incoerente.",
+        "soluzione": "Verificare il modulo PFC e i collegamenti; intervento tecnico.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "H6",
+        "descrizione": "Protezione da stallo rotante",
+        "causa": "Il compressore non ruota (stallo) all'avvio.",
+        "soluzione": "Verificare compressore e alimentazione; intervento tecnico.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "H7",
+        "descrizione": "Protezione da velocità zero",
+        "causa": "Il compressore resta a velocità zero oltre il tempo ammesso.",
+        "soluzione": "Verificare avviamento e driver del compressore; intervento tecnico.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "H8",
+        "descrizione": "Protezione da perdita di fase del compressore",
+        "causa": "Il driver rileva una fase mancante sul compressore.",
+        "soluzione": "Verificare cablaggio e avvolgimenti del compressore; intervento tecnico.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "H9",
+        "descrizione": "Protezione del modulo PFC del convertitore di frequenza",
+        "causa": "Surriscaldamento, sovracorrente momentanea o hardware del modulo PFC, oppure guasto del circuito di rilevamento temperatura.",
+        "soluzione": "Verificare alimentazione e dissipazione del modulo PFC; intervento tecnico.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "HA",
+        "descrizione": "Fase mancante in ingresso",
+        "causa": "Manca una fase dell'alimentazione in ingresso.",
+        "soluzione": "Verificare l'alimentazione trifase, i morsetti e le protezioni.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "Hb",
+        "descrizione": "Tensione d'ingresso troppo alta",
+        "causa": "La tensione di alimentazione supera il limite ammesso.",
+        "soluzione": "Verificare la tensione di rete e la taratura delle protezioni.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "Hc",
+        "descrizione": "Tensione d'ingresso troppo bassa",
+        "causa": "La tensione di alimentazione scende sotto il limite ammesso.",
+        "soluzione": "Verificare la tensione di rete sotto carico e i collegamenti.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "Hd",
+        "descrizione": "Il modello del compressore non è corretto",
+        "causa": "Il parametro del modello di compressore impostato nella scheda non corrisponde.",
+        "soluzione": "Verificare la configurazione della scheda inverter e ripristinare il modello corretto.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "HF",
+        "descrizione": "Altri guasti dell'azionamento",
+        "causa": "Guasto del driver non classificato tra i codici precedenti.",
+        "soluzione": "Leggere il dettaglio sulla scheda inverter e contattare l'assistenza.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      },
+      {
+        "codice": "HH",
+        "descrizione": "Malfunzionamento del ventilatore CC",
+        "causa": "Il ventilatore a corrente continua non risponde al comando.",
+        "soluzione": "Verificare collegamento, alimentazione e motore del ventilatore.",
+        "gravita": 3,
+        "modelli": [
+          "Sherpa Monobloc S4 P 6",
+          "Sherpa Monobloc S4 P 9",
+          "Sherpa Monobloc S4 P 12",
+          "Sherpa Monobloc S4 P 15",
+          "Sherpa Monobloc S4 P 12T",
+          "Sherpa Monobloc S4 P 15T"
+        ],
+        "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
+      }
+    ]
+  },
+  {
+    "brand": "De Dietrich",
+    "codes": [
+      {
+        "codice": "e01",
+        "descrizione": "Parametri di sicurezza errati",
+        "causa": "Cablaggio difettoso o PSU guasto.",
+        "soluzione": "Controllare cablaggio e sostituire PSU.",
+        "gravita": 3,
+        "modelli": [
+          "Naneo EMC-M 24/28 MI",
+          "Naneo EMC-S 25"
+        ],
+        "fonte": "http://www.forum-chauffage.com/images/guide-sav-chaudiere-naneo-de-dietrich.pdf"
+      },
+      {
+        "codice": "E02",
+        "descrizione": "Sensore temperatura guasto",
+        "causa": "Sensore di temperatura difettoso o cablaggio danneggiato.",
+        "soluzione": "Verificare sensore e cablaggio; sostituire se necessario.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.dedietrich.be/wp-content/uploads/documents/archive/Gas%20-%20condensing/VIVADENS/FR%20UM%203000360-05%20VIVADENS.pdf"
+      },
+      {
+        "codice": "e04",
+        "descrizione": "Temperatura di ritorno troppo bassa",
+        "causa": "Circolazione insufficiente o sensore guasto.",
+        "soluzione": "Purgare aria, verificare pressione e controlli circuito.",
+        "gravita": 3,
+        "modelli": [
+          "Naneo EMC-M 24/28 MI",
+          "Naneo EMC-S 25"
+        ],
+        "fonte": "http://www.forum-chauffage.com/images/guide-sav-chaudiere-naneo-de-dietrich.pdf"
+      },
+      {
+        "codice": "E05",
+        "descrizione": "Guasto termostato di sicurezza",
+        "causa": "Temperatura eccessiva o sensore guasto.",
+        "soluzione": "Verificare circuito idraulico e pulire scambiatore; contattare assistenza.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.dedietrich.be/wp-content/uploads/documents/archive/Gas%20-%20condensing/VIVADENS/FR%20UM%203000360-05%20VIVADENS.pdf"
+      },
+      {
+        "codice": "e06",
+        "descrizione": "Sensore temperature di ritorno cortocircuito",
+        "causa": "Sensore difettoso o cablaggio danneggiato.",
+        "soluzione": "Verificare sensore e cablaggio; sostituire se necessario.",
+        "gravita": 3,
+        "modelli": [
+          "Naneo EMC-M 24/28 MI",
+          "Naneo EMC-S 25"
+        ],
+        "fonte": "http://www.forum-chauffage.com/images/guide-sav-chaudiere-naneo-de-dietrich.pdf"
+      },
+      {
+        "codice": "E07",
+        "descrizione": "Sensore esterno guasto",
+        "causa": "Sensore esterno non funzionante o collegamento difettoso.",
+        "soluzione": "Verificare sensore esterno e collegamenti; sostituire se necessario.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.dedietrich.be/wp-content/uploads/documents/archive/Gas%20-%20condensing/VIVADENS/FR%20UM%203000360-05%20VIVADENS.pdf"
+      },
+      {
+        "codice": "E08",
+        "descrizione": "Guasto comunicazione",
+        "causa": "Problemi di comunicazione tra scheda e sensori.",
+        "soluzione": "Verificare cablaggio e resettare il sistema.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.dedietrich.be/wp-content/uploads/documents/archive/Gas%20-%20condensing/VIVADENS/FR%20UM%203000360-05%20VIVADENS.pdf"
+      },
+      {
+        "codice": "E09",
+        "descrizione": "Guasto pompa di ricircolo",
+        "causa": "Pompa bloccata o difettosa.",
+        "soluzione": "Verificare funzionamento pompa e sostituire se necessario.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.dedietrich.be/wp-content/uploads/documents/archive/Gas%20-%20condensing/VIVADENS/FR%20UM%203000360-05%20VIVADENS.pdf"
+      },
+      {
+        "codice": "E10",
+        "descrizione": "Temperatura acqua non raggiunta",
+        "causa": "Circuito idraulico problemi o scambiatore sporco.",
+        "soluzione": "Verificare circolazione, pulire scambiatore e sostituire eventuali guasti.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.dedietrich.be/wp-content/uploads/documents/archive/Gas%20-%20condensing/VIVADENS/FR%20UM%203000360-05%20VIVADENS.pdf"
+      },
+      {
+        "codice": "E11",
+        "descrizione": "Temperatura acqua eccessiva",
+        "causa": "Controllo termostatico guasto o circolazione insufficiente.",
+        "soluzione": "Verificare impostazioni termostato e circuito di ritorno.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.dedietrich.be/wp-content/uploads/documents/archive/Gas%20-%20condensing/VIVADENS/FR%20UM%203000360-05%20VIVADENS.pdf"
+      },
+      {
+        "codice": "E43",
+        "descrizione": "Attivazione protezione antigelo",
+        "causa": "Temperatura esterna troppo bassa.",
+        "soluzione": "Rabloccare valvola antigelo o attendere il ritorno della temperatura.",
+        "gravita": 2,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.dedietrich.be/wp-content/uploads/documents/archive/Gas%20-%20condensing/VIVADENS/FR%20UM%203000360-05%20VIVADENS.pdf"
+      },
+      {
+        "codice": "E44",
+        "descrizione": "Blocco temporaneo sistema",
+        "causa": "Protezione attivata per sicurezza.",
+        "soluzione": "Attendere il timeout o resettare il sistema.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.dedietrich.be/wp-content/uploads/documents/archive/Gas%20-%20condensing/VIVADENS/FR%20UM%203000360-05%20VIVADENS.pdf"
+      },
+      {
+        "codice": "E45",
+        "descrizione": "Blocco permanente richiesto intervento",
+        "causa": "Guasto non resettabile o intervento tecnico necessario.",
+        "soluzione": "Contattare l'assistenza tecnica autorizzata.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.dedietrich.be/wp-content/uploads/documents/archive/Gas%20-%20condensing/VIVADENS/FR%20UM%203000360-05%20VIVADENS.pdf"
+      },
+      {
+        "codice": "A00.34",
+        "descrizione": "Memoria interna riservata per personalizzazione completa delle impostazioni",
+        "causa": "Nessuna modifica possibile al system.",
+        "soluzione": "Contattare la rete assistenza.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.manualslib.com/manual/3647710/Dedietrich-Vivadens-Smart-24.html"
+      },
+      {
+        "codice": "A02.18",
+        "descrizione": "Problema connesso al riempimento automatico",
+        "causa": "Difetto del circuito di riempimento automatico o sensori di pressione.",
+        "soluzione": "Verificare cablaggio e sensori di pressione; controllare il riempimento automatico.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.manualslib.com/manual/3647710/Dedietrich-Vivadens-Smart-24.html"
+      },
+      {
+        "codice": "A02.33",
+        "descrizione": "Problema connesso al riempimento automatico",
+        "causa": "Attivazione del riempimento automatico non riuscita.",
+        "soluzione": "Controllare il funzionamento del riempimento automatico; verificare cablaggio e sensori.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.manualslib.com/manual/3647710/Dedietrich-Vivadens-Smart-24.html"
+      },
+      {
+        "codice": "A02.34",
+        "descrizione": "Sensore esterno mancante o difettoso",
+        "causa": "Il sensore esterno non è presente o non funziona correttamente.",
+        "soluzione": "Verificare i dispositivi connessi al sistema; controllare il cavo di terminazione e le connessioni.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.manualslib.com/manual/3647710/Dedietrich-Vivadens-Smart-24.html"
+      },
+      {
+        "codice": "A02.36",
+        "descrizione": "Scheda SCB disconnessa o difettosa",
+        "causa": "Problemi di comunicazione con la scheda di controllo supervisore.",
+        "soluzione": "Verificare le connessioni della scheda SCB; controllare il cablaggio di comunicazione bus.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.manualslib.com/manual/3647710/Dedietrich-Vivadens-Smart-24.html"
+      },
+      {
+        "codice": "A02.37",
+        "descrizione": "Scheda SCB disconnessa o difettosa",
+        "causa": "Problemi di comunicazione con la scheda di controllo supervisore.",
+        "soluzione": "Verificare le connessioni della scheda SCB; controllare il cablaggio di comunicazione bus.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.manualslib.com/manual/3647710/Dedietrich-Vivadens-Smart-24.html"
+      },
+      {
+        "codice": "A02.45",
+        "descrizione": "Scheda SCB disconnessa o difettosa",
+        "causa": "Problemi di comunicazione con la scheda di controllo supervisore.",
+        "soluzione": "Verificare le connessioni della scheda SCB; controllare il cablaggio di comunicazione bus.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.manualslib.com/manual/3647710/Dedietrich-Vivadens-Smart-24.html"
+      },
+      {
+        "codice": "A02.46",
+        "descrizione": "Scheda SCB disconnessa o difettosa",
+        "causa": "Problemi di comunicazione con la scheda di controllo supervisore.",
+        "soluzione": "Verificare le connessioni della scheda SCB; controllare il cablaggio di comunicazione bus.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.manualslib.com/manual/3647710/Dedietrich-Vivadens-Smart-24.html"
+      },
+      {
+        "codice": "A02.48",
+        "descrizione": "Scheda SCB disconnessa o difettosa",
+        "causa": "Problemi di comunicazione con la scheda di controllo supervisore.",
+        "soluzione": "Verificare le connessioni della scheda SCB; controllare il cablaggio di comunicazione bus.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.manualslib.com/manual/3647710/Dedietrich-Vivadens-Smart-24.html"
+      },
+      {
+        "codice": "A02.49",
+        "descrizione": "Scheda SCB disconnessa o difettosa",
+        "causa": "Problemi di comunicazione con la scheda di controllo supervisore.",
+        "soluzione": "Verificare le connessioni della scheda SCB; controllare il cablaggio di comunicazione bus.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.manualslib.com/manual/3647710/Dedietrich-Vivadens-Smart-24.html"
+      },
+      {
+        "codice": "A02.55",
+        "descrizione": "Numero di serie dell'apparecchio non valido",
+        "causa": "Il numero di serie registrato non corrisponde al valore atteso.",
+        "soluzione": "Verificare il numero di serie dell'apparecchio; contattare la rete assistenza per eventuali aggiornamenti.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.manualslib.com/manual/3647710/Dedietrich-Vivadens-Smart-24.html"
+      },
+      {
+        "codice": "A02.76",
+        "descrizione": "Memoria piena - difetto della scheda CU-GH o della scheda SCB",
+        "causa": "La memoria del controlatore è piena o non è presente il resistore di terminazione sul bus.",
+        "soluzione": "Controllare la presenza del resistore di terminazione sul bus; contattare la rete assistenza.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.manualslib.com/manual/3647710/Dedietrich-Vivadens-Smart-24.html"
+      },
+      {
+        "codice": "A02.80",
+        "descrizione": "Nessun resistore di terminazione sul bus",
+        "causa": "Il resistore di terminazione necessario per il corretto funzionamento del bus non è presente.",
+        "soluzione": "Verificare la presenza e l'integrità del resistore di terminazione; installare o sostituire se necessario.",
+        "gravita": 3,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.manualslib.com/manual/3647710/Dedietrich-Vivadens-Smart-24.html"
+      },
+      {
+        "codice": "A05.95",
+        "descrizione": "Tempo di doccia scaduto",
+        "causa": "Il tempo massimo di doccia impostato è stato superato.",
+        "soluzione": "Regolare il parametro DP357 in base alle necessità dell'utente.",
+        "gravita": 2,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.manualslib.com/manual/3647710/Dedietrich-Vivadens-Smart-24.html"
+      },
+      {
+        "codice": "A08.02",
+        "descrizione": "Tempo di doccia scaduto",
+        "causa": "Il tempo massimo di doccia impostato è stato superato.",
+        "soluzione": "Regolare il parametro DP357 in base alle necessità dell'utente.",
+        "gravita": 2,
+        "modelli": [
+          "Vivadens Smart"
+        ],
+        "fonte": "https://www.manualslib.com/manual/3647710/Dedietrich-Vivadens-Smart-24.html"
+      },
+      {
+        "codice": "Su02",
+        "descrizione": "Blocco sicurezza termica",
+        "causa": "Temperatura di alarme termica superata.",
+        "soluzione": "Verificare la circolazione e pulire lo scambiatore.",
+        "gravita": 3,
+        "modelli": [
+          "Naneo EMC-M 24/28 MI",
+          "Naneo EMC-S 25"
+        ],
+        "fonte": "http://www.forum-chauffage.com/images/guide-sav-chaudiere-naneo-de-dietrich.pdf"
+      },
+      {
+        "codice": "Su10",
+        "descrizione": "Ingresso bloccante attivo",
+        "causa": "Condizione esterna che richiede blocco di sicurezza.",
+        "soluzione": "Risolvere la condizione esterna e resettare.",
+        "gravita": 3,
+        "modelli": [
+          "Naneo EMC-M 24/28 MI",
+          "Naneo EMC-S 25"
+        ],
+        "fonte": "http://www.forum-chauffage.com/images/guide-sav-chaudiere-naneo-de-dietrich.pdf"
+      },
+      {
+        "codice": "Su11",
+        "descrizione": "Ingresso bloccante o protezione antigelo attiva",
+        "causa": "Condizione di sicurezza o protezione antigelo attivata.",
+        "soluzione": "Verificare condizioni esterne e resettare.",
+        "gravita": 3,
+        "modelli": [
+          "Naneo EMC-M 24/28 MI",
+          "Naneo EMC-S 25"
+        ],
+        "fonte": "http://www.forum-chauffage.com/images/guide-sav-chaudiere-naneo-de-dietrich.pdf"
+      },
+      {
+        "codice": "e00",
+        "descrizione": "Unità di memoria parametri non trovata",
+        "causa": "Cablaggio difettoso o PSU guasto.",
+        "soluzione": "Controllare cablaggio e sostituire PSU.",
+        "gravita": 3,
+        "modelli": [
+          "Naneo EMC-M 24/28 MI",
+          "Naneo EMC-S 25"
+        ],
+        "fonte": "http://www.forum-chauffage.com/images/guide-sav-chaudiere-naneo-de-dietrich.pdf"
+      },
+      {
+        "codice": "B01",
+        "descrizione": "Blocco auto-reset",
+        "causa": "Condizione di sicurezza temporanea.",
+        "soluzione": "Risolvere la causa e riavviare.",
+        "gravita": 3,
+        "modelli": [
+          "AMC 25",
+          "AMC Pro 45",
+          "MCA 160"
+        ],
+        "fonte": "https://www.dedietrichboilers.com/www/wp-content/uploads/2020/05/MCAPro-ISM-Rv.5.4-01-28-2019-Manual-MA.pdf"
+      },
+      {
+        "codice": "M01",
+        "descrizione": "Manutenzione richiesta",
+        "causa": "Intervallo di manutenzione raggiunto.",
+        "soluzione": "Eseguire la manutenzione programmata.",
+        "gravita": 2,
+        "modelli": [
+          "AMC 25",
+          "AMC Pro 45",
+          "MCA 160"
+        ],
+        "fonte": "https://www.dedietrichboilers.com/www/wp-content/uploads/2020/05/MCAPro-ISM-Rv.5.4-01-28-2019-Manual-MA.pdf"
+      },
+      {
+        "codice": "L01",
+        "descrizione": "Blocco richiede reset PCU",
+        "causa": "Condizione criticamente bloccata.",
+        "soluzione": "Risolvere la causa e premere pulsante reset.",
+        "gravita": 3,
+        "modelli": [
+          "AMC 25",
+          "AMC Pro 45",
+          "MCA 160"
+        ],
+        "fonte": "https://www.dedietrichboilers.com/www/wp-content/uploads/2020/05/MCAPro-ISM-Rv.5.4-01-28-2019-Manual-MA.pdf"
+      },
+      {
+        "codice": "D01",
+        "descrizione": "Blocco sonde aggiuntive",
+        "causa": "Sensore aggiuntivo difettoso.",
+        "soluzione": "Verificare e sostituire sensore.",
+        "gravita": 3,
+        "modelli": [
+          "AMC 25",
+          "AMC Pro 45",
+          "MCA 160"
+        ],
+        "fonte": "https://www.dedietrichboilers.com/www/wp-content/uploads/2020/05/MCAPro-ISM-Rv.5.4-01-28-2019-Manual-MA.pdf"
+      }
+    ]
+  },
+  {
+    "brand": "Rinnai",
+    "codes": [
+      {
+        "codice": "03",
+        "descrizione": "Interruzione alimentazione durante l'operazione",
+        "causa": "Interruzione del cavo di alimentazione durante il funzionamento.",
+        "soluzione": "Chiudere tutti i rubinetti di acqua calda e premere due volte il pulsante On/Off.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.rinnai.com.au/documents/ddf3a7c59d/hw-gas-cf-infinity-oim.pdf"
+      },
+      {
+        "codice": "66",
+        "descrizione": "Guasto dispositivo di flusso bypass",
+        "causa": "Il dispositivo di controllo del flusso bypass non funziona correttamente.",
+        "soluzione": "Verificare il cavo di collegamento e i valori di resistenza del dispositivo; sostituire se necessario.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://rinnai.com.au/documents/d6822ae9bf/hw-gas-cf-err.pdf"
+      },
+      {
+        "codice": "LC",
+        "descrizione": "Incrostazioni di calcare nello scambiatore di calore",
+        "causa": "Accumulo di sali di scarto o incrostazioni di calcare nello scambiatore di calore.",
+        "soluzione": "Eseguire il lavaggio dello scambiatore; contattare il CAT Rinnai per assistenza.",
+        "gravita": 2,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.rinnai.com.au/documents/ddf3a7c59d/hw-gas-cf-infinity-oim.pdf"
+      },
+      {
+        "codice": "SE",
+        "descrizione": "Visualizzazione diagnostica a cascata",
+        "causa": "Appare quando si verifica un errore su un secondario unità in configurazione a cascata.",
+        "soluzione": "Verificare l'errore sul secondario e seguire le istruzioni del manuale; contattare il CAT Rinnai.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY Sensei NB 26",
+          "INFINITY Sensei NB 32"
+        ],
+        "fonte": "https://www.rinnai.com.au/documents/d6822ae9bf/hw-gas-cf-err.pdf"
+      },
+      {
+        "codice": "19",
+        "descrizione": "Problema di messa a terra",
+        "causa": "Messa a terra assente o difettosa, verde e nero incrociati.",
+        "soluzione": "Verificare la messa a terra e contattare il CAT Rinnai per la sostituzione del PCB.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.schede-tecniche.it/manuali-uso-scaldabagni/Manuale-uso-scaldabagno-Rinnai-Infinity-28i-28e.pdf"
+      },
+      {
+        "codice": "21",
+        "descrizione": "Configurazione PCB errata",
+        "causa": "Impostazioni parameter errate o comunicazione con la scheda di controllo guasta.",
+        "soluzione": "Verificare le impostazioni del PCB; contattare il CAT Rinnai per la programmazione.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.schede-tecniche.it/manuali-uso-scaldabagni/Manuale-uso-scaldabagno-Rinnai-Infinity-28i-28e.pdf"
+      },
+      {
+        "codice": "25",
+        "descrizione": "Allarme neutralizzatore",
+        "causa": "Serbatore di condensa pieno o sensore del neutralizzatore guasto.",
+        "soluzione": "Verificare lo scarico del condensato e il serbatoio; pulire o sostituire il sensore.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.rinnai.com.au/documents/d6822ae9bf/hw-gas-cf-err.pdf"
+      },
+      {
+        "codice": "32",
+        "descrizione": "Guasto termistore acqua in uscita",
+        "causa": "Sensore di temperatura dell'acqua in uscita guasto o cablaggio difettoso.",
+        "soluzione": "Verificare il cablaggio e sostituire il termistore; contattare il CAT Rinnai.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.schede-tecniche.it/manuali-uso-scaldabagni/Manuale-uso-scaldabagno-Rinnai-Infinity-28i-28e.pdf"
+      },
+      {
+        "codice": "33",
+        "descrizione": "Guasto termistore scambiatore",
+        "causa": "Sensore di temperatura dello scambiatore guasto o cablaggio difettoso.",
+        "soluzione": "Verificare il cablaggio e sostituire il termistore; contattare il CAT Rinnai.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.schede-tecniche.it/manuali-uso-scaldabagni/Manuale-uso-scaldabagno-Rinnai-Infinity-28i-28e.pdf"
+      },
+      {
+        "codice": "34",
+        "descrizione": "Guasto termistore aria di combustione",
+        "causa": "Sensore di temperatura dell'aria di combustione guasto o cablaggio danneggiato.",
+        "soluzione": "Verificare il cablaggio elettrico, la resistenza del termistore; pulire o sostituire il sensore.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.schede-tecniche.it/manuali-uso-scaldabagni/Manuale-uso-scaldabagno-Rinnai-Infinity-28i-28e.pdf"
+      },
+      {
+        "codice": "41",
+        "descrizione": "Guasto termistore aria esterna",
+        "causa": "Sensore di temperatura dell'aria esterna guasto o non funzionante.",
+        "soluzione": "Verificare il cablaggio e sostituire il sensore; contattare il CAT Rinnai.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.schede-tecniche.it/manuali-uso-scaldabagni/Manuale-uso-scaldabagno-Rinnai-Infinity-28i-28e.pdf"
+      },
+      {
+        "codice": "52",
+        "descrizione": "Guasto valvola di modulazione",
+        "causa": "Valvola solenoidale di modulazione guasta o cablaggio difettoso.",
+        "soluzione": "Verificare la valvola e il cablaggio; sostituire la valvola; contattare il CAT Rinnai.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.schede-tecniche.it/manuali-uso-scaldabagni/Manuale-uso-scaldabagno-Rinnai-Infinity-28i-28e.pdf"
+      },
+      {
+        "codice": "54",
+        "descrizione": "Guasto temperatura aria esterna troppo alta",
+        "causa": "Sensore temperatura aria esterna o termistore guasto.",
+        "soluzione": "Verificare i sensori di temperatura; contattare il CAT Rinnai.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.rinnai.it/docs/manuali/Manuale-uso-e-installazione-Infinity-Enjin.pdf"
+      },
+      {
+        "codice": "65",
+        "descrizione": "Guasto regolatore portata d'acqua",
+        "causa": "Regolatore di portata d'acqua difettoso o cablaggio guasto.",
+        "soluzione": "Verificare il regolatore portata e il cablaggio; sostituire il componente difettoso.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.schede-tecniche.it/manuali-uso-scaldabagni/Manuale-uso-scaldabagno-Rinnai-Infinity-28i-28e.pdf"
+      },
+      {
+        "codice": "70",
+        "descrizione": "Guasto microprocessore (PCB)",
+        "causa": "Scheda elettronica guasta o danneggiata.",
+        "soluzione": "Sostituire la scheda elettronica; contattare il CAT Rinnai.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.schede-tecniche.it/manuali-uso-scaldabagni/Manuale-uso-scaldabagno-Rinnai-Infinity-28i-28e.pdf"
+      },
+      {
+        "codice": "71",
+        "descrizione": "Guasto circuito valvole gas solenoidali",
+        "causa": "Circuito di comando Turno gas guasto o valvole non funzionanti.",
+        "soluzione": "Verificare la valvola gas, il cablaggio e il circuito; contattare il CAT Rinnai.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.schede-tecniche.it/manuali-uso-scaldabagni/Manuale-uso-scaldabagno-Rinnai-Infinity-28i-28e.pdf"
+      },
+      {
+        "codice": "72",
+        "descrizione": "Guasto elettrodo fiamma",
+        "causa": "Elettrodo di accensione/guasto rilevatore di fiamma o cablaggio.",
+        "soluzione": "Pulire o sostituire l'elettrodo; verificare cablaggio e messa a terra; contattare il CAT Rinnai.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.schede-tecniche.it/manuali-uso-scaldabagni/Manuale-uso-scaldabagno-Rinnai-Infinity-28i-28e.pdf"
+      },
+      {
+        "codice": "92",
+        "descrizione": "Allarme neutralizzatore",
+        "causa": "Ricircolo del condensa o serbatoio pieno.",
+        "soluzione": "Verificare il sistema di scarico del condensato; pulire o sostituire il serbatoio.",
+        "gravita": 3,
+        "modelli": [
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://rinnai.com.au/documents/d6822ae9bf/hw-gas-cf-err.pdf"
+      },
+      {
+        "codice": "FF",
+        "descrizione": "Manutenzione eseguita",
+        "causa": "Manutenzione completata dal CAT Rinnai.",
+        "soluzione": "Nessuna azione necessaria; codice letto dal CAT.",
+        "gravita": 1,
+        "modelli": [
+          "INFINITY 28i",
+          "INFINITY 28e",
+          "INFINITY Enjin 16÷20e"
+        ],
+        "fonte": "https://www.schede-tecniche.it/manuali-uso-scaldabagni/Manuale-uso-scaldabagno-Rinnai-Infinity-28i-28e.pdf"
       }
     ]
   }

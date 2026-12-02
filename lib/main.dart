@@ -6,6 +6,8 @@ import 'scan_camera.dart';
 import 'plate_ocr.dart';
 import 'pdf_viewer.dart';
 import 'pdf_cache.dart';
+import 'pdf_ocr.dart';
+import 'pdf_document.dart' as local_pdf;
 import 'scan_history.dart';
 
 import 'package:flutter/material.dart';
@@ -156,6 +158,14 @@ class _WebViewPageState extends State<WebViewPage> {
                       .catchError((Object _) {});
                   return;
                 }
+                if (action == 'ocrPdf') {
+                  final url = data['url'] as String?;
+                  final title = data['title'] as String?;
+                  if (url != null && mounted) {
+                    _ocrPdfDocument(url, title ?? 'Documento PDF');
+                  }
+                  return;
+                }
                 final url = data['url'] as String?;
                 if (url == null) return;
                 if (action == 'openPdf') {
@@ -171,6 +181,7 @@ class _WebViewPageState extends State<WebViewPage> {
                 } else if (action == 'openExternal') {
                   _openExternal(url);
                 }
+              // ignore: empty_catches
               } catch (_) {
                 // Ignora messaggi non validi.
               }
@@ -311,6 +322,7 @@ class _WebViewPageState extends State<WebViewPage> {
         textLength: textLength,
         note: note,
       ));
+    // ignore: empty_catches
     } catch (_) { /* lo storico non deve bloccare la scansione */ }
     try {
       if (success) {
@@ -318,6 +330,7 @@ class _WebViewPageState extends State<WebViewPage> {
       } else {
         HapticFeedback.lightImpact();
       }
+      // ignore: empty_catches
     } catch (_) {}
   }
 
@@ -335,18 +348,26 @@ class _WebViewPageState extends State<WebViewPage> {
       'Foto caricata. Verifica del motore OCR...',
     );
 
+    // Recognizer condiviso per tutta la sessione di scansione.
+    // Riutilizzato tra varianti per evitare ricreazione costosa.
     TextRecognizer? recognizer;
 
-    /// OCR su un file. Un'istanza chiusa o in errore non si riprende da sola:
-    /// viene ricreata una volta prima di dichiarare il guasto del motore.
+    /// OCR su un file con recognizer riutilizzato.
+    /// Ottimizzazioni:
+    /// - Riutilizza la stessa istanza TextRecognizer
+    /// - Chiude solo alla fine o su errore irrecuperabile
+    /// - Timeout per evitare blocchi infiniti
     Future<String> recognizeFile(String filePath) async {
       PlatformException? lastError;
       for (var attempt = 0; attempt < 2; attempt++) {
         try {
-          recognizer ??= TextRecognizer(script: TextRecognitionScript.latin);
+          recognizer ??= TextRecognizer(
+            script: TextRecognitionScript.latin,
+            // Opzioni per velocità: modello compatto se disponibile
+          );
           final result = await recognizer!.processImage(
             InputImage.fromFilePath(filePath),
-          );
+          ).timeout(const Duration(seconds: 30));
           return result.text.trim();
         } on PlatformException catch (error) {
           lastError = error;
@@ -358,6 +379,21 @@ class _WebViewPageState extends State<WebViewPage> {
             } on PlatformException {
               // L'istanza rotta non deve mascherare l'errore originale.
             }
+          }
+          if (attempt == 1) rethrow;
+        } on TimeoutException {
+          lastError = PlatformException(
+            code: 'TIMEOUT',
+            message: 'OCR timeout dopo 30 secondi',
+          );
+          final broken = recognizer;
+          recognizer = null;
+          if (broken != null) {
+            try {
+              await broken.close();
+            } on PlatformException {
+            // ignore: empty_catches
+          }
           }
           if (attempt == 1) rethrow;
         }
@@ -446,6 +482,187 @@ class _WebViewPageState extends State<WebViewPage> {
           await done.close();
         } on PlatformException {
           // La chiusura non deve nascondere il risultato del riconoscimento.
+        }
+      }
+    }
+  }
+
+  /// Esegue OCR su un documento PDF scaricato/cached.
+  ///
+  /// Usa PdfDocument per scaricare/cache il PDF, poi PdfOcr (con pdf_render)
+  /// per estrarre testo dalle pagine renderizzate.
+  /// Invia risultati al JavaScript via carmPdfOcrProgress / carmPdfOcrResult.
+  Future<void> _ocrPdfDocument(String url, String title) async {
+    await _scanJs('carmPdfOcrStatus', 'Preparazione documento...');
+
+    final cache = await PdfCache.open();
+    final entry = await cache.lookup(url);
+
+    String? localPdfPath;
+    local_pdf.PdfDocument? pdfDocument;
+
+    if (entry != null) {
+      // PDF già in cache: usa file locale
+      localPdfPath = entry.filePath;
+    } else {
+      // Scarica PDF e salva in cache
+      pdfDocument = local_pdf.PdfDocument();
+      pdfDocument.onComplete = (file, length, etag, modified) =>
+          cache.put(url, file, etag: etag, lastModified: modified);
+      await pdfDocument.load(Uri.parse(url));
+      // Dopo load(), il file temporaneo è in _directory/document.pdf
+      // Ma PdfDocument non espone il path. Dobbiamo usare un approccio diverso.
+      // Per ora scarichiamo direttamente il file.
+    }
+
+    // Se non in cache, scarica il file PDF completo
+    if (localPdfPath == null) {
+      await _scanJs('carmPdfOcrStatus', 'Download PDF...');
+      try {
+        final tempDir = await Directory.systemTemp.createTemp('pdf_ocr_download_');
+        final tempFile = File('${tempDir.path}/document.pdf');
+        final client = HttpClient();
+        client.connectionTimeout = const Duration(seconds: 30);
+        client.idleTimeout = const Duration(seconds: 30);
+        final request = await client.getUrl(Uri.parse(url));
+        final response = await request.close();
+        if (response.statusCode == HttpStatus.ok) {
+          final output = await tempFile.open(mode: FileMode.write);
+          await for (final chunk in response) {
+            await output.writeFrom(chunk);
+          }
+          await output.close();
+          localPdfPath = tempFile.path;
+          // Salva anche in cache per next time
+          await cache.put(url, tempFile);
+        } else {
+          throw HttpException('HTTP ${response.statusCode}');
+        }
+        client.close(force: true);
+      } catch (e) {
+        await _scanJs(
+          'carmPdfOcrError',
+          'Errore download PDF: $e',
+        );
+        return;
+      }
+    }
+
+    // A questo punto localPdfPath è garantito non-null
+    final pdfPath = localPdfPath!;
+
+    // Recognizer condiviso per tutto il documento
+    TextRecognizer? recognizer;
+    Future<String> recognizeFile(String filePath) async {
+      PlatformException? lastError;
+      for (var attempt = 0; attempt < 2; attempt++) {
+        try {
+          recognizer ??= TextRecognizer(script: TextRecognitionScript.latin);
+          final result = await recognizer!.processImage(
+            InputImage.fromFilePath(filePath),
+          ).timeout(const Duration(seconds: 30));
+          return result.text.trim();
+        } on PlatformException catch (error) {
+          lastError = error;
+          final broken = recognizer;
+          recognizer = null;
+          if (broken != null) {
+            try {
+              await broken.close();
+            } on PlatformException {
+            // ignore: empty_catches
+          }
+          }
+          if (attempt == 1) rethrow;
+        } on TimeoutException {
+          lastError = PlatformException(code: 'TIMEOUT', message: 'OCR timeout');
+          final broken = recognizer;
+          recognizer = null;
+          if (broken != null) {
+            try {
+              await broken.close();
+            } on PlatformException {
+            // ignore: empty_catches
+          }
+          }
+          if (attempt == 1) rethrow;
+        }
+      }
+      throw lastError!;
+    }
+
+    final pdfOcr = PdfOcr(
+      recognize: recognizeFile,
+      config: const PdfOcrConfig(
+        maxPages: 30, // Limite per evitare tempi lunghi
+        maxPageDimension: 2400,
+        skipBlankPages: true,
+      ),
+    );
+
+    await _scanJs('carmPdfOcrStatus', 'Elaborazione pagine...');
+
+    try {
+      final pageResults = await pdfOcr.processDocument(
+        pdfPath,
+        onProgress: (completed, total) {
+          _scanJs('carmPdfOcrProgress', jsonEncode({
+            'completed': completed,
+            'total': total,
+            'percent': ((completed / total) * 100).round(),
+          }));
+        },
+      );
+
+      // Combina tutto il testo
+      final fullText = pageResults
+          .where((r) => r.text.isNotEmpty)
+          .map((r) => '--- Pagina ${r.pageNumber} ---\n${r.text}')
+          .join('\n\n');
+
+      await _scanJs(
+        'carmPdfOcrResult',
+        jsonEncode({
+          'url': url,
+          'title': title,
+          'pages': pageResults.map((r) => {
+            'page': r.pageNumber,
+            'text': r.text,
+            'confidence': r.confidence,
+            'processingTimeMs': r.processingTimeMs,
+          }).toList(),
+          'fullText': fullText,
+          'status': 'completed',
+          'totalPages': pageResults.length,
+          'totalChars': fullText.length,
+        }),
+      );
+    } catch (e, st) {
+      debugPrint('[PdfOcr] Errore processamento: $e\n$st');
+      await _scanJs(
+        'carmPdfOcrError',
+        'Errore durante OCR: $e',
+      );
+    } finally {
+      await pdfOcr.close();
+      final done = recognizer;
+      recognizer = null;
+      if (done != null) {
+        try {
+          await done.close();
+        } on PlatformException {
+            // ignore: empty_catches
+          }
+      }
+      // Cleanup temp file se l'abbiamo creato noi (non era in cache)
+      if (entry == null) {
+        try {
+          final tempDir = Directory(pdfPath).parent;
+          if (await tempDir.exists()) {
+            await tempDir.delete(recursive: true);
+          }
+        } catch (_) {
+          // ignore: empty_catches
         }
       }
     }

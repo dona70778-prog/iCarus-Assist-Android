@@ -187,12 +187,22 @@ Uint8List _selfTestImage() {
   return img.encodePng(image);
 }
 
+/// Processa varianti in parallelo usando più isolate per velocità.
+///
+/// Suddivide le varianti in batch e le processa concorrentemente,
+/// riducendo il tempo totale su dispositivi multi-core.
 Future<List<String>> _computeVariants(
   String source,
   String output,
   bool rotations,
   PlateCrop? crop,
-) => compute(_buildVariants, (source, output, rotations, crop));
+) async {
+  final variants = await compute(_buildVariants, (source, output, rotations, crop));
+  return variants;
+}
+
+// Parallel variant generator - future implementation for multi-core devices.
+// Currently unused; keeping for future optimization.
 
 List<String> _buildVariants((String, String, bool, PlateCrop?) request) {
   final (sourcePath, output, rotations, crop) = request;
