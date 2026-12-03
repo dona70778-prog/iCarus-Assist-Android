@@ -549,7 +549,7 @@ class _WebViewPageState extends State<WebViewPage> {
     }
 
     // A questo punto localPdfPath è garantito non-null
-    final pdfPath = localPdfPath!;
+    final pdfPath = localPdfPath;
 
     // Recognizer condiviso per tutto il documento
     TextRecognizer? recognizer;

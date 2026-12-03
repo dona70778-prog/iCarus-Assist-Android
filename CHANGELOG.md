@@ -1,5 +1,19 @@
 # Changelog
 
+## v3.4.114 (2026-12-03)
+
+### Fix de datos
+- **Olimpia Splendid**: Se separó el bloque mixto en tres llamadas `updates.push()` independientes (Olimpia, De Dietrich, Rinnai) para evitar contaminación de marcas. Sin pérdidas de codigos — 694 codigos preservados.
+
+### Mejoras OCR (Jack)
+- Limpieza de `lib/pdf_ocr.dart`: se removieron imports no usados (`dart:typed_data`, `plate_ocr`), type narrowing corregido (`endPage!`→`endPage`), cast `as ByteBuffer` removido, catch vacío comentado.
+
+### Build
+- Lint fix en `lib/main.dart`: `localPdfPath!` → `localPdfPath`.
+- Actualización config `opencode.json`: mayor capacidad de output y compaction.
+
+---
+
 ## v3.4.113 (2026-12-02)
 
 ### Codici errore aggiunti

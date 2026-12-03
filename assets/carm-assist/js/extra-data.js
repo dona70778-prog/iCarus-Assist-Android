@@ -8025,7 +8025,7 @@ window.CARM_EXTRA.updates.push(...[
 ]);
 
 
-window.CARM_EXTRA.updates.push(...[
+window.CARM_EXTRA.updates.push(
   {
     "brand": "Olimpia Splendid",
     "codes": [
@@ -8654,7 +8654,10 @@ window.CARM_EXTRA.updates.push(...[
         "fonte": "https://www.olimpiasplendid.it/Downloadfile/266783A"
       }
     ]
-  },
+  }
+);
+
+window.CARM_EXTRA.updates.push(
   {
     "brand": "De Dietrich",
     "codes": [
@@ -9070,7 +9073,10 @@ window.CARM_EXTRA.updates.push(...[
         "fonte": "https://www.dedietrichboilers.com/www/wp-content/uploads/2020/05/MCAPro-ISM-Rv.5.4-01-28-2019-Manual-MA.pdf"
       }
     ]
-  },
+  }
+);
+
+window.CARM_EXTRA.updates.push(
   {
     "brand": "Rinnai",
     "codes": [
@@ -9318,4 +9324,4 @@ window.CARM_EXTRA.updates.push(...[
       }
     ]
   }
-]);
+);

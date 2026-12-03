@@ -1,14 +1,11 @@
 import 'dart:async';
 import 'dart:io';
 import 'dart:math';
-import 'dart:typed_data';
 
 import 'package:flutter/foundation.dart';
 import 'package:google_mlkit_text_recognition/google_mlkit_text_recognition.dart';
 import 'package:image/image.dart' as img;
 import 'package:pdf_render/pdf_render.dart' as pdf_render;
-
-import 'plate_ocr.dart';
 
 /// Risposta OCR per una pagina PDF.
 class PdfPageOcrResult {
@@ -91,7 +88,7 @@ class PdfOcr {
     final pageCount = document.pageCount;
     final maxPages = config.maxPages > 0 ? config.maxPages : pageCount;
     final start = startPage ?? 1;
-    final effectiveEnd = endPage != null ? min(endPage!, pageCount) : maxPages;
+    final effectiveEnd = endPage != null ? min(endPage, pageCount) : maxPages;
     final totalPages = effectiveEnd - start + 1;
 
     debugPrint('[PdfOcr] Documento aperto: $pageCount pagine, processando $start-$effectiveEnd');
@@ -118,7 +115,7 @@ class PdfOcr {
     await document.dispose();
     stopwatch.stop();
     debugPrint(
-      '[PdfOcr] Processate ${results.length}/${totalPages} pagine in ${stopwatch.elapsedMilliseconds}ms, '
+      '[PdfOcr] Processate ${results.length}/$totalPages pagine in ${stopwatch.elapsedMilliseconds}ms, '
       'tentativi OCR: $_totalAttempts, caratteri totali: $_totalChars',
     );
 
@@ -157,7 +154,7 @@ class PdfOcr {
 
       // Crea immagine Image dai bytes RGBA del page rendering
       // pageImage.pixels è Uint8List; il suo buffer è un ByteBuffer che da passare a Image.fromBytes
-      final byteBuffer = pageImage.pixels.buffer as ByteBuffer;
+      final byteBuffer = pageImage.pixels.buffer;
       final img.Image image = img.Image.fromBytes(
         width: pageImage.width,
         height: pageImage.height,
@@ -343,7 +340,9 @@ class DocumentOcr {
       if (temporary != null) {
         try {
           await temporary.delete(recursive: true);
-        } on FileSystemException {}
+        } on FileSystemException {
+          // Cleanup must not fail.
+        }
       }
     }
   }
