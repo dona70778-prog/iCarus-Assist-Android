@@ -1,11 +1,10 @@
-import 'dart:async';
 import 'dart:io';
 import 'dart:math';
+import 'dart:typed_data';
 
 import 'package:flutter/foundation.dart';
-import 'package:google_mlkit_text_recognition/google_mlkit_text_recognition.dart';
 import 'package:image/image.dart' as img;
-import 'package:pdf_render/pdf_render.dart' as pdf_render;
+import 'package:pdfx/pdfx.dart' as pdfx;
 
 /// Risposta OCR per una pagina PDF.
 class PdfPageOcrResult {
@@ -59,20 +58,21 @@ class PdfOcrConfig {
 /// early-exit su pagine vuote, riutilizzo recognizer.
 class PdfOcr {
   PdfOcr({
-    required this._recognize,
+    // Parametro nominato pubblico: il campo `_recognize` resta privato e i
+    // parametri nominati non possono iniziare con underscore.
+    required Future<String> Function(String) recognize,
     this.config = const PdfOcrConfig(),
-  });
+  }) : _recognize = recognize;
 
   final Future<String> Function(String) _recognize;
   final PdfOcrConfig config;
 
-  TextRecognizer? _sharedRecognizer;
   int _totalAttempts = 0;
   int _totalChars = 0;
 
   /// Processa un documento PDF e restituisce i risultati per pagina.
   ///
-  /// Usa pdf_render per aprire il documento e renderizzare le pagine.
+  /// Usa pdfx per aprire il documento e renderizzare le pagine.
   /// Il file PDF deve essere già scaricato localmente (cache o download).
   Future<List<PdfPageOcrResult>> processDocument(
     String localPdfPath, {
@@ -83,12 +83,12 @@ class PdfOcr {
     final stopwatch = Stopwatch()..start();
     final results = <PdfPageOcrResult>[];
 
-    // Apri documento con pdf_render
-    final document = await pdf_render.PdfDocument.openFile(localPdfPath);
-    final pageCount = document.pageCount;
+    // Apri documento con pdfx
+    final document = await pdfx.PdfDocument.openFile(localPdfPath);
+    final pageCount = document.pagesCount;
     final maxPages = config.maxPages > 0 ? config.maxPages : pageCount;
     final start = startPage ?? 1;
-    final effectiveEnd = endPage != null ? min(endPage, pageCount) : maxPages;
+    final effectiveEnd = endPage != null ? min(endPage!, pageCount) : maxPages;
     final totalPages = effectiveEnd - start + 1;
 
     debugPrint('[PdfOcr] Documento aperto: $pageCount pagine, processando $start-$effectiveEnd');
@@ -112,22 +112,23 @@ class PdfOcr {
       }
     }
 
-    await document.dispose();
+    await document.close();
     stopwatch.stop();
     debugPrint(
-      '[PdfOcr] Processate ${results.length}/$totalPages pagine in ${stopwatch.elapsedMilliseconds}ms, '
+      '[PdfOcr] Processate ${results.length}/${totalPages} pagine in ${stopwatch.elapsedMilliseconds}ms, '
       'tentativi OCR: $_totalAttempts, caratteri totali: $_totalChars',
     );
 
     return results;
   }
 
-  Future<PdfPageOcrResult?> _processPage(pdf_render.PdfDocument pdfDoc, int pageNumber) async {
+  Future<PdfPageOcrResult?> _processPage(pdfx.PdfDocument pdfDoc, int pageNumber) async {
     final pageStopwatch = Stopwatch()..start();
 
+    pdfx.PdfPage? page;
     try {
       // Ottieni pagina
-      final page = await pdfDoc.getPage(pageNumber);
+      page = await pdfDoc.getPage(pageNumber);
 
       // Calcola dimensioni rendering in pixel basandosi sui punti PDF a configurazione DPI
       // page.width/height sono in punti (72 dpi). Scala = dpi / 72.
@@ -138,26 +139,37 @@ class PdfOcr {
       final scale = longEdge > config.maxPageDimension
           ? config.maxPageDimension / longEdge
           : 1.0;
-      pageWidthPx = (pageWidthPx * scale).clamp(1, config.maxPageDimension.toDouble());
-      pageHeightPx = (pageHeightPx * scale).clamp(1, config.maxPageDimension.toDouble());
-      final renderWidth = pageWidthPx.round();
-      final renderHeight = pageHeightPx.round();
+      pageWidthPx = (pageWidthPx * scale)
+          .clamp(1, config.maxPageDimension.toDouble())
+          .toDouble();
+      pageHeightPx = (pageHeightPx * scale)
+          .clamp(1, config.maxPageDimension.toDouble())
+          .toDouble();
+      final renderWidth = pageWidthPx.toDouble();
+      final renderHeight = pageHeightPx.toDouble();
       // Renderizza pagina intera alle dimensioni calcolate
       final pageImage = await page.render(
         width: renderWidth,
         height: renderHeight,
       );
 
+      if (pageImage == null) {
+        debugPrint('[PdfOcr] Render pagina $pageNumber restituito null');
+        return null;
+      }
+
       // Converti a file immagine temporaneo per ML Kit
       final tempDir = await Directory.systemTemp.createTemp('pdf_ocr_page_');
       final imageFile = File('${tempDir.path}/page_$pageNumber.png');
 
       // Crea immagine Image dai bytes RGBA del page rendering
-      // pageImage.pixels è Uint8List; il suo buffer è un ByteBuffer che da passare a Image.fromBytes
-      final byteBuffer = pageImage.pixels.buffer;
+      // pageImage.bytes è Uint8List; il suo buffer è un ByteBuffer che da passare a Image.fromBytes
+      final byteBuffer = pageImage.bytes.buffer as ByteBuffer;
+      final imgWidth = pageImage.width ?? 0;
+      final imgHeight = pageImage.height ?? 0;
       final img.Image image = img.Image.fromBytes(
-        width: pageImage.width,
-        height: pageImage.height,
+        width: imgWidth,
+        height: imgHeight,
         bytes: byteBuffer,
         numChannels: 4,
         order: img.ChannelOrder.rgba,
@@ -179,6 +191,7 @@ class PdfOcr {
         // ignore: empty_catches
       }
 
+      page.close();
       pageStopwatch.stop();
 
       // Skip pagine vuote se configurato
@@ -200,6 +213,11 @@ class PdfOcr {
     } catch (e, st) {
       pageStopwatch.stop();
       debugPrint('[PdfOcr] Errore pagina $pageNumber: $e\n$st');
+      try {
+        page?.close();
+      } catch (_) {
+        // ignore: empty_catches
+      }
       return PdfPageOcrResult(
         pageNumber: pageNumber,
         text: '',
@@ -224,26 +242,17 @@ class PdfOcr {
     }
 
     // Lunghezza testo ragionevole
-    score += (text.length / 1000).clamp(0.0, 0.5);
+    score += (text.length / 1000).clamp(0.0, 0.5).toDouble();
 
     // Pattern alfanumerici
     score += RegExp(r'\b[A-Z0-9]{6,}\b').allMatches(text.toUpperCase()).length * 0.05;
 
-    return score.clamp(0.0, 1.0);
+    return score.clamp(0.0, 1.0).toDouble();
   }
 
-  /// Chiude il recognizer condiviso.
-  Future<void> close() async {
-    final rec = _sharedRecognizer;
-    _sharedRecognizer = null;
-    if (rec != null) {
-      try {
-        await rec.close();
-      } catch (_) {
-        // ignore: empty_catches
-      }
-    }
-  }
+  /// Nessuna risorsa da liberare: il riconoscitore ML Kit e' creato e chiuso
+  /// dal chiamante (`main.dart`), non da questa classe.
+  Future<void> close() async {}
 }
 
 // Parallel OCR worker moved to separate file if needed.
@@ -255,9 +264,10 @@ class PdfOcr {
 /// (testo denso, pagine multiple, meno varianti necessarie).
 class DocumentOcr {
   DocumentOcr({
-    required this._recognize,
+    // Stesso motivo di PdfOcr: parametro nominato pubblico, campo privato.
+    required Future<String> Function(String) recognize,
     this.maxVariants = 4,
-  });
+  }) : _recognize = recognize;
 
   final Future<String> Function(String) _recognize;
   final int maxVariants;
@@ -340,9 +350,7 @@ class DocumentOcr {
       if (temporary != null) {
         try {
           await temporary.delete(recursive: true);
-        } on FileSystemException {
-          // Cleanup must not fail.
-        }
+        } on FileSystemException {}
       }
     }
   }

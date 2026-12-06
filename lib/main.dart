@@ -489,7 +489,7 @@ class _WebViewPageState extends State<WebViewPage> {
 
   /// Esegue OCR su un documento PDF scaricato/cached.
   ///
-  /// Usa PdfDocument per scaricare/cache il PDF, poi PdfOcr (con pdf_render)
+  /// Usa PdfDocument per scaricare/cache il PDF, poi PdfOcr (con pdfx)
   /// per estrarre testo dalle pagine renderizzate.
   /// Invia risultati al JavaScript via carmPdfOcrProgress / carmPdfOcrResult.
   Future<void> _ocrPdfDocument(String url, String title) async {
@@ -549,7 +549,7 @@ class _WebViewPageState extends State<WebViewPage> {
     }
 
     // A questo punto localPdfPath è garantito non-null
-    final pdfPath = localPdfPath;
+    final pdfPath = localPdfPath!;
 
     // Recognizer condiviso per tutto il documento
     TextRecognizer? recognizer;

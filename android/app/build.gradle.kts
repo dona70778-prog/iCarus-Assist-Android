@@ -44,7 +44,7 @@ android {
             // TODO: Add your own signing config for the release build.
             // Signing with the debug keys for now, so `flutter run --release` works.
             signingConfig = signingConfigs.getByName("debug")
-            // AGP 9 attiva R8 anche senza questa riga: l'offuscamento rinominava
+            // AGP 8 con R8: l'offuscamento rinominava
             // le classi di ML Kit (es. TextRecognizerOptions -> x31) e il motore
             // OCR falliva a runtime con "Attempt to invoke virtual method
             // 'java.lang.Class java.lang.Object.getClass()' on a null object

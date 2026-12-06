@@ -12661,6 +12661,13 @@ const BOSCH_THERM4000S_CODES = [
   // "nuovo" | "dati" | "modifica" | "correzione". La pagina #/aggiornamenti
   // del sito e dell'app le mostra automaticamente.
   const versioni = [
+    { build: "v3.4.115+115", data: "05/12/2026", titolo: "Catalogo: Olimpia Sherpa, Alpha Innotec, Emmeti e OCR PDF", voci: [
+      { tipo: "dati", testo: "Atlantic: rimossi 36 codici Sherpa erroneamente assegnati. Olimpia Splendid: aggiunti 3 modelli (Sherpa Monobloc S2, Sherpa Tower S2, SHW S3) con i 36 codici verificati da manuale ufficiale." },
+      { tipo: "dati", testo: "Alpha Innotec: aggiunti 70 codici (701-793) da catalogo ufficiale HMD2." },
+      { tipo: "dati", testo: "Emmeti: aggiunti 2 modelli (etiKa Power, etiKa Power Pwe), 35 nuovi codici e 11 varianti etiKa Power." },
+      { tipo: "dati", testo: "Totale catalogo: 2720 codici, 51 marche, 429 modelli (da 2604 codici della v3.4.112)." },
+      { tipo: "modifica", testo: "Aggiunto supporto OCR per PDF (pdf_ocr) con azione ocrPdf e scansione OCR più robusta." }
+    ]},
     { build: "v3.4.112+112", data: "29/11/2026", titolo: "Nuovi codici errore: Beretta Exclusive Green, Ferroli, Immergas, Reillo, Vaillant", voci: [
       { tipo: "dati", testo: "Aggiunti codici errore da manuali ufficiali: Beretta Exclusive Green (+21), Ferroli (+19), Immergas (+24), Reillo (+19), Vaillant ecoTEC plus (+10). Totale nuovi codici: 93." }
     ]},
