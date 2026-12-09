@@ -6327,17 +6327,7 @@ window.CARM_EXTRA = {
           "tipo": "Manuale installazione",
           "pdf": "https://www.immergas.com/media/Prodotto/63f6441e1638a283b25589a7/Victrix-Tera-24-28%20V2.pdf"
         },
-        {
-          "titolo": "[Titolo Lottery 2 - Manuale tecnico]",
-          "tipo": "[Tipo dati/installazione]",
-          "pdf": "[PDF Lottery 2]"
-        },
-        {
-          "titolo": "[Titolo Lottery 3 - Manuale tecnico]",
-          "tipo": "[Tipo dati/installazione]",
-          "pdf": "[PDF Lottery 3]"
-        }
-      ]
+        ]
     },
     {
       "brand": "Olimpia Splendid",

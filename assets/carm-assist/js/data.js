@@ -12668,7 +12668,7 @@ const BOSCH_THERM4000S_CODES = [
       { tipo: "dati", testo: "Totale catalogo: 2720 codici, 51 marche, 429 modelli (da 2604 codici della v3.4.112)." },
       { tipo: "modifica", testo: "Aggiunto supporto OCR per PDF (pdf_ocr) con azione ocrPdf e scansione OCR più robusta." }
     ]},
-    { build: "v3.4.112+112", data: "29/11/2026", titolo: "Nuovi codici errore: Beretta Exclusive Green, Ferroli, Immergas, Reillo, Vaillant", voci: [
+    { build: "v3.4.112+112", data: "29/11/2026", titolo: "Nuovi codici errore: Beretta Exclusive Green, Ferroli, Immergas, Riello, Vaillant", voci: [
       { tipo: "dati", testo: "Aggiunti codici errore da manuali ufficiali: Beretta Exclusive Green (+21), Ferroli (+19), Immergas (+24), Reillo (+19), Vaillant ecoTEC plus (+10). Totale nuovi codici: 93." }
     ]},
     { build: "v3.4.111+111", data: "28/11/2026", titolo: "Nuovi codici errore heat pump: Olimpia Splendid Sherpa", voci: [
