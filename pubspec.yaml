@@ -70,6 +70,8 @@ flutter:
 
   assets:
     - assets/icon.png
+    - assets/welcome-home.html
+    - assets/welcome-home-creative.html
     - assets/carm-assist/
     - assets/carm-assist/css/
     - assets/carm-assist/js/

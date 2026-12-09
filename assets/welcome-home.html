@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CARM Assistente - Benvenuto</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #0B1220 0%, #1a1f36 100%);
+            min-height: 100vh;
+            color: #e5e7eb;
+            padding: 20px;
+        }
+        .container {
+            max-width: 480px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 32px;
+            padding-top: 20px;
+        }
+        .logo-container {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 16px;
+            background: white;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .logo-container svg {
+            width: 80px;
+            height: 80px;
+        }
+        .title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            color: #9ca3af;
+            font-size: 1rem;
+        }
+        .search-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 24px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .search-card h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #ffffff;
+        }
+        .search-input {
+            width: 100%;
+            padding: 14px 16px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            font-size: 1rem;
+            color: #e5e7eb;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        .search-input:focus {
+            border-color: #3b82f6;
+        }
+        .search-input::placeholder {
+            color: #6b7280;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        .stat-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #3b82f6;
+            margin-bottom: 4px;
+        }
+        .stat-label {
+            font-size: 0.85rem;
+            color: #9ca3af;
+        }
+        .brands-section h2 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #ffffff;
+        }
+        .brands-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+        .brand-card {
+            aspect-ratio: 1;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .brand-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+        .brand-card svg {
+            width: 40px;
+            height: 40px;
+            fill: currentColor;
+            color: #cbd5e1;
+        }
+        .feature-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-top: 24px;
+        }
+        .feature-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 16px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .feature-card svg {
+            width: 32px;
+            height: 32px;
+            margin-bottom: 8px;
+            color: #3b82f6;
+        }
+        .feature-card span {
+            font-size: 0.75rem;
+            color: #9ca3af;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header con logo -->
+        <div class="header">
+            <div class="logo-container">
+                <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="1024" height="1024" rx="195" fill="#D30013"/>
+                    <path d="M512 0 C 526 150 668 300 668 560 C 668 795 600 975 512 975 C 424 975 356 795 356 560 C 356 360 460 210 492 40 C 494 200 552 300 596 380 C 588 240 548 110 512 0 Z" fill="#FFFFFF"/>
+                    <rect x="600" y="640" width="424" height="140" fill="#FFFFFF"/>
+                    <path d="M512 280 C 522 380 618 460 618 610 C 618 765 570 845 512 845 C 454 845 406 765 406 610 C 406 500 462 410 490 320 C 492 420 536 470 570 520 C 566 420 532 340 512 280 Z" fill="#0089C4"/>
+                </svg>
+            </div>
+            <h1 class="title">CARM Assistente</h1>
+            <p class="subtitle">Ricerca codici errore tecnici</p>
+        </div>
+
+        <!-- Search card -->
+        <div class="search-card">
+            <h3>Ricerca veloce</h3>
+            <input type="text" class="search-input" placeholder="Inserisci un codice errore o marca..." id="searchInput">
+        </div>
+
+        <!-- Stats grid -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">51</div>
+                <div class="stat-label">Marche</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">2720</div>
+                <div class="stat-label">Codici</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">429</div>
+                <div class="stat-label">Modelli</div>
+            </div>
+        </div>
+
+        <!-- Brand logos -->
+        <div class="brands-section">
+            <h2>Marche supportate</h2>
+            <div class="brands-grid">
+                <div class="brand-card"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="45" fill="#0077cc"/><text x="50" y="55" text-anchor="middle" font-size="32" font-weight="bold" fill="white">B</text></svg></div>
+                <div class="brand-card"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="10" width="80" height="80" rx="10" fill="#d50032"/><text x="50" y="55" text-anchor="middle" font-size="28" font-weight="bold" fill="white">V</text></svg></div>
+                <div class="brand-card"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="45" fill="#0089c4"/><text x="50" y="55" text-anchor="middle" font-size="32" font-weight="bold" fill="white">U</text></svg></div>
+                <div class="brand-card"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="10" width="80" height="80" rx="15" fill="#ff6600"/><text x="50" y="55" text-anchor="middle" font-size="28" font-weight="bold" fill="white">F</text></svg></div>
+                <div class="brand-card"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><polygon points="50,10 90,90 10,90" fill="#8b4513"/><text x="50" y="55" text-anchor="middle" font-size="20" font-weight="bold" fill="white">F</text></svg></div>
+                <div class="brand-card"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="30" width="80" height="50" rx="8" fill="#4a90d9"/><circle cx="30" cy="55" r="8" fill="#fff"/><circle cx="50" cy="55" r="8" fill="#fff"/><circle cx="70" cy="55" r="8" fill="#fff"/></svg></div>
+                <div class="brand-card"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="45" fill="#ff9900"/><path d="M50 20 L85 80 L15 80 Z" fill="#d50032"/></svg></div>
+                <div class="brand-card"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="10" width="80" height="80" rx="15" fill="#00aa44"/><text x="50" y="55" text-anchor="middle" font-size="28" font-weight="bold" fill="white">D</text></svg></div>
+                <div class="brand-card"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="20" fill="#fff"/>(<text x="50" y="60" text-anchor="middle" font-size="16" fill="#333">H</text>)</svg></div>
+            </div>
+        </div>
+
+        <!-- Feature row -->
+        <div class="feature-row">
+            <div class="feature-card">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M30 80 L70 80 L70 40 L50 30 L30 40 Z" fill="none" stroke="#3b82f6" stroke-width="3"/><circle cx="50" cy="70" r="8" fill="#3b82f6"/></svg>
+                <span>Ricerca</span>
+            </div>
+            <div class="feature-card">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect x="25" y="25" width="50" height="50" rx="5" fill="none" stroke="#3b82f6" stroke-width="3"/><path d="M50 40 L50 70 M40 50 L60 50" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/></svg>
+                <span>OCR PDF</span>
+            </div>
+            <div class="feature-card">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="40" fill="none" stroke="#3b82f6" stroke-width="3"/><path d="M50 30 L50 50 L70 50" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/></svg>
+                <span>Italiano</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Bridge per CarmAndroid
+        function initializeApp() {
+            if (window.CarmAndroid) {
+                window.CarmAndroid.onBridgeReady && window.CarmAndroid.onBridgeReady();
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', initializeApp);
+
+        // Gestione ricerca
+        document.getElementById('searchInput')?.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' && this.value.trim()) {
+                if (window.CarmAndroid) {
+                    window.CarmAndroid.postMessage({
+                        action: 'search',
+                        query: this.value.trim()
+                    });
+                }
+            }
+        });
+    </script>
+</body>
+</html>

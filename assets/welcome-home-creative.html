@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CARM Assistente - Benvenuto</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0B1220 0%, #1a1f36 50%, #16213a 100%);
+            min-height: 100vh;
+            color: #e5e7eb;
+            overflow-x: hidden;
+        }
+        
+        .gradient-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 70% 20%, rgba(156, 166, 247, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 30% 80%, rgba(34, 197, 94, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 480px;
+            margin: 0 auto;
+            padding: 24px 20px 40px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-top: 20px;
+        }
+        
+        .logo-wrapper {
+            display: inline-block;
+            position: relative;
+            width: 140px;
+            height: 140px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #ffffff 0%, #f0f0f0 100%);
+            border-radius: 28px;
+            padding: 16px;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+            overflow: visible;
+        }
+        
+        .logo-wrapper svg {
+            width: 100%;
+            height: 100%;
+        }
+        
+        .pulse-glow {
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            border-radius: 36px;
+            background: radial-gradient(circle, rgba(37, 99, 235, 0.3) 0%, transparent 70%);
+            animation: pulse 3s ease-in-out infinite;
+            pointer-events: none;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 0.4; }
+            50% { opacity: 0.8; }
+        }
+        
+        .title {
+            font-size: 2.4rem;
+            font-weight: 800;
+            background: linear-gradient(90deg, #ffffff 0%, #cbd5e1 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+        
+        .subtitle {
+            color: #9ca3af;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+        
+        .search-card {
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(12px);
+            border-radius: 20px;
+            padding: 24px;
+            margin-bottom: 32px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .search-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 40px rgba(37, 99, 235, 0.15);
+        }
+        
+        .search-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #3b82f6 0%, #60a5fa 100%);
+            border-radius: 20px 20px 0 0;
+        }
+        
+        .search-card h3 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+        
+        .search-container {
+            position: relative;
+        }
+        
+        .search-icon {
+            position: absolute;
+            left: 18px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #6b7280;
+            font-size: 20px;
+            z-index: 2;
+        }
+        
+        .search-input {
+            width: 100%;
+            padding: 16px 20px 16px 50px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 16px;
+            font-size: 1rem;
+            color: #e5e7eb;
+            outline: none;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+        
+        .search-input:focus {
+            border-color: #3b82f6;
+            background: rgba(255, 255, 255, 0.12);
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+        }
+        
+        .search-input::placeholder {
+            color: #6b7280;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 32px;
+        }
+        
+        .stat-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+            border-radius: 16px;
+            padding: 24px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent 0%, rgba(59, 130, 246, 0.5) 50%, transparent 100%);
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+        }
+        
+        .stat-number {
+            font-size: 2.8rem;
+            font-weight: 800;
+            background: linear-gradient(90deg, #3b82f6 0%, #60a5fa 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 8px;
+        }
+        
+        .stat-label {
+            font-size: 0.85rem;
+            color: #9ca3af;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+        
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .section-title::before {
+            content: '';
+            width: 4px;
+            height: 24px;
+            background: linear-gradient(180deg, #3b82f6 0%, transparent 100%);
+            border-radius: 2px;
+        }
+        
+        .brands-section {
+            margin-bottom: 32px;
+        }
+        
+        .brands-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+        
+        .brand-card {
+            aspect-ratio: 1;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        
+        .brand-card:hover {
+            transform: translateY(-4px) scale(1.03);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+            border-color: rgba(59, 130, 246, 0.3);
+        }
+        
+        .brand-card svg {
+            width: 48px;
+            height: 48px;
+            transition: filter 0.3s;
+        }
+        
+        .brand-card:hover svg {
+            filter: drop-shadow(0 2px 4px rgba(59, 130, 246, 0.5));
+        }
+        
+        .brand-name {
+            position: absolute;
+            bottom: 10px;
+            font-size: 0.65rem;
+            color: #6b7280;
+            font-weight: 500;
+        }
+        
+        .feature-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-top: 32px;
+        }
+        
+        .feature-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.03) 100%);
+            border-radius: 16px;
+            padding: 24px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(37, 99, 235, 0.15);
+        }
+        
+        .feature-icon {
+            width: 56px;
+            height: 56px;
+            margin: 0 auto 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            border-radius: 16px;
+            transition: all 0.3s;
+        }
+        
+        .feature-card:hover .feature-icon {
+            transform: scale(1.1);
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+        }
+        
+        .feature-card svg {
+            width: 28px;
+            height: 28px;
+            fill: white;
+        }
+        
+        .feature-card span {
+            font-size: 0.8rem;
+            color: #cbd5e1;
+            display: block;
+            font-weight: 500;
+        }
+        
+        .glow-text {
+            background: linear-gradient(90deg, #ffffff 0%, #e0e7ff 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 16px 16px 32px;
+            }
+            
+            .title {
+                font-size: 2rem;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .stat-number {
+                font-size: 2.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="gradient-overlay"></div>
+    
+    <div class="container">
+        <!-- Header con logo animato -->
+        <div class="header">
+            <div class="logo-wrapper">
+                <div class="pulse-glow"></div>
+                <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="1024" height="1024" rx="195" fill="#D30013"/>
+                    <path d="M512 0 C 526 150 668 300 668 560 C 668 795 600 975 512 975 C 424 975 356 795 356 560 C 356 360 460 210 492 40 C 494 200 552 300 596 380 C 588 240 548 110 512 0 Z" fill="#FFFFFF"/>
+                    <rect x="600" y="640" width="424" height="140" fill="#FFFFFF"/>
+                    <path d="M512 280 C 522 380 618 460 618 610 C 618 765 570 845 512 845 C 454 845 406 765 406 610 C 406 500 462 410 490 320 C 492 420 536 470 570 520 C 566 420 532 340 512 280 Z" fill="#0089C4"/>
+                </svg>
+            </div>
+            <h1 class="title">CARM <span class="glow-text">Assistente</span></h1>
+            <p class="subtitle">Ricerca codici errore tecnici in un click</p>
+        </div>
+
+        <!-- Search card con effetto glow -->
+        <div class="search-card">
+            <h3>🔍 Cerca un codice errore o una marca</h3>
+            <div class="search-container">
+                <span class="search-icon">🔍</span>
+                <input type="text" class="search-input" placeholder="Esempio: E01, Bosch, Vaillant..." id="searchInput">
+            </div>
+        </div>
+
+        <!-- Stats grid -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">51</div>
+                <div class="stat-label">MARME</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">2720</div>
+                <div class="stat-label">CODICI</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">429</div>
+                <div class="stat-label">MODELLI</div>
+            </div>
+        </div>
+
+        <!-- Brand logos -->
+        <div class="brands-section">
+            <h2 class="section-title">Marche supportate</h2>
+            <div class="brands-grid">
+                <div class="brand-card" data-brand="Bosch">
+                    <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="#0077cc"/><text x="50" y="55" text-anchor="middle" font-size="32" font-weight="bold" fill="white">B</text></svg>
+                    <span class="brand-name">Bosch</span>
+                </div>
+                <div class="brand-card" data-brand="Vaillant">
+                    <svg viewBox="0 0 100 100"><rect x="10" y="10" width="80" height="80" rx="10" fill="#d50032"/><text x="50" y="55" text-anchor="middle" font-size="28" font-weight="bold" fill="white">V</text></svg>
+                    <span class="brand-name">Vaillant</span>
+                </div>
+                <div class="brand-card" data-brand="Viessmann">
+                    <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="#0089c4"/><text x="50" y="55" text-anchor="middle" font-size="32" font-weight="bold" fill="white">V</text></svg>
+                    <span class="brand-name">Viessmann</span>
+                </div>
+                <div class="brand-card" data-brand="Ferroli">
+                    <svg viewBox="0 0 100 100"><rect x="10" y="30" width="80" height="50" rx="8" fill="#ff6600"/><circle cx="30" cy="55" r="8" fill="#fff"/><circle cx="50" cy="55" r="8" fill="#fff"/><circle cx="70" cy="55" r="8" fill="#fff"/></svg>
+                    <span class="brand-name">Ferroli</span>
+                </div>
+                <div class="brand-card" data-brand="Immergas">
+                    <svg viewBox="0 0 100 100"><polygon points="50,10 85,90 15,90" fill="#8b4513"/><path d="M50 30 L50 70 L30 50 L70 50 Z" fill="#fff"/></svg>
+                    <span class="brand-name">Immergas</span>
+                </div>
+                <div class="brand-card" data-brand="Ariston">
+                    <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="#00aa44"/><text x="50" y="55" text-anchor="middle" font-size="28" font-weight="bold" fill="white">A</text></svg>
+                    <span class="brand-name">Ariston</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Feature row -->
+        <div class="feature-row">
+            <div class="feature-card">
+                <div class="feature-icon">🔍</div>
+                <span class="feature-title">Ricerca</span>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📄</div>
+                <span class="feature-title">OCR PDF</span>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🇮🇹</div>
+                <span class="feature-title">Italiano</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Bridge per CarmAndroid
+        function initializeApp() {
+            if (window.CarmAndroid) {
+                window.CarmAndroid.onBridgeReady && window.CarmAndroid.onBridgeReady();
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', initializeApp);
+
+        // Gestione ricerca
+        const searchInput = document.getElementById('searchInput');
+        if (searchInput) {
+            searchInput.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter' && this.value.trim()) {
+                    if (window.CarmAndroid) {
+                        window.CarmAndroid.postMessage({
+                            action: 'search',
+                            query: this.value.trim()
+                        });
+                    }
+                }
+            });
+            
+            // Click su brand
+            document.querySelectorAll('.brand-card').forEach(card => {
+                card.addEventListener('click', function() {
+                    const brand = this.dataset.brand;
+                    if (window.CarmAndroid) {
+                        window.CarmAndroid.postMessage({
+                            action: 'search',
+                            query: brand
+                        });
+                    }
+                });
+            });
+        }
+    </script>
+</body>
+</html>
