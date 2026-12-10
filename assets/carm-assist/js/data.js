@@ -12679,6 +12679,9 @@ const BOSCH_THERM4000S_CODES = [
   // "nuovo" | "dati" | "modifica" | "correzione". La pagina #/aggiornamenti
   // del sito e dell'app le mostra automaticamente.
   const versioni = [
+    { build: "v3.4.123+123", data: "10/12/2026", titolo: "App di nuovo apribile dal launcher", voci: [
+      { tipo: "correzione", testo: "Ripristinata l'azione MAIN nel manifest Android: dopo l'installazione l'app si apre di nuovo dal launcher e l'installer mostra il pulsante Apri." }
+    ]},
     { build: "v3.4.122+122", data: "10/12/2026", titolo: "Test aggiornamento OTA", voci: [
       { tipo: "nuovo", testo: "Release per verificare sul telefono il passaggio dalla v3.4.121 alla v3.4.122 tramite il pulsante Aggiorna: download da GitHub e apertura dell'installer Android." }
     ]},
