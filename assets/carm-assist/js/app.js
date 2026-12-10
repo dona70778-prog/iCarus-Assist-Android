@@ -1420,8 +1420,7 @@
   document.addEventListener("click", function (e) {
     var btn = e.target.closest('[data-action="checkUpdate"]');
     if (!btn || !window.CarmAndroid || !window.CarmAndroid.postMessage) return;
-    btn.disabled = true;
-    try { window.CarmAndroid.postMessage(JSON.stringify({ action: "checkUpdate" })); } catch (err) { btn.disabled = false; }
+    window.CarmAndroid.postMessage(JSON.stringify({ action: "checkUpdate" }));
   });
 
   // Su Android le pagine esterne si aprono nel browser/app di sistema.

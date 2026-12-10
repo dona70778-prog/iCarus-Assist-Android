@@ -68,12 +68,7 @@ class _WebViewPageState extends State<WebViewPage> {
   int _progress = 0;
   bool _hasError = false;
 
-  /// Build corrente (coerente con pubspec `version: X.Y.Z+Z`). Da aggiornare a
-  /// ogni release con node tools/bump_version.js + data.js, oppure lettingolo
-  /// leggere l'asset `version.json` quando viene pubblicato.
-  static const String _currentVersionName = '3.4.120';
-
-  bool _updateDialogShown = false;
+  bool _updating = false;
   bool _firstPageLoaded = false;
   final ImagePicker _picker = ImagePicker();
   bool _scanning = false;
@@ -211,74 +206,85 @@ class _WebViewPageState extends State<WebViewPage> {
     await launchUrl(uri, mode: LaunchMode.externalApplication);
   }
 
-  /// Aggiornamento OTA: scarica la nuova APK e apre l'installer Android.
+  /// Aggiornamento OTA: scarica il pacchetto e apre l'installer di sistema.
   Future<void> _startUpdate() async {
+    if (_updating || !mounted) return;
+    _updating = true;
     final svc = UpdateService();
-    try {
-      debugPrint('=== AVVIO AGGIORNAMENTO ===');
-
-      // 1. Verifica se c'è un aggiornamento
-      final info = await svc.fetchLatestRelease();
-      if (info == null || !info.isNewerThan(_currentVersionName)) {
-        debugPrint('Nessun aggiornamento disponibile, build già aggiornata.');
-        return;
-      }
-
-      // 2. Download in cache con barra di avanzamento (dialog).
-      final apkPath = await svc.downloadApk(info, onProgress: _updateProgress);
-      if (apkPath == null) {
-        debugPrint('ERRORE DOWNLOAD');
-        return;
-      }
-
-      // Chiudi il dialog di progresso prima dell'installer.
-      if (_updateDialogShown && mounted) {
-        _updateDialogShown = false;
-        Navigator.of(context).maybePop();
-      }
-
-      // 3. Installazione tramite bridge nativo
-      debugPrint('AVVIANDO INSTALLAZIONE...');
-      final success = await svc.installDownloaded(apkPath);
-      if (!success) {
-        debugPrint('ERRORE INSTALLAZIONE');
-      } else {
-        debugPrint('AGGIORNAMENTO COMPLETO');
-      }
-    } on Exception {
-      debugPrint('startUpdate: eccezione non gestita');
+    final progress = ValueNotifier<double?>(null);
+    final nav = Navigator.of(context, rootNavigator: true);
+    DialogRoute<void>? dialog;
+    void closeProgress() {
+      final route = dialog;
+      dialog = null;
+      if (route != null && route.isActive) nav.removeRoute(route);
     }
-  }
 
-  /// Mostra il dialog di progresso del download (una sola volta all'inizio) e
-  /// lo mantiene aggiornato con [StatefulBuilder]. Ritorna la Future del
-  /// download così [_startUpdate] può attendere prima dell'installazione.
-  void _updateProgress(double percent) {
-    if (!mounted || percent <= 0.0) return;
-    if (!_updateDialogShown) {
-      _updateDialogShown = true;
-      showDialog(
+    try {
+      final installed = await UpdateService.installedVersion();
+      final info = await svc.fetchLatestRelease();
+      if (!mounted) return;
+      if (info == null || !info.isNewerThan(installed)) {
+        _updateMessage('iCarus Assist è già aggiornato.');
+        return;
+      }
+      final route = DialogRoute<void>(
         context: context,
         barrierDismissible: false,
-        builder: (_) => StatefulBuilder(
-          builder: (BuildContext ctx, void Function(VoidCallback) setState2) {
-            // Aggiorna la barra ad ogni callback di progresso.
-            Future.microtask(() {});
-            return AlertDialog(
+        builder: (_) => PopScope(
+          canPop: false,
+          child: ValueListenableBuilder<double?>(
+            valueListenable: progress,
+            builder: (_, value, _) => AlertDialog(
               title: const Text('Aggiornamento'),
               content: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  LinearProgressIndicator(value: percent.clamp(0.0, 1.0)),
+                  LinearProgressIndicator(value: value),
                   const SizedBox(height: 12),
-                  Text('${(percent * 100).toStringAsFixed(0)}% completato'),
+                  Text(value == null ? 'Download in corso…'
+                      : '${(value * 100).floor()}% completato'),
                 ],
               ),
-            );
-          },
+            ),
+          ),
         ),
       );
+      dialog = route;
+      unawaited(nav.push(route));
+      final apkPath = await svc.downloadApk(info, onProgress: (value) {
+        if (mounted) progress.value = value;
+      });
+      closeProgress();
+      if (mounted && !await svc.installDownloaded(apkPath)) {
+        _updateMessage('Impossibile aprire l’installazione.', offerBrowser: true);
+      }
+    } on TimeoutException {
+      closeProgress();
+      _updateMessage('Il download non risponde. Riprova.', offerBrowser: true);
+    } catch (e) {
+      closeProgress();
+      debugPrint('Aggiornamento OTA: $e');
+      _updateMessage('Aggiornamento non completato. Riprova.', offerBrowser: true);
+    } finally {
+      closeProgress();
+      progress.dispose();
+      svc.dispose();
+      _updating = false;
     }
+  }
+
+  void _updateMessage(String message, {bool offerBrowser = false}) {
+    if (!mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+      content: Text(message),
+      action: offerBrowser ? SnackBarAction(
+        label: 'Apri GitHub',
+        onPressed: () => _openExternal(
+          'https://github.com/dona70778-prog/iCarus-Assist-Android/releases/latest',
+        ),
+      ) : null,
+    ));
   }
 
   /// Fotocamera guidata (o di sistema come ripiego) + OCR offline multi-passaggio.

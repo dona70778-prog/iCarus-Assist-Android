@@ -1,5 +1,4 @@
 import 'dart:convert';
-import 'dart:typed_data';
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
@@ -25,24 +24,52 @@ class UpdateService {
   static String latestReleaseApi() =>
       'https://api.github.com/repos/$owner/$repoName/releases/latest';
 
-  final http.Client _client = http.Client();
+  static const _installChannel = MethodChannel('carm_install');
+  final http.Client _client;
+  final Future<Directory> Function() _cacheDirectory;
+  final Duration _timeout;
+
+  UpdateService({
+    http.Client? client,
+    Future<Directory> Function()? cacheDirectory,
+    Duration timeout = const Duration(seconds: 30),
+  }) : _client = client ?? http.Client(),
+       _cacheDirectory = cacheDirectory ?? getTemporaryDirectory,
+       _timeout = timeout;
+
+  static Future<String> installedVersion() async {
+    final version = await _installChannel.invokeMethod<String>('versionName');
+    if (version == null || version.isEmpty) {
+      throw StateError('Versione Android non disponibile.');
+    }
+    return version;
+  }
 
   /// Ritorna i metadati della release più recente, oppure null se non esiste.
   Future<ReleaseInfo?> fetchLatestRelease() async {
     try {
-      final resp = await _client.get(Uri.parse(latestReleaseApi()),
-          headers: const {'User-Agent': 'CarmAssistApp'});
-      if (resp.statusCode != HttpStatus.ok) return null;
+      final resp = await _client
+          .get(
+            Uri.parse(latestReleaseApi()),
+            headers: const {'User-Agent': 'CarmAssistApp'},
+          )
+          .timeout(_timeout);
+      if (resp.statusCode != HttpStatus.ok)
+        throw HttpException('GitHub: HTTP ');
 
       final body = jsonDecode(resp.body) as Map<String, dynamic>;
       final tag = (body['tag_name'] ?? '').toString();
-      final assets = (body['assets'] as List?)?.cast<Map<String, dynamic>>() ?? const [];
+      final assets =
+          (body['assets'] as List?)?.cast<Map<String, dynamic>>() ?? const [];
 
       String? apkUrl;
+      int? apkSize;
       for (final asset in assets) {
         final name = (asset['name'] ?? '').toString().toLowerCase();
         if (name.endsWith('.apk')) {
           apkUrl = (asset['browser_download_url'] ?? '').toString();
+          apkSize = asset['size'] is int ? asset['size'] as int : null;
+          break;
         }
       }
 
@@ -50,11 +77,12 @@ class UpdateService {
         tag: tag,
         versionName: _parseVersionName(tag),
         apkUrl: apkUrl ?? '',
+        apkSize: apkSize,
         notes: (body['body'] ?? '').toString(),
       );
     } on Exception catch (e) {
       debugPrint('UpdateService.fetchLatestRelease: $e');
-      return null;
+      rethrow;
     }
   }
 
@@ -64,38 +92,73 @@ class UpdateService {
     return base.split('+').first;
   }
 
-  /// Scarica l'APK a chunk in cache esterna (fallback: cache interna).
-  /// [onProgress] riceve un valore 0.0–1.0 via callback opzionale.
-  Future<String?> downloadApk(
+  /// Scarica nella cache interna /update, la sola area esposta da FileProvider.
+  Future<String> downloadApk(
     ReleaseInfo info, {
     void Function(double)? onProgress,
   }) async {
-    if (info.apkUrl.isEmpty) return null;
-
-    final dirs = await getExternalCacheDirectories();
-    final dir = (dirs != null && dirs.isNotEmpty) ? dirs.first : await getTemporaryDirectory();
+    final uri = Uri.tryParse(info.apkUrl);
+    if (uri == null ||
+        uri.scheme != 'https' ||
+        uri.host != 'github.com' ||
+        !uri.path.startsWith('/$owner/$repoName/releases/download/') ||
+        !RegExp(r'^v?\d+\.\d+\.\d+(?:\+\d+)?$').hasMatch(info.tag)) {
+      throw const FormatException('Nessun APK ufficiale disponibile.');
+    }
+    final cache = await _cacheDirectory();
+    final dir = await Directory('${cache.path}/update').create(recursive: true);
     final target = File('${dir.path}/update-${info.tag}.apk');
-
-    int downloaded = 0;
-    final request = http.Request('GET', Uri.parse(info.apkUrl));
-    final streamed = await _client.send(request);
-    if (streamed.statusCode != HttpStatus.ok) {
-      debugPrint('UpdateService.downloadApk: HTTP ${streamed.statusCode}');
-      return null;
+    final partial = File('${target.path}.part');
+    RandomAccessFile? sink;
+    try {
+      final response = await _client
+          .send(http.Request('GET', uri))
+          .timeout(_timeout);
+      if (response.statusCode != HttpStatus.ok) {
+        throw HttpException(
+          'Download APK: HTTP ${response.statusCode}',
+          uri: uri,
+        );
+      }
+      final total = response.contentLength ?? info.apkSize;
+      if (total != null &&
+          (total <= 0 || (info.apkSize != null && total != info.apkSize))) {
+        throw const FormatException('Dimensione APK non valida.');
+      }
+      var downloaded = 0;
+      var lastPercent = -1;
+      final output = await partial.open(mode: FileMode.write);
+      sink = output;
+      await for (final chunk in response.stream.timeout(_timeout)) {
+        await output.writeFrom(chunk);
+        downloaded += chunk.length;
+        if (total != null) {
+          if (downloaded > total)
+            throw const FormatException('Dimensione APK non valida.');
+          final percent = (100 * downloaded) ~/ total;
+          if (percent > lastPercent && percent < 100) {
+            lastPercent = percent;
+            onProgress?.call(downloaded / total);
+          }
+        }
+      }
+      if (downloaded == 0 || (total != null && downloaded != total)) {
+        throw const FormatException('Download APK incompleto.');
+      }
+      await output.close();
+      sink = null;
+      final completed = await partial.rename(target.path);
+      onProgress?.call(1);
+      return completed.path;
+    } catch (_) {
+      try {
+        await sink?.close();
+      } on FileSystemException {}
+      try {
+        if (await partial.exists()) await partial.delete();
+      } on FileSystemException {}
+      rethrow;
     }
-
-    final total = streamed.contentLength ?? -1;
-    final IOSink sink = target.openWrite(mode: FileMode.append);
-    await for (final Uint8List chunk in streamed.stream.cast<Uint8List>()) {
-      sink.add(chunk);
-      downloaded += chunk.length;
-      if (onProgress != null && total > 0) onProgress(downloaded / total);
-    }
-    await sink.flush();
-    await sink.close();
-
-    debugPrint('UpdateService.downloadApk: OK (${downloaded} byte -> ${target.path})');
-    return target.path;
   }
 
   /// Invia al bridge nativo la richiesta di installare l'APK scaricato.
@@ -103,8 +166,9 @@ class UpdateService {
     try {
       // Canale Dart → Kotlin (MainActivity.configureFlutterEngine), che apre
       // l'installer Android nativo via FileProvider.
-      await MethodChannel('carm_install')
-          .invokeMethod('installApk', <String, String?>{'path': path});
+      await _installChannel.invokeMethod('installApk', <String, String?>{
+        'path': path,
+      });
       return true;
     } on PlatformException catch (e) {
       debugPrint('UpdateService.installDownloaded: ${e.code} ${e.message}');
@@ -117,15 +181,17 @@ class UpdateService {
 
 /// Info della release GitHub più recente.
 class ReleaseInfo {
-  final String tag;          // "v3.4.121+121"
-  final String versionName;  // "3.4.121"
-  final String apkUrl;       // browser_download_url dell'asset APK
-  final String notes;        // corpo della release (changelog)
+  final String tag; // "v3.4.121+121"
+  final String versionName; // "3.4.121"
+  final String apkUrl; // browser_download_url dell'asset APK
+  final int? apkSize;
+  final String notes; // corpo della release (changelog)
 
   ReleaseInfo({
     required this.tag,
     required this.versionName,
     required this.apkUrl,
+    this.apkSize,
     this.notes = '',
   });
 
@@ -144,7 +210,11 @@ class ReleaseInfo {
   static List<int>? _parseInts(String v) {
     final m = RegExp(r'^(\d+)(?:\.(\d+))?(?:\.(\d+))?').firstMatch(v);
     if (m == null) return null;
-    return [int.parse(m.group(1)!), int.parse(m.group(2) ?? '0'), int.parse(m.group(3) ?? '0')];
+    return [
+      int.parse(m.group(1)!),
+      int.parse(m.group(2) ?? '0'),
+      int.parse(m.group(3) ?? '0'),
+    ];
   }
 
   @override
