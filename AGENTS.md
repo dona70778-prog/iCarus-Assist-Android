@@ -29,6 +29,7 @@ Output: `build\app\outputs\flutter-apk\app-release.apk` (~61 MB).
 2. Aggiungi in **testa** a `versioni[]` (`data.js`) la voce con lo stesso `build` (es. `v3.4.107+107`) e tipo `nuovo|dati|modifica|correzione`. `currentBuild()` in `app.js` legge `versioni[0].build`: deve coincidere con `pubspec.yaml`.
 3. `node tools/check_data.js` → `flutter clean` + build → copia l'APK sul Desktop come `iCarusAssist-Android-v{version}.apk`.
 4. Commit (`git` bundled, non in PATH).
+5. **Pubblicazione su GitHub obbligatoria per ogni release** (regola dell'utente): push di `master` su `github` e release con tag `v<version>+<build>` e l'APK allegato, altrimenti l'OTA resta indietro. Comandi e verifica in `docs/RELEASE-OTA.md`.
 
 ## Test esistenti
 - Dart: `flutter test test/pdf_cache_test.dart` (idem `pdf_document_test.dart`, `plate_ocr_test.dart`).
