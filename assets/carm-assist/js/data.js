@@ -84,6 +84,8 @@
   const MAN_BOSCH_COMPRESS = "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6721859588.pdf";
   const BOSCH_COMPRESS_MODELS = ["Compress 2000 AWF"];
   const MAN_BOSCH_COMPRESS_2026 = "https://www.bosch-homecomfort.com/us/media/country_pool/documents/climate5000g2_ductless_ac-hp_odu_service_manual_05.2025.pdf";
+  const MAN_BOSCH_COMPRESS_SVC4 = "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6721866402";
+  const MAN_BOSCH_COMPRESS_SVC30 = "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6721866403";
   const BOSCH_COMPRESS_2026_MODELS = ["Compress 5800i AW", "Compress 7000 AW", "Compress 4000 DW"];
 const MAN_BOSCH_GAZ = "https://www.bosch-homecomfort.com/web-etk/documents/doc?id=173510";
 const BOSCH_GAZ_MODELS = ["Gaz 6000 W 24", "Gaz 4000 W 24"];
@@ -818,7 +820,19 @@ const BOSCH_THERM4000S_CODES = [
         c("P4", "Protezione da alta temperatura di scarico", "Refrigerante insufficiente o sonde TW_out/T1/T5 allentate.", "Vedere P1, rabboccare il refrigerante e ricollegare le sonde.", 3, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS),
         c("P5", "Protezione per differenza elevata di temperatura tra acqua in ingresso e uscita dello scambiatore a piastre", "Valvole chiuse, filtro sporco, aria, pressione bassa, pompa non al massimo, vaso scarico o circuito troppo resistente.", "Aprire le valvole, pulire il filtro, sfogare, ripristinare la pressione, portare la pompa al massimo e verificare il vaso e le perdite di carico.", 3, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS),
         c("P6", "Protezione modulo", "Tensione bassa, spazio insufficiente, scambiatore sporco, ventola ferma, refrigerante scarso, portata acqua bassa, sonde allentate o scheda guasta.", "Verificare tensione, spazi e ventilazione, pulire lo scambiatore, rabboccare il refrigerante, sfogare l impianto, serrare i cavi e sostituire la scheda se guasta.", 3, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS),
-        c("P9", "Protezione della ventola", "Ventola bloccata o motore difettoso.", "Contattare il distributore o l assistenza.", 3, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS),
+        c("C7", "Protezione per alta temperatura del modulo di conversione (inverter)", "Scheda di potenza inverter troppo calda: flusso d aria insufficiente, ventola bloccata o scambiatore sporco.", "Verificare ventilazione, pulizia della scheda di potenza e stato delle ventole; resettare dopo il raffreddamento. Se si ripete, sostituire la scheda.", 2, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS_SVC4),
+        c("Ec", "Errore della sonda di bassa temperatura del serbatoio tampone (Tbt2)", "Sonda difettosa, raccordo allentato o cablaggio interrotto.", "Ricollegare/asciugare il raccordo e sostituire la sonda se guasta.", 2, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS_SVC30),
+        c("Pb", "Protezione antigelo del lato acqua dello scambiatore", "Temperatura dell acqua allo scambiatore sotto lo zero durante l arresto (impianto spento senza funzione antigelo attiva o sonda difettosa).", "Attivare la funzione antigelo prima di spegnere; se si ripete, verificare la sonda e la portata.", 3, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS_SVC4),
+        c("Pd", "Alta temperatura del refrigerante in uscita dal condensatore (modalità freddo)", "Portata d aria insufficiente, scambiatore sporco o refrigerante scarso durante il raffreddamento.", "Pulire lo scambiatore, verificare le ventole e la portata d aria; rabboccare il refrigerante se necessario.", 3, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS_SVC4),
+        c("PP", "In riscaldamento, temperatura in ingresso allo scambiatore superiore a quella in uscita", "Flusso dell acqua invertito (montaggio o valvola sbagliata), portata errata o filtro ostruito.", "Verificare il senso di flusso dell acqua e le valvole; pulire il filtro e correggere il cablaggio delle sonde.", 2, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS_SVC4),
+        c("L0", "Guasto del modulo inverter (codice di servizio)", "Solo con interrogazione della centralina: quando sul display compare P6, il vero codice può essere letto tramite porta H1H2.", "Interpretare con L1-L9; contattare l assistenza se si ripete.", 2, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS_SVC4),
+        c("L1", "Protezione bassa tensione del bus DC (codice di servizio)", "Tensione di rete insufficiente o scheda di conversione difettosa. Visto con interrogazione via porta H1H2 durante la protezione P6.", "Verificare la tensione di alimentazione; se è corretta, sostituire la scheda.", 3, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS_SVC4),
+        c("L2", "Protezione alta tensione del bus DC (codice di servizio)", "Sovratensione sul bus DC: alimentazione errata o scheda difettosa.", "Verificare la tensione di alimentazione; se è corretta, sostituire la scheda.", 3, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS_SVC4),
+        c("L4", "Errore MCE (codice di servizio)", "Microcontrollo della scheda di conversione in errore. Visto con interrogazione via porta H1H2.", "Resettare; se si ripete, sostituire la scheda.", 3, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS_SVC4),
+        c("L5", "Protezione a velocità zero (codice di servizio)", "Il compressore non raggiunge la velocità target. Visto con interrogazione via porta H1H2.", "Verificare alimentação, pressione e cablaggio del compressore; sostituire la scheda se guasta.", 3, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS_SVC4),
+        c("L7", "Errore di sequenza di fase (codice di servizio)", "Fasi invertite o mancante. Visto con interrogazione via porta H1H2.", "Rivolgere le fasi; verificare il cablaggio e gli interruttori differenziali.", 3, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS_SVC4),
+        c("L8", "Protezione: variazione di frequenza del compressore >15 Hz in un secondo (codice di servizio)", "Frequenza instabile del compressore. Visto con interrogazione via porta H1H2.", "Verificare alimentação, pressione e condensatore; sostituire la scheda se guasta.", 3, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS_SVC4),
+        c("L9", "Protezione: frequenza reale del compressore diversa dalla target di oltre 15 Hz (codice di servizio)", "Compressore fuori controllo. Visto con interrogazione via porta H1H2.", "Verificare alimentação e pressione; sostituire la scheda se guasta.", 3, BOSCH_COMPRESS_MODELS, MAN_BOSCH_COMPRESS_SVC4),
         c("1001", "Nessuna comunicazione tra controller e telecomando", "Cattiva connessione EMS tra display e Installer Board.", "Verificare entrambi i capi del cablaggio EMS tra le schede.", 2, BOSCH_COMPRESS_2026_MODELS, MAN_BOSCH_COMPRESS_2026),
         c("1010", "Nessuna comunicazione bus EMS", "Cattiva connessione cavo EMS; cablaggio bus EMS difettoso.", "Verificare collegamento cavi EMS; scollegare moduli extension e riavviare.", 2, BOSCH_COMPRESS_2026_MODELS, MAN_BOSCH_COMPRESS_2026),
         c("1017", "Pressione esercizio troppo bassa (info)", "Impianto scaricato senza riempimento; vaso espansione senza pressione; vaso troppo piccolo; valvola limitazione perdite; impianto perdite.", "Riempire impianto; verificare vaso espansione; sostituire valvola; cercare perdite.", 1, BOSCH_COMPRESS_2026_MODELS, MAN_BOSCH_COMPRESS_2026),
@@ -928,7 +942,9 @@ const BOSCH_THERM4000S_CODES = [
         d("Therm 4000 T - Manuale installazione e uso (IT)", "Manuale tecnico"),
         d("Gaz 6000 W - Manuale installatore (EN)", "Manuale tecnico"),
         d("Compress 2000 AWF - Installazione e istruzioni per l'uso (IT)", "Manuale tecnico"),
-        d("Compress 5800i/6800i AW - Service Manual (DE/EN)", "Manuale tecnico", "MAN_BOSCH_COMPRESS_2026")
+        d("Compress 5800i/6800i AW - Service Manual (DE/EN)", "Manuale tecnico", "MAN_BOSCH_COMPRESS_2026"),
+        d("Compress 2000 AWF Full Monoblock 4-16 kW - Service Manual (EN)", "Manuale tecnico", MAN_BOSCH_COMPRESS_SVC4),
+        d("Compress 2000 AWF Full Monoblock 18-30 kW - Service Manual (EN)", "Manuale tecnico", MAN_BOSCH_COMPRESS_SVC30)
       ]
     ),
 
@@ -12582,6 +12598,8 @@ const BOSCH_THERM4000S_CODES = [
     "Bosch||Therm 4000 T - Manuale installazione e uso (IT)": "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6721861473",
     "Bosch||Gaz 6000 W - Manuale installatore (EN)": "https://www.bosch-homecomfort.com/ocsmedia/optimized/full/o330653v52_6720866247.pdf",
     "Bosch||Compress 2000 AWF - Installazione e istruzioni per l'uso (IT)": "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6721859588.pdf",
+    "Bosch||Compress 2000 AWF Full Monoblock 4-16 kW - Service Manual (EN)": "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6721866402",
+    "Bosch||Compress 2000 AWF Full Monoblock 18-30 kW - Service Manual (EN)": "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6721866403",
     "Chaffoteaux||Pigma Advance - Manuale utente (IT)": "https://www.chaffoteaux.it/themes/file_product/pdf3812-20181121190248.pdf",
     "Ferroli||Bluehelix Tech - Manuale d'uso (IT)": "https://cms.ferroli.com/sites/default/files/import/document/BLUEHELIX%20TECH%20C.pdf",
     "Fondital||Antea Condensing KC 12/24/28 - Installazione, uso e manutenzione (EN)": "https://www.fondital.com/downloads/3861/243/IST-ANTEA-CONDENSING-GRUNDFOS-ERP-GAR-AEE-H2-EN.pdf",
@@ -12661,6 +12679,29 @@ const BOSCH_THERM4000S_CODES = [
   // "nuovo" | "dati" | "modifica" | "correzione". La pagina #/aggiornamenti
   // del sito e dell'app le mostra automaticamente.
   const versioni = [
+    { build: "v3.4.121+121", data: "10/12/2026", titolo: "Aggiornamento dell'app in un tocco", voci: [
+      { tipo: "nuovo", testo: "Nuovo tasto \"Aggiorna\" nell'area superiore del sito (solo Android): verifica la release più recente su GitHub, scarica il nuovo APK con barra di avanzamento e apre l'installer nativo di Android." },
+      { tipo: "nuovo", testo: "L'aggiornamento è opzionale e confermato dal sistema: niente installazioni in silenzio, i dati dell'app restano intatti dopo l'installazione." }
+    ]},
+    { build: "v3.4.120+120", data: "09/12/2026", titolo: "Ripristino del logo nativo Prometeo", voci: [
+      { tipo: "correzione", testo: "Ritornato al logo originale (Prometeo arancione su blu navy) in tutte le icone Android, nel launcher adattivo, nella splash di avvio e sul sito web." },
+      { tipo: "correzione", testo: "Tolte le varianti temporanee del logo (sfondo bianco) e riferimenti al file non più usato." }
+    ]},
+    { build: "v3.4.119+119", data: "09/12/2026", titolo: "Dipendenze allineate e override vincolante su cli_util", voci: [
+      { tipo: "correzione", testo: "cli_util forzata a 0.6.2 con dependency_overrides (il plugin flutter_launcher_icons la vincola a ^0.4.1). Nessuna funzionalita' dell'app ne e' toccata." },
+      { tipo: "correzione", testo: "Verificati gli aggiornamenti delle dipendenze principali; cross_file, material_color_utilities e test_api restano alla versione risolta perche' vincolati da platform interface e SDK." }
+    ]},
+    { build: "v3.4.118+118", data: "09/12/2026", titolo: "Licenza e icone rifinite", voci: [
+      { tipo: "modifica", testo: "Aggiornate le dipendenze principali (camera, image_picker, pdfx) alle versioni compatibili più recenti." },
+      { tipo: "correzione", testo: "Contorno nero rimosso dal logo/prometeo nelle icone (launcher, web e adaptive): grafico più pulito ad ogni risoluzione." }
+    ]},
+    { build: "v3.4.117+117", data: "09/12/2026", titolo: "Aggiornamento dipendenze Android", voci: [
+      { tipo: "correzione", testo: "Bump transitive (url_launcher_android, uuid ecc.) e verifica compatibilità con il nuovo permission_handler." }
+    ]},
+    { build: "v3.4.116+116", data: "09/12/2026", titolo: "Nuova identità visiva: icona oro/fiamme e logo aggiornato", voci: [
+      { tipo: "modifica", testo: "Sostituito il vecchio logo blu navy con la nuova fiamma dorata su bianco, in tutte le schermate (web, splash e footer)." },
+      { tipo: "modifica", testo: "Nuova icona Android in tutti i formati (mdpi→xxxhdpi) e nuova icona adattiva; favicon aggiornata di conseguenza." }
+    ]},
     { build: "v3.4.115+115", data: "05/12/2026", titolo: "Catalogo: Olimpia Sherpa, Alpha Innotec, Emmeti e OCR PDF", voci: [
       { tipo: "dati", testo: "Atlantic: rimossi 36 codici Sherpa erroneamente assegnati. Olimpia Splendid: aggiunti 3 modelli (Sherpa Monobloc S2, Sherpa Tower S2, SHW S3) con i 36 codici verificati da manuale ufficiale." },
       { tipo: "dati", testo: "Alpha Innotec: aggiunti 70 codici (701-793) da catalogo ufficiale HMD2." },

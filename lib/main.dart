@@ -10,6 +10,8 @@ import 'pdf_ocr.dart';
 import 'pdf_document.dart' as local_pdf;
 import 'scan_history.dart';
 
+import 'update_service.dart';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:google_mlkit_text_recognition/google_mlkit_text_recognition.dart';
@@ -22,10 +24,10 @@ void main() {
   WidgetsFlutterBinding.ensureInitialized();
   SystemChrome.setSystemUIOverlayStyle(
     const SystemUiOverlayStyle(
-      statusBarColor: Color(0xFF0B1220),
-      statusBarIconBrightness: Brightness.light,
-      systemNavigationBarColor: Color(0xFF0B1220),
-      systemNavigationBarIconBrightness: Brightness.light,
+      statusBarColor: Color(0xFFF5F6F4),
+      statusBarIconBrightness: Brightness.dark,
+      systemNavigationBarColor: Color(0xFFF5F6F4),
+      systemNavigationBarIconBrightness: Brightness.dark,
     ),
   );
   runApp(const CarmAssistApp());
@@ -42,10 +44,10 @@ class CarmAssistApp extends StatelessWidget {
       theme: ThemeData(
         useMaterial3: true,
         colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFF1F6FEB),
-          brightness: Brightness.dark,
+          seedColor: const Color(0xFF2E8B6C),
+          brightness: Brightness.light,
         ),
-        scaffoldBackgroundColor: const Color(0xFF0B1220),
+        scaffoldBackgroundColor: const Color(0xFFF5F6F4),
       ),
       home: const WebViewPage(),
     );
@@ -65,6 +67,13 @@ class _WebViewPageState extends State<WebViewPage> {
   late final WebViewController _controller;
   int _progress = 0;
   bool _hasError = false;
+
+  /// Build corrente (coerente con pubspec `version: X.Y.Z+Z`). Da aggiornare a
+  /// ogni release con node tools/bump_version.js + data.js, oppure lettingolo
+  /// leggere l'asset `version.json` quando viene pubblicato.
+  static const String _currentVersionName = '3.4.120';
+
+  bool _updateDialogShown = false;
   bool _firstPageLoaded = false;
   final ImagePicker _picker = ImagePicker();
   bool _scanning = false;
@@ -90,7 +99,7 @@ class _WebViewPageState extends State<WebViewPage> {
             },
           )
           ..setJavaScriptMode(JavaScriptMode.unrestricted)
-          ..setBackgroundColor(const Color(0xFF0B1220))
+          ..setBackgroundColor(const Color(0xFFF5F6F4))
           // Ottimizzazioni performance per WebView con contenuto pesante
           ..enableZoom(false)
           ..setUserAgent('Mozilla/5.0 (Linux; Android 10; iCarus Assist) AppleWebKit/537.36')
@@ -140,6 +149,12 @@ class _WebViewPageState extends State<WebViewPage> {
                 final data =
                     jsonDecode(message.message) as Map<String, dynamic>;
                 final action = data['action'] as String?;
+                if (action == 'checkUpdate') {
+                  // Il sito embedded chiede l'aggiornamento OTA.
+                  _startUpdate();
+                  return;
+                }
+
                 if (action == 'scanCamera' || action == 'scanGallery') {
                   _scanPlate(fromCamera: action == 'scanCamera');
                   return;
@@ -194,6 +209,76 @@ class _WebViewPageState extends State<WebViewPage> {
     final uri = Uri.tryParse(url);
     if (uri == null) return;
     await launchUrl(uri, mode: LaunchMode.externalApplication);
+  }
+
+  /// Aggiornamento OTA: scarica la nuova APK e apre l'installer Android.
+  Future<void> _startUpdate() async {
+    final svc = UpdateService();
+    try {
+      debugPrint('=== AVVIO AGGIORNAMENTO ===');
+
+      // 1. Verifica se c'è un aggiornamento
+      final info = await svc.fetchLatestRelease();
+      if (info == null || !info.isNewerThan(_currentVersionName)) {
+        debugPrint('Nessun aggiornamento disponibile, build già aggiornata.');
+        return;
+      }
+
+      // 2. Download in cache con barra di avanzamento (dialog).
+      final apkPath = await svc.downloadApk(info, onProgress: _updateProgress);
+      if (apkPath == null) {
+        debugPrint('ERRORE DOWNLOAD');
+        return;
+      }
+
+      // Chiudi il dialog di progresso prima dell'installer.
+      if (_updateDialogShown && mounted) {
+        _updateDialogShown = false;
+        Navigator.of(context).maybePop();
+      }
+
+      // 3. Installazione tramite bridge nativo
+      debugPrint('AVVIANDO INSTALLAZIONE...');
+      final success = await svc.installDownloaded(apkPath);
+      if (!success) {
+        debugPrint('ERRORE INSTALLAZIONE');
+      } else {
+        debugPrint('AGGIORNAMENTO COMPLETO');
+      }
+    } on Exception {
+      debugPrint('startUpdate: eccezione non gestita');
+    }
+  }
+
+  /// Mostra il dialog di progresso del download (una sola volta all'inizio) e
+  /// lo mantiene aggiornato con [StatefulBuilder]. Ritorna la Future del
+  /// download così [_startUpdate] può attendere prima dell'installazione.
+  void _updateProgress(double percent) {
+    if (!mounted || percent <= 0.0) return;
+    if (!_updateDialogShown) {
+      _updateDialogShown = true;
+      showDialog(
+        context: context,
+        barrierDismissible: false,
+        builder: (_) => StatefulBuilder(
+          builder: (BuildContext ctx, void Function(VoidCallback) setState2) {
+            // Aggiorna la barra ad ogni callback di progresso.
+            Future.microtask(() {});
+            return AlertDialog(
+              title: const Text('Aggiornamento'),
+              content: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  LinearProgressIndicator(value: percent.clamp(0.0, 1.0)),
+                  const SizedBox(height: 12),
+                  Text('${(percent * 100).toStringAsFixed(0)}% completato'),
+                ],
+              ),
+            );
+          },
+        ),
+      );
+    }
   }
 
   /// Fotocamera guidata (o di sistema come ripiego) + OCR offline multi-passaggio.
@@ -726,7 +811,7 @@ class _WebViewPageState extends State<WebViewPage> {
         }
       },
       child: Scaffold(
-        backgroundColor: const Color(0xFF0B1220),
+        backgroundColor: const Color(0xFFF5F6F4),
         // Nessuna app bar: la WebView occupa tutto lo schermo.
         appBar: null,
         body: SafeArea(
@@ -741,7 +826,7 @@ class _WebViewPageState extends State<WebViewPage> {
                 child: IgnorePointer(
                   ignoring: _firstPageLoaded,
                   child: Container(
-                    color: const Color(0xFF0B1220),
+                    color: const Color(0xFFF5F6F4),
                     alignment: Alignment.center,
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
@@ -769,13 +854,13 @@ class _WebViewPageState extends State<WebViewPage> {
                   child: LinearProgressIndicator(
                     value: _progress / 100,
                     minHeight: 3,
-                    backgroundColor: const Color(0xFF16233A),
-                    color: const Color(0xFF38BDF8),
+                    backgroundColor: const Color(0xFFDFE3DE),
+                    color: const Color(0xFF2E8B6C),
                   ),
                 ),
               if (_hasError)
                 Container(
-                  color: const Color(0xFF0B1220),
+                  color: const Color(0xFFF5F6F4),
                   alignment: Alignment.center,
                   padding: const EdgeInsets.all(28),
                   child: Column(
@@ -784,13 +869,13 @@ class _WebViewPageState extends State<WebViewPage> {
                       const Icon(
                         Icons.error_outline,
                         size: 48,
-                        color: Color(0xFF38BDF8),
+                        color: Color(0xFF2E8B6C),
                       ),
                       const SizedBox(height: 14),
                       const Text(
                         'Impossibile caricare l\'app',
                         style: TextStyle(
-                          color: Colors.white,
+                          color: Color(0xFF1A2320),
                           fontSize: 18,
                           fontWeight: FontWeight.w600,
                         ),

@@ -203,7 +203,21 @@
       '<nav class="nav desktop-nav" aria-label="Navigazione principale">' + primaryLinks() + '</nav>' +
       window.CarusLanguage.selectorHtml() +
       '<a class="build-badge-top" href="#/aggiornamenti" aria-label="Novità della versione ' + currentBuild() + '">' + currentBuild() + '</a>' +
+      updateButtonHtml() +
       '</div></header><nav class="mobile-nav" aria-label="Navigazione principale">' + primaryLinks() + '</nav>';
+  }
+
+  /* ---------- Pulsante "Aggiorna app" (solo Android) ---------- */
+  // Visibile solo quando il bridge nativo CarmAndroid è presente: nel browser
+  // (o su altri sistemi) non ha un'azione e quindi non viene mostrato.
+  function updateButtonHtml() {
+    if (!(window.CarmAndroid && window.CarmAndroid.postMessage)) return "";
+    return '<button type="button" data-action="checkUpdate" class="update-chip" ' +
+      'aria-label="Aggiorna l\'app dalla release più recente" title="Aggiorna">' +
+      '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+      'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<path d="M12 16V8m0 0l-3.5 3.5M12 8l3.5 3.5"></path><circle cx="12" cy="19" r="1" fill="currentColor"></circle></svg>' +
+      '<span>Aggiorna</span></button>';
   }
 
   function taskCard(icon, title, description, href) {
@@ -1304,7 +1318,7 @@
     return '<footer class="site-footer">' +
       '<div class="container footer-grid">' +
         '<div class="footer-brand">' +
-          '<img src="assets/logo.png" alt="iCarus Assist" width="44" height="44">' +
+          '<img class="brand-logo-foot" src="assets/logo.png" alt="iCarus Assist" width="44" height="44">' +
           '<div><b>iCarus Assist</b>' +
           '<p>Banca dati per tecnici, installatori e manutentori di caldaie murali e scaldacqua. I dati sono a scopo informativo e vanno sempre verificati sui manuali originali dei costruttori.</p></div>' +
         '</div>' +
@@ -1400,6 +1414,14 @@
     if (!btn) return;
     e.preventDefault();
     openPdfViewer(btn.getAttribute("data-pdf"), btn.getAttribute("data-pdf-title"));
+  });
+
+  // Tasto "Aggiorna": chiede al ponte nativo di verificare e scaricare la nuova release.
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest('[data-action="checkUpdate"]');
+    if (!btn || !window.CarmAndroid || !window.CarmAndroid.postMessage) return;
+    btn.disabled = true;
+    try { window.CarmAndroid.postMessage(JSON.stringify({ action: "checkUpdate" })); } catch (err) { btn.disabled = false; }
   });
 
   // Su Android le pagine esterne si aprono nel browser/app di sistema.
