@@ -1,4 +1,573 @@
 window.CARM_EXTRA = {
+  "verifiedCatalog": [
+    {
+      "brand": "Ariston",
+      "models": [
+        "CLAS ONE 30"
+      ],
+      "docs": [
+        {
+          "titolo": "CLAS ONE 30 - Manuale installazione e manutenzione (IT)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.ariston.com/content/dam/ariston/it/products/boilers/condensation/clas-one/manuale-installazione-e-manutenzione-clas-one.pdf"
+        }
+      ],
+      "dropUnscoped": [
+        "104",
+        "105"
+      ],
+      "rows": [
+        [
+          "101",
+          24,
+          "La caldaia ha segnalato una temperatura eccessiva nel circuito primario.",
+          3
+        ],
+        [
+          "103",
+          24,
+          "La caldaia segnala che l’acqua non circola a sufficienza nel circuito di riscaldamento.",
+          2
+        ],
+        [
+          "104",
+          24,
+          "Il codice appartiene al gruppo delle segnalazioni di circolazione insufficiente nel circuito primario.",
+          2
+        ],
+        [
+          "108",
+          24,
+          "L’acqua nel circuito primario è insufficiente; il display segnala la necessità di reintegro.",
+          2
+        ],
+        [
+          "109",
+          24,
+          "La pressione dell’impianto supera il limite indicato nella tabella del costruttore.",
+          2
+        ],
+        [
+          "110",
+          24,
+          "La caldaia rileva un circuito aperto o un corto nel sensore di temperatura della mandata riscaldamento.",
+          2
+        ],
+        [
+          "112",
+          24,
+          "Il circuito del sensore di temperatura del ritorno riscaldamento risulta aperto o in corto.",
+          2
+        ],
+        [
+          "114",
+          24,
+          "Il circuito del sensore esterno risulta aperto o in corto.",
+          2
+        ],
+        [
+          "301",
+          24,
+          "L’elettronica segnala un problema con la memoria EEPROM.",
+          2
+        ],
+        [
+          "302",
+          24,
+          "La scheda segnala un problema di comunicazione elettronica.",
+          2
+        ],
+        [
+          "304",
+          24,
+          "È stato raggiunto il limite di tentativi di sblocco previsto dal controllo.",
+          2
+        ],
+        [
+          "501",
+          24,
+          "Non è stata rilevata la fiamma.",
+          3
+        ],
+        [
+          "502",
+          24,
+          "La caldaia ha rilevato un segnale di fiamma mentre la valvola gas risultava chiusa.",
+          3
+        ],
+        [
+          "612",
+          24,
+          "Il ventilatore gira più lentamente di quanto richiesto dal controllo.",
+          3
+        ],
+        [
+          "105",
+          24,
+          "Il codice appartiene al gruppo delle segnalazioni di circolazione insufficiente nel circuito primario.",
+          2
+        ],
+        [
+          "106",
+          24,
+          "Il codice appartiene al gruppo delle segnalazioni di circolazione insufficiente nel circuito primario.",
+          2
+        ],
+        [
+          "107",
+          24,
+          "Il codice appartiene al gruppo delle segnalazioni di circolazione insufficiente nel circuito primario.",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "Immergas",
+      "models": [
+        "VICTRIX TERA 24",
+        "VICTRIX TERA 28"
+      ],
+      "docs": [],
+      "dropUnscoped": [
+        "03",
+        "37"
+      ],
+      "rows": [
+        [
+          "01",
+          42,
+          "L’accensione non è riuscita entro il tempo previsto e l’apparecchio si è bloccato.",
+          3
+        ],
+        [
+          "02",
+          42,
+          "La protezione termica è intervenuta per un’eccessiva temperatura rilevata nel circuito.",
+          3
+        ],
+        [
+          "03",
+          42,
+          "Si è attivato il blocco associato al dispositivo di sicurezza dei fumi.",
+          3
+        ],
+        [
+          "05",
+          42,
+          "La lettura del sensore di temperatura della mandata è anomala.",
+          2
+        ],
+        [
+          "08",
+          42,
+          "La caldaia ha esaurito i tentativi di sblocco disponibili.",
+          2
+        ],
+        [
+          "10",
+          42,
+          "La pressione dell’acqua nel circuito di riscaldamento non è sufficiente.",
+          2
+        ],
+        [
+          "15",
+          42,
+          "La scheda ha riconosciuto una configurazione elettrica incoerente.",
+          2
+        ],
+        [
+          "16",
+          42,
+          "È stata rilevata un’anomalia del ventilatore.",
+          2
+        ],
+        [
+          "20",
+          42,
+          "Il controllo ha rilevato un segnale anomalo nel circuito che verifica la fiamma.",
+          3
+        ],
+        [
+          "23",
+          42,
+          "Il sensore di temperatura dell’acqua di ritorno ha segnalato un’anomalia.",
+          2
+        ],
+        [
+          "27",
+          42,
+          "La caldaia ha rilevato una circolazione d’acqua insufficiente nel circuito primario.",
+          2
+        ],
+        [
+          "29",
+          42,
+          "La lettura del sensore associato alla temperatura dei fumi è anomala.",
+          2
+        ],
+        [
+          "31",
+          43,
+          "La caldaia non comunica più con il comando remoto.",
+          2
+        ],
+        [
+          "37",
+          43,
+          "La tensione elettrica di alimentazione è troppo bassa.",
+          3
+        ],
+        [
+          "38",
+          43,
+          "Il controllo ha perso il segnale di fiamma mentre la caldaia era in funzione.",
+          3
+        ],
+        [
+          "43",
+          43,
+          "Più perdite del segnale di fiamma hanno fatto intervenire il blocco.",
+          3
+        ],
+        [
+          "60",
+          43,
+          "Il controllo segnala che il circolatore è bloccato.",
+          2
+        ],
+        [
+          "61",
+          43,
+          "È stata rilevata aria nel circolatore.",
+          2
+        ]
+      ],
+      "replaceDocs": [
+        {
+          "old": "Victrix Tera - Libretto istruzioni (IT)",
+          "titolo": "VICTRIX TERA 24 / 28, non V2 - Istruzioni e avvertenze (IT)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.immergas.com/media/Prodotto/63cc19883fdcb6a15d98b643/Victrix-Tera-24-28-1044257_004_0117M.pdf"
+        },
+        {
+          "old": "Victrix Tera 24 / 28 V2 - Libretto istruzioni (IT)",
+          "titolo": "VICTRIX TERA 24 / 28 V2 - Libretto istruzioni (IT)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.immergas.com/media/Prodotto/63d279c7bc8e3c6a1f42b67e/Victrix-Tera-24-28%20V2.pdf"
+        }
+      ],
+      "codeSource": "https://www.immergas.com/media/Prodotto/63cc19883fdcb6a15d98b643/Victrix-Tera-24-28-1044257_004_0117M.pdf"
+    },
+    {
+      "brand": "Vaillant",
+      "models": [
+        "ecoTEC plus VMW IT 256/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 H",
+        "ecoTEC plus VMW IT 306/5-5 P",
+        "ecoTEC plus VMW IT 346/5-5 H",
+        "ecoTEC plus VMW IT 346/5-5 P"
+      ],
+      "docs": [
+        {
+          "titolo": "ecoTEC plus VMW IT /5-5 - Istruzioni installazione e manutenzione 0020245018_02 (IT)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://supporto.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/murali-condensing-4/istruzioni-installazione-ecotec-plus-2020-1752517.pdf"
+        }
+      ],
+      "dropUnscoped": [
+        "F.54"
+      ],
+      "rows": [
+        [
+          "F.00",
+          43,
+          "Il circuito elettrico del sensore di temperatura della mandata risulta interrotto.",
+          2
+        ],
+        [
+          "F.10",
+          44,
+          "La sonda della mandata o il suo circuito risultano in cortocircuito.",
+          2
+        ],
+        [
+          "F.11",
+          44,
+          "La caldaia rileva un corto nel circuito del sensore di temperatura del ritorno.",
+          2
+        ],
+        [
+          "F.20",
+          44,
+          "Il limite di temperatura di sicurezza ha fatto interrompere il funzionamento.",
+          3
+        ],
+        [
+          "F.22",
+          44,
+          "L’apparecchio si è arrestato perché rileva acqua insufficiente o una pressione dell’acqua troppo bassa.",
+          2
+        ],
+        [
+          "F.23",
+          44,
+          "La protezione è intervenuta perché la differenza di temperatura tra mandata e ritorno è eccessiva.",
+          2
+        ],
+        [
+          "F.24",
+          44,
+          "Il controllo ha arrestato l’apparecchio dopo un aumento di temperatura troppo rapido.",
+          2
+        ],
+        [
+          "F.25",
+          44,
+          "Il limite di temperatura dei fumi ha fatto intervenire la protezione.",
+          3
+        ],
+        [
+          "F.27",
+          44,
+          "Il controllo di sicurezza ha rilevato un segnale di fiamma inatteso.",
+          3
+        ],
+        [
+          "F.28",
+          44,
+          "Il tentativo di accensione all’avvio non è riuscito.",
+          3
+        ],
+        [
+          "F.29",
+          44,
+          "La riaccensione durante il funzionamento non è riuscita.",
+          3
+        ],
+        [
+          "F.32",
+          44,
+          "Il controllo segnala un’anomalia del ventilatore.",
+          3
+        ],
+        [
+          "F.49",
+          44,
+          "La comunicazione tramite eBUS segnala un problema di tensione.",
+          2
+        ],
+        [
+          "F.54",
+          45,
+          "La caldaia segnala un problema di accensione associato alla pressione del gas in ingresso.",
+          3
+        ],
+        [
+          "F.62",
+          45,
+          "Il controllo ha rilevato che la valvola del gas ha chiuso in ritardo.",
+          3
+        ],
+        [
+          "F.63",
+          45,
+          "Il sistema segnala un errore della memoria EEPROM.",
+          2
+        ],
+        [
+          "F.68",
+          45,
+          "Il segnale usato per rilevare la fiamma non è stabile.",
+          3
+        ],
+        [
+          "F.71",
+          45,
+          "Il sensore della temperatura di mandata continua a fornire una lettura invariata.",
+          2
+        ],
+        [
+          "F.72",
+          45,
+          "Le temperature rilevate dalle sonde di mandata e ritorno risultano incoerenti.",
+          2
+        ],
+        [
+          "F.75",
+          45,
+          "All’avvio della pompa non è stato rilevato l’aumento di pressione previsto.",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "Rinnai",
+      "models": [
+        "INFINITY Enjin 16÷20e"
+      ],
+      "docs": [
+        {
+          "titolo": "INFINITY Enjin 16e / 20e - Manuale d’uso e installazione (IT)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://cdn.shopify.com/s/files/1/0720/2527/6735/files/Rinnai-REU-E-InstMan-EAA-IT-250724.pdf?v=1756737548"
+        }
+      ],
+      "rows": [
+        [
+          "03",
+          16,
+          "L’alimentazione elettrica si è interrotta mentre l’apparecchio era in funzione.",
+          2
+        ],
+        [
+          "10",
+          16,
+          "Il controllo segnala un’ostruzione dell’apparato di scarico.",
+          3
+        ],
+        [
+          "11",
+          16,
+          "L’accensione non è riuscita oppure la fiamma non è stata rilevata.",
+          3
+        ],
+        [
+          "12",
+          16,
+          "La fiamma si è spenta in modo anomalo durante il funzionamento.",
+          3
+        ],
+        [
+          "14",
+          16,
+          "È intervenuta la protezione del circuito di sicurezza per surriscaldamento.",
+          3
+        ],
+        [
+          "16",
+          16,
+          "L’apparecchio ha rilevato una temperatura troppo alta.",
+          3
+        ],
+        [
+          "19",
+          16,
+          "Il controllo segnala un’anomalia relativa alla messa a terra.",
+          3
+        ],
+        [
+          "21",
+          16,
+          "Il controllo ha rilevato una configurazione errata dei microinterruttori.",
+          2
+        ],
+        [
+          "25",
+          16,
+          "Il controllo segnala un’ostruzione nel percorso o nel sifone della condensa.",
+          2
+        ],
+        [
+          "32",
+          16,
+          "Il sensore della temperatura dell’acqua calda segnala un’avaria.",
+          2
+        ],
+        [
+          "41",
+          16,
+          "È stata rilevata un’anomalia del sensore dell’aria di combustione.",
+          2
+        ],
+        [
+          "52",
+          16,
+          "È stata rilevata un’anomalia della valvola di modulazione.",
+          3
+        ],
+        [
+          "61",
+          16,
+          "Il ventilatore di combustione segnala un’avaria.",
+          3
+        ],
+        [
+          "65",
+          16,
+          "Il regolatore di portata segnala un’avaria.",
+          2
+        ],
+        [
+          "70",
+          16,
+          "Il controllo segnala un’avaria del microprocessore della scheda.",
+          2
+        ],
+        [
+          "71",
+          16,
+          "Il controllo segnala un’avaria del microprocessore della scheda.",
+          2
+        ],
+        [
+          "72",
+          16,
+          "Il sensore di fiamma segnala un’avaria.",
+          3
+        ],
+        [
+          "92",
+          16,
+          "Il display segnala che il neutralizzatore della condensa richiede manutenzione.",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "De Dietrich",
+      "docs": [
+        {
+          "titolo": "AMC PRO EVO 45 / 65 / 90 / 115 - Installazione e uso (FR)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.dedietrich.be/wp-content/uploads/2025/03/FR-IUM-7864633-03-AMC-PRO-EVO-45-115.pdf"
+        }
+      ]
+    },
+    {
+      "brand": "Beretta",
+      "newModels": [
+        [
+          "CIAO X 25C (MTN)",
+          "Caldaia a condensazione combinata",
+          "Metano",
+          "",
+          "Codice prodotto 20197875"
+        ],
+        [
+          "CIAO X 25C (GPL)",
+          "Caldaia a condensazione combinata",
+          "GPL",
+          "",
+          "Codice prodotto 20197877"
+        ],
+        [
+          "CIAO X 30C (MTN)",
+          "Caldaia a condensazione combinata",
+          "Metano",
+          "",
+          "Codice prodotto 20197876"
+        ]
+      ],
+      "docs": [
+        {
+          "titolo": "CIAO X C - Manuale installatore e utente (IT/EN)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.berettaclima.it/catalogo/caldaie-residenziali?action=download&id=20197877-e8d90206cc9f8f6afc2dc7286f26f8b1#page=1"
+        }
+      ],
+      "modelSource": "https://www.berettaclima.it/catalogo/caldaie-residenziali?range=31B9CPCEBF"
+    }
+  ],
   "brands": [
     {
       "nome": "Robur",

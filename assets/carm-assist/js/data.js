@@ -12662,6 +12662,51 @@ const BOSCH_THERM4000S_CODES = [
     });
   });
 
+  // Edizioni ufficiali per modello verificate il 10/12/2026.
+  (function integraFontiVerificate() {
+    var keyName = function (v) { return String(v || "").trim().toLowerCase(); };
+    (EXTRA_DATA.verifiedCatalog || []).forEach(function (batch) {
+      var target = marche.find(function (b) { return b.nome === batch.brand; });
+      if (!target) return;
+      var known = new Set(target.modelli.map(function (mod) { return keyName(mod.nome); }));
+      (batch.newModels || []).forEach(function (row) {
+        if (!known.has(keyName(row[0]))) {
+          target.modelli.push(m.apply(null, row));
+          known.add(keyName(row[0]));
+        }
+      });
+      (batch.replaceDocs || []).forEach(function (doc) {
+        var existing = target.documenti.find(function (entry) { return entry.titolo === doc.old; });
+        if (existing) { existing.titolo = doc.titolo; existing.tipo = doc.tipo; existing.pdf = doc.pdf; }
+      });
+      (batch.docs || []).forEach(function (doc) {
+        if (!target.documenti.some(function (entry) { return entry.pdf === doc.pdf || entry.titolo === doc.titolo; })) {
+          target.documenti.push(d(doc.titolo, doc.tipo, doc.pdf));
+        }
+      });
+      var names = (batch.models || []).filter(function (name) { return known.has(keyName(name)); });
+      var rows = batch.rows || [];
+      var source = batch.codeSource || ((batch.docs || [])[0] || {}).pdf;
+      if (!names.length || !rows.length || !source) return;
+      var scope = new Set(names.map(keyName));
+      var touched = new Set(rows.map(function (row) { return keyName(row[0]); }));
+      var dropGeneric = new Set((batch.dropUnscoped || []).map(keyName));
+      target.codici = target.codici.filter(function (old) {
+        var key = keyName(old.codice);
+        if (!touched.has(key)) return true;
+        if (!(old.modelli || []).length) return !dropGeneric.has(key);
+        old.modelli = old.modelli.filter(function (name) { return !scope.has(keyName(name)); });
+        return old.modelli.length > 0;
+      });
+      rows.forEach(function (row) {
+        target.codici.push(c(row[0], row[2],
+          batch.brand === "Vaillant" ? "Tabella comune: significato valido se il codice compare sul modello indicato." : "",
+          "Consultare il manuale del modello; per gli interventi rivolgersi all\u2019assistenza qualificata.",
+          row[3], names.slice(), source.split("#")[0] + "#page=" + row[1]));
+      });
+    });
+  })();
+
   // Verificato il 04/11/2026: listino ufficiale Buderus 2025, capitolo caldaie murali.
   var buderus = marche.find(function (brand) { return brand.nome === "Buderus"; });
   if (buderus) {
@@ -12679,6 +12724,10 @@ const BOSCH_THERM4000S_CODES = [
   // "nuovo" | "dati" | "modifica" | "correzione". La pagina #/aggiornamenti
   // del sito e dell'app le mostra automaticamente.
   const versioni = [
+    { build: "v3.4.124+124", data: "10/12/2026", titolo: "Catalogo: codici e fonti ufficiali", voci: [
+      { tipo: "dati", testo: "Verificati 73 codici e varianti per modello su manuali ufficiali Ariston, Immergas, Vaillant e Rinnai." },
+      { tipo: "dati", testo: "Aggiunti tre modelli Beretta CIAO X e cinque manuali ufficiali. Distinte le fonti per Immergas VICTRIX TERA e VICTRIX TERA V2." }
+    ]},
     { build: "v3.4.123+123", data: "10/12/2026", titolo: "App di nuovo apribile dal launcher", voci: [
       { tipo: "correzione", testo: "Ripristinata l'azione MAIN nel manifest Android: dopo l'installazione l'app si apre di nuovo dal launcher e l'installer mostra il pulsante Apri." }
     ]},
