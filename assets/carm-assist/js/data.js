@@ -12724,6 +12724,10 @@ const BOSCH_THERM4000S_CODES = [
   // "nuovo" | "dati" | "modifica" | "correzione". La pagina #/aggiornamenti
   // del sito e dell'app le mostra automaticamente.
   const versioni = [
+    { build: "v3.4.126+126", data: "11/12/2026", titolo: "Scanner targhette", voci: [
+      { tipo: "correzione", testo: "Se la prima lettura riconosce solo un frammento, lo scanner prova anche a ruotare la foto e conserva la lettura migliore." },
+      { tipo: "correzione", testo: "Per le foto di galleria la rotazione usa tutto il fotogramma, anche quando la targhetta non e al centro." }
+    ]},
     { build: "v3.4.125+125", data: "10/12/2026", titolo: "Aggiornamento Android", voci: [
       { tipo: "correzione", testo: "La barra OTA segue il download e permette di riprovare dopo un errore. Android riceve il pacchetto completo dalla cache protetta." },
       { tipo: "correzione", testo: "Il controllo aggiornamenti legge la versione Android effettivamente installata." }

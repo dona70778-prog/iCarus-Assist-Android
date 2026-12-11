@@ -108,7 +108,10 @@ class PlateOcr {
             return best;
           }
         }
-        if (best.isEmpty) {
+        // A short fragment (e.g. "24 kW") is not enough to rule out a
+        // rotated plate. Keep it as a fallback if no rotation reads better.
+        const usableScore = 15;
+        if (bestScore < usableScore) {
           List<String> rotations;
           try {
             rotations = await _generateVariants(
@@ -121,7 +124,7 @@ class PlateOcr {
             rotations = <String>[];
           }
           for (final candidate in rotations) {
-            await attempt(candidate);
+            if (await attempt(candidate)) break;
           }
         }
       }
@@ -231,8 +234,11 @@ List<String> _buildVariants((String, String, bool, PlateCrop?) request) {
   final plate = _limitEdge(frame, 1600);
 
   if (rotations) {
+    // Gallery images have no guide: rotating a centre crop can miss an
+    // off-centre plate, so use the entire reduced image in that case.
+    final rotationSource = crop == null ? _limitEdge(source, 1800) : plate;
     for (final angle in [90, 180, 270]) {
-      write('rotate_$angle', img.copyRotate(plate, angle: angle));
+      write('rotate_$angle', img.copyRotate(rotationSource, angle: angle));
     }
     return paths;
   }

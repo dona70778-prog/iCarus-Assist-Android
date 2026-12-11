@@ -89,7 +89,7 @@ void main() {
     );
     expect(await pipeline.recognize(source.path), 'model ABC123 24 kW');
     expect(calls.first, endsWith('frame.jpg'));
-    // 6 variants, no rotations: something was read.
+    // 6 variants, no rotations: the unrotated result was usable.
     expect(calls.length, 6);
     expect(pipeline.lastBestLength, 'model ABC123 24 kW'.length);
   });
@@ -133,10 +133,10 @@ void main() {
         final name = nameOf(path);
         if (name.startsWith('rotate_')) {
           final image = img.decodeJpg(await File(path).readAsBytes())!;
-          // The framed crop of a 12x8 source is 7x4, so rotations swap it.
+          // Gallery rotations keep the entire image, including off-centre text.
           expect(
             [image.width, image.height],
-            name == 'rotate_180.jpg' ? [7, 4] : [4, 7],
+            name == 'rotate_180.jpg' ? [12, 8] : [8, 12],
           );
         }
         return name == 'rotate_270.jpg' ? 'serial ABC123' : ' \n ';
@@ -147,6 +147,40 @@ void main() {
     expect(calls.length, 9);
     expect(calls.toSet().length, calls.length);
     expect(calls[6], endsWith('rotate_90.jpg'));
+  });
+
+  test('a partial reading is retried and stops after a strong rotation', () async {
+    const recovered = 'modello ABC123 matricola XYZ987 24 kW anno 2024';
+    final pipeline = PlateOcr(
+      recognize: (path) async {
+        calls.add(path);
+        return switch (nameOf(path)) {
+          'straight.jpg' => '24 kW',
+          'rotate_90.jpg' => recovered,
+          _ => throw StateError('Should stop after the strong reading'),
+        };
+      },
+      generateVariants: (_, output, rotations, _) async => rotations
+          ? ['$output/rotate_90.jpg', '$output/rotate_180.jpg']
+          : ['$output/straight.jpg'],
+    );
+    expect(await pipeline.recognize(source.path), recovered);
+    expect(calls.map(nameOf), ['straight.jpg', 'rotate_90.jpg']);
+    expect(pipeline.lastAttempts, 2);
+  });
+
+  test('keeps the original reading if rotation cannot improve it', () async {
+    final pipeline = PlateOcr(
+      recognize: (path) async {
+        calls.add(path);
+        return nameOf(path) == 'straight.jpg' ? '24 kW' : 'ABC';
+      },
+      generateVariants: (_, output, rotations, _) async => rotations
+          ? ['$output/rotate_90.jpg']
+          : ['$output/straight.jpg'],
+    );
+    expect(await pipeline.recognize(source.path), '24 kW');
+    expect(calls.map(nameOf), ['straight.jpg', 'rotate_90.jpg']);
   });
 
   test('all failures preserve the original PlatformException and clean up',
