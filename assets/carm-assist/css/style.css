@@ -1050,3 +1050,76 @@ html[lang="it"] .machine-translation-note { display: none; }
   .header-inner > .build-badge-top { display: none; }
 }
 
+
+/* Home iCarus: ricerca ispirata al pannello comandi di una caldaia. */
+.workspace-home {
+  --panel: #123a40;
+  --panel-ink: #f7fbf9;
+  --panel-muted: #c5ddda;
+  --signal: #ffc175;
+  --scanner-surface: #e2f1ec;
+}
+.workspace-home .home-search-panel {
+  background: var(--panel);
+  color: var(--panel-ink);
+  border-color: var(--panel);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(16px, 4vw, 36px);
+  border-radius: 20px;
+}
+.workspace-home .home-search-panel::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  inset: 0 0 auto auto;
+  width: min(45%, 290px);
+  aspect-ratio: 1;
+  background: repeating-radial-gradient(circle at 100% 0, transparent 0 17px, #b3d2cb22 18px 19px, transparent 20px 29px);
+  mask-image: linear-gradient(225deg, #000, transparent 63%);
+}
+.workspace-home .home-search-panel h1 {
+  margin: 0 0 8px;
+  font-size: clamp(1.5rem, 5vw, 2.4rem);
+  line-height: 1.15;
+  letter-spacing: -.025em;
+}
+.workspace-home .home-search-panel p { color: var(--panel-muted); }
+.workspace-home .home-search { max-width: 39rem; flex-wrap: wrap; }
+.workspace-home .home-search input { flex: 1 1 7rem; width: auto; color: #183137; background: #f7fbf9; }
+.workspace-home .home-search .btn { flex: 0 0 auto; color: #222c26; background: var(--signal); border-color: transparent; }
+.workspace-home .home-search .btn:hover { background: #ffd59d; }
+.workspace-home .home-search-help { color: var(--panel-ink); text-decoration: underline; text-underline-offset: .22em; }
+.workspace-home .home-search-panel :focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.workspace-home .home-search input:focus-visible { outline-color: var(--signal); }
+.workspace-home h2 { font-size: clamp(1.125rem, 3.5vw, 1.4rem); }
+.workspace-home .task-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.workspace-home .task-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  min-height: 72px;
+  padding: 12px;
+}
+.workspace-home .task-card[href="#/scanner"] {
+  grid-column: 1 / -1;
+  background: var(--scanner-surface);
+  border-color: #b2d1c6;
+  color: #123a40;
+}
+.workspace-home .task-card[href="#/scanner"]:hover { background: #d3ebe1; border-color: #468778; }
+.workspace-home .task-card[href="#/scanner"] .task-icon { background: #16544d; color: #fff; }
+.workspace-home .task-icon { margin: 0; }
+.workspace-home .task-copy { min-width: 0; overflow-wrap: anywhere; }
+.workspace-home .task-copy h3 { margin: 0 0 3px; font-size: 1rem; line-height: 1.25; }
+.workspace-home .task-copy p { font-size: .875rem; line-height: 1.35; }
+.workspace-home .task-arrow { position: static; font-size: 1.35rem; }
+.workspace-home .task-card:focus-visible,
+.workspace-home .resource-link:focus-visible { outline: 3px solid #146356; outline-offset: -3px; }
+@media (max-width: 720px) {
+  .workspace-home .task-grid { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .workspace-home .task-card { min-height: 60px; padding: 10px 12px; }
+}

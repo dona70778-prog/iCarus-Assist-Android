@@ -222,7 +222,7 @@
 
   function taskCard(icon, title, description, href) {
     return '<a class="task-card" href="' + href + '"><span class="task-icon">' + uiIcon(icon) + '</span>' +
-      '<h3>' + title + '</h3><p>' + description + '</p><span class="task-arrow" aria-hidden="true">↗</span></a>';
+      '<div class="task-copy"><h3>' + title + '</h3><p>' + description + '</p></div><span class="task-arrow" aria-hidden="true">&rsaquo;</span></a>';
   }
 
   function resourceLink(icon, title, description, href) {
@@ -234,16 +234,16 @@
   function renderHome() {
     app.innerHTML = headerHtml() + '<main class="workspace-home container">' +
       '<section class="home-search-panel" aria-labelledby="home-title">' +
-      '<h1 id="home-title">Da dove iniziamo?</h1><p>Cerca un codice oppure scegli uno strumento.</p>' +
+      '<h1 id="home-title">Cerca nei codici errore</h1><p>Cerca un codice oppure scegli uno strumento.</p>' +
       '<form class="home-search" id="homeSearchForm" role="search"><label class="visually-hidden" for="heroSearch">Cerca nei codici errore</label>' +
       '<input type="search" id="heroSearch" placeholder="Es. F.28, E01" autocomplete="off" enterkeyhint="search">' +
       '<button class="btn" type="submit" id="heroSearchBtn">Cerca</button></form>' +
       '<a class="home-search-help" href="#/codici">Filtra per marca e modello <span aria-hidden="true">→</span></a></section>' +
       '<section class="home-tools" aria-labelledby="tools-title"><h2 id="tools-title">Strumenti rapidi</h2><div class="task-grid">' +
-      taskCard("codici", "Codici errore", "Trova il significato di un codice.", "#/codici") +
-      taskCard("guasti", "Guasti comuni", "Parti dal problema riscontrato.", "#/guasti") +
-      taskCard("documenti", "Manuali", "Consulta i documenti del costruttore.", "#/documenti") +
       taskCard("scanner", "Scansiona targhetta", "Identifica il modello da una foto.", "#/scanner") +
+      taskCard("codici", "Codici errore", "Trova il significato di un codice.", "#/codici") +
+      taskCard("documenti", "Manuali", "Consulta i documenti del costruttore.", "#/documenti") +
+      taskCard("guasti", "Guasti comuni", "Parti dal problema riscontrato.", "#/guasti") +
       '</div></section><section class="home-catalog" aria-labelledby="catalog-title"><h2 id="catalog-title">Catalogo apparecchi</h2><div class="resource-list">' +
       resourceLink("marche", "Marche e modelli", DB.marche.length + " marche · caldaie e scaldacqua", "#/marche") +
       resourceLink("pompe", "Pompe di calore", "Modelli, codici e documentazione", "#/pompe-di-calore") +

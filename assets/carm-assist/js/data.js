@@ -12724,6 +12724,10 @@ const BOSCH_THERM4000S_CODES = [
   // "nuovo" | "dati" | "modifica" | "correzione". La pagina #/aggiornamenti
   // del sito e dell'app le mostra automaticamente.
   const versioni = [
+    { build: "v3.4.127+127", data: "11/12/2026", titolo: "Nuova schermata principale", voci: [
+      { tipo: "modifica", testo: "Ricerca dei codici in primo piano e accesso diretto ai filtri per marca e modello." },
+      { tipo: "modifica", testo: "Scansiona targhetta in evidenza, strumenti rapidi e catalogo piu leggibili su telefono." }
+    ]},
     { build: "v3.4.126+126", data: "11/12/2026", titolo: "Scanner targhette", voci: [
       { tipo: "correzione", testo: "Se la prima lettura riconosce solo un frammento, lo scanner prova anche a ruotare la foto e conserva la lettura migliore." },
       { tipo: "correzione", testo: "Per le foto di galleria la rotazione usa tutto il fotogramma, anche quando la targhetta non e al centro." }
