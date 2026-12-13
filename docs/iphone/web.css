@@ -2,3 +2,22 @@
 #iphone-help summary{display:list-item;cursor:pointer;min-height:44px;padding:12px 0;font-weight:700}
 #iphone-help p{margin:0;padding:0 0 10px}#iphone-offline{font-weight:700}
 body{padding-bottom:env(safe-area-inset-bottom)} #app [hidden]{display:none!important}
+
+
+/* Match the Android search panel; replace the legacy blue footer and glow. */
+.site-footer {
+  background: #123a40;
+  color: #f7fbf9;
+  border-top-color: transparent;
+  box-shadow: none;
+}
+.site-footer::before { content: none; }
+.site-footer a,
+.site-footer .footer-brand p,
+.site-footer .footer-col h4,
+.site-footer .footer-bottom { color: #e2f1ec; }
+.site-footer a:focus-visible { outline: 2px solid #ffc175; outline-offset: 3px; }
+@media (max-width: 900px) {
+  body { padding-bottom: 0; }
+  .site-footer { padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
+}
