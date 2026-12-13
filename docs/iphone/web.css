@@ -1,0 +1,4 @@
+#iphone-help{background:#e5efeb;color:#113e38;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left));padding-top:env(safe-area-inset-top);font:500 15px/1.45 system-ui,-apple-system,sans-serif}
+#iphone-help summary{display:list-item;cursor:pointer;min-height:44px;padding:12px 0;font-weight:700}
+#iphone-help p{margin:0;padding:0 0 10px}#iphone-offline{font-weight:700}
+body{padding-bottom:env(safe-area-inset-bottom)} #app [hidden]{display:none!important}

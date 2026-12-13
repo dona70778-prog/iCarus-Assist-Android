@@ -4,6 +4,8 @@
 
 **iCarus Assist** è un’app Android in italiano per consultare codici di errore, manuali e riferimenti tecnici di caldaie, scaldacqua e alcune gamme di pompe di calore. Pensata per chi fa assistenza e manutenzione, parte da un’esigenza pratica: quando sul display compare un codice, trovare il suo significato per il modello esatto senza sfogliare il manuale sbagliato.
 
+**[Apri iCarus Assist su iPhone](https://dona70778-prog.github.io/iCarus-Assist-Android/iphone/)** · In Safari scegli **Condividi → Aggiungi alla schermata Home**. Al primo avvio, apri «iPhone · installazione e offline» e attendi che il catalogo sia pronto anche senza rete. I PDF si aprono nel browser online; su iPhone puoi incollare il testo della targhetta, mentre lo scanner fotografico nativo resta nell'app Android.
+
 **[Scarica l’APK per Android](https://github.com/dona70778-prog/iCarus-Assist-Android/releases/latest)** · [Cronologia dei rilasci](https://github.com/dona70778-prog/iCarus-Assist-Android/releases) · [Audit del catalogo](docs/catalogo-audit-2026-12-10.md)
 
 **English overview.** iCarus Assist is an Android app for service technicians. Look up fault codes by brand and model, scan equipment nameplates on-device, and find manufacturer manuals for boilers, water heaters, and selected heat pumps. [Read the full English guide](README.en.md).
