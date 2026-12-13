@@ -4,7 +4,15 @@
 
 **iCarus Assist** is an Italian-language Android app for looking up fault codes, manuals, and technical references for boilers, water heaters, and selected heat pump ranges. It is designed for service and maintenance work: when a code appears on the display, you can look up what it means for that exact model without searching through the wrong manual.
 
-[Download the latest APK](https://github.com/dona70778-prog/iCarus-Assist-Android/releases/latest) · [Release history](https://github.com/dona70778-prog/iCarus-Assist-Android/releases) · [Catalog audit (Italian)](docs/catalogo-audit-2026-12-10.md)
+**[Download the Android APK](https://github.com/dona70778-prog/iCarus-Assist-Android/releases/latest)** · [Release history](https://github.com/dona70778-prog/iCarus-Assist-Android/releases) · [Catalog audit (Italian)](docs/catalogo-audit-2026-12-10.md)
+
+## A look inside the app
+
+| Home and search | Nameplate scanner | Technical manuals |
+| :---: | :---: | :---: |
+| <img src="docs/schermate/home.png" width="220" alt="iCarus Assist home screen with fault-code search and shortcuts"> | <img src="docs/schermate/targhetta.png" width="220" alt="Nameplate scanner with framing guide and camera and gallery buttons"> | <img src="docs/schermate/manuali.png" width="220" alt="Manuals catalog with data sheets and links to official sources"> |
+
+*Previews of the 3.4.127 interface in Italian, with no real nameplate photos.*
 
 ## What you can do
 

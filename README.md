@@ -4,7 +4,15 @@
 
 **iCarus Assist** è un’app Android in italiano per consultare codici di errore, manuali e riferimenti tecnici di caldaie, scaldacqua e alcune gamme di pompe di calore. Pensata per chi fa assistenza e manutenzione, parte da un’esigenza pratica: quando sul display compare un codice, trovare il suo significato per il modello esatto senza sfogliare il manuale sbagliato.
 
-[Scarica l’APK dell’ultima versione](https://github.com/dona70778-prog/iCarus-Assist-Android/releases/latest) · [Cronologia dei rilasci](https://github.com/dona70778-prog/iCarus-Assist-Android/releases) · [Audit del catalogo](docs/catalogo-audit-2026-12-10.md)
+**[Scarica l’APK per Android](https://github.com/dona70778-prog/iCarus-Assist-Android/releases/latest)** · [Cronologia dei rilasci](https://github.com/dona70778-prog/iCarus-Assist-Android/releases) · [Audit del catalogo](docs/catalogo-audit-2026-12-10.md)
+
+## Dentro l’app
+
+| Home e ricerca | Scanner targhetta | Manuali tecnici |
+| :---: | :---: | :---: |
+| <img src="docs/schermate/home.png" width="220" alt="Home di iCarus Assist con la ricerca per codice e gli strumenti rapidi"> | <img src="docs/schermate/targhetta.png" width="220" alt="Scanner targhetta con guida e pulsanti Scatta foto e Galleria"> | <img src="docs/schermate/manuali.png" width="220" alt="Catalogo manuali con schede tecniche e link alle fonti ufficiali"> |
+
+*Anteprime dell’interfaccia 3.4.127, senza foto di targhette reali.*
 
 ## Cosa puoi fare
 
