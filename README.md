@@ -6,6 +6,8 @@
 
 **[Scarica l’APK per Android](https://github.com/dona70778-prog/iCarus-Assist-Android/releases/latest)** · [Cronologia dei rilasci](https://github.com/dona70778-prog/iCarus-Assist-Android/releases) · [Audit del catalogo](docs/catalogo-audit-2026-12-10.md)
 
+**English overview.** iCarus Assist is an Android app for service technicians. Look up fault codes by brand and model, scan equipment nameplates on-device, and find manufacturer manuals for boilers, water heaters, and selected heat pumps. [Read the full English guide](README.en.md).
+
 ## Dentro l’app
 
 | Home e ricerca | Scanner targhetta | Manuali tecnici |
