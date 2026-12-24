@@ -1,6 +1,1765 @@
 window.CARM_EXTRA = {
   "verifiedCatalog": [
     {
+      "brand": "ELM Leblanc",
+      "models": [
+        "NGVA24-3R"
+      ],
+      "docs": [
+        {
+          "titolo": "NGVA24-3R — installazione 6720611688 (IT, 2007)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6720611688"
+        }
+      ],
+      "codeSource": "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6720611688",
+      "rows": [
+        [
+          "A8",
+          40,
+          "Comunicazione con il modulo CAN-BUS assente",
+          2
+        ],
+        [
+          "AC",
+          40,
+          "Comunicazione fra regolazione climatica e scheda assente",
+          2
+        ],
+        [
+          "b1",
+          40,
+          "Chiave di codifica non riconosciuta",
+          3
+        ],
+        [
+          "CC",
+          40,
+          "Interruzione del sensore esterno TA 211E",
+          2
+        ],
+        [
+          "d3",
+          40,
+          "Contatto 8-9 aperto",
+          2
+        ],
+        [
+          "E2",
+          40,
+          "NTC del riscaldamento interrotta o in corto",
+          2
+        ],
+        [
+          "E9",
+          40,
+          "È intervenuta la protezione di limite temperatura",
+          3
+        ],
+        [
+          "EA",
+          40,
+          "Assenza di corrente di ionizzazione",
+          3
+        ],
+        [
+          "F0",
+          40,
+          "Anomalia del circuito elettronico",
+          3
+        ],
+        [
+          "F7",
+          40,
+          "Corrente di ionizzazione insufficiente",
+          3
+        ],
+        [
+          "FA",
+          40,
+          "Rilevata ionizzazione anche dopo spegnimento bruciatore",
+          3
+        ],
+        [
+          "Fd",
+          40,
+          "Premuto erroneamente il comando di sblocco",
+          1
+        ],
+        [
+          "C1",
+          40,
+          "Contatto del pressostato estrattore aperto durante il funzionamento",
+          3
+        ],
+        [
+          "C4",
+          40,
+          "Contatto pressostato estrattore che non si apre",
+          3
+        ],
+        [
+          "C6",
+          40,
+          "Contatto pressostato non chiuso",
+          3
+        ],
+        [
+          "A7",
+          40,
+          "NTC acqua sanitaria interrotta o in corto",
+          2
+        ],
+        [
+          "AA",
+          40,
+          "Differenza termica eccessiva fra mandata e uscita sanitaria",
+          2
+        ],
+        [
+          "C7",
+          40,
+          "Nessun segnale funzionale dalla modulazione estrattore",
+          3
+        ],
+        [
+          "CA",
+          40,
+          "Velocità del flussostato sanitario troppo elevata",
+          2
+        ],
+        [
+          "E4",
+          40,
+          "Sonda ingresso acqua fredda opzionale in corto o interrotta",
+          2
+        ]
+      ],
+      "newModels": [
+        [
+          "NGVA24-3R",
+          "Caldaia tradizionale, camera stagna",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale 6720611688-2 I (04.07)."
+        ]
+      ]
+    },
+    {
+      "brand": "ELM Leblanc",
+      "models": [
+        "NGVA24-3H",
+        "NGLA24-3H",
+        "NGVS24-3H",
+        "NGLS24-3H"
+      ],
+      "docs": [
+        {
+          "titolo": "NGVA/NGLA/NGVS/NGLS24-3H — installazione 6720611689 (IT, 2001)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6720611689"
+        }
+      ],
+      "codeSource": "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6720611689",
+      "rows": [
+        [
+          "A8",
+          50,
+          "Comunicazione con il modulo CAN-BUS assente",
+          2
+        ],
+        [
+          "AC",
+          50,
+          "Comunicazione fra regolazione climatica e scheda assente",
+          2
+        ],
+        [
+          "b1",
+          50,
+          "Chiave di codifica non riconosciuta",
+          3
+        ],
+        [
+          "Ad",
+          50,
+          "NTC accumulo interrotta o in corto",
+          2
+        ],
+        [
+          "CC",
+          51,
+          "Interruzione del sensore esterno TA 211E",
+          2
+        ],
+        [
+          "d3",
+          51,
+          "Contatto 8-9 aperto",
+          2
+        ],
+        [
+          "E2",
+          51,
+          "NTC del riscaldamento interrotta o in corto",
+          2
+        ],
+        [
+          "E9",
+          51,
+          "È intervenuta la protezione di limite temperatura",
+          3
+        ],
+        [
+          "EA",
+          51,
+          "Assenza di corrente di ionizzazione",
+          3
+        ],
+        [
+          "F0",
+          51,
+          "Anomalia del circuito elettronico",
+          3
+        ],
+        [
+          "F7",
+          51,
+          "Corrente di ionizzazione insufficiente",
+          3
+        ],
+        [
+          "FA",
+          51,
+          "Rilevata ionizzazione anche dopo spegnimento bruciatore",
+          3
+        ],
+        [
+          "Fd",
+          51,
+          "Premuto erroneamente il comando di sblocco",
+          1
+        ]
+      ],
+      "newModels": [
+        [
+          "NGVA24-3H",
+          "Caldaia tradizionale, camera stagna",
+          "Gas (verificare targhetta)",
+          "",
+          "Edizione 6720611689-4 I (06.01); varianti da targhetta."
+        ],
+        [
+          "NGLA24-3H",
+          "Caldaia tradizionale, camera aperta",
+          "Gas (verificare targhetta)",
+          "",
+          "Edizione 6720611689-4 I (06.01); varianti da targhetta."
+        ],
+        [
+          "NGVS24-3H",
+          "Caldaia tradizionale, camera stagna",
+          "Gas (verificare targhetta)",
+          "",
+          "Edizione 6720611689-4 I (06.01); varianti da targhetta."
+        ],
+        [
+          "NGLS24-3H",
+          "Caldaia tradizionale, camera aperta",
+          "Gas (verificare targhetta)",
+          "",
+          "Edizione 6720611689-4 I (06.01); varianti da targhetta."
+        ]
+      ]
+    },
+    {
+      "brand": "ELM Leblanc",
+      "models": [
+        "NGVA24-3H",
+        "NGVS24-3H"
+      ],
+      "docs": [
+        {
+          "titolo": "NGVA/NGLA/NGVS/NGLS24-3H — installazione 6720611689 (IT, 2001)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6720611689"
+        }
+      ],
+      "codeSource": "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6720611689",
+      "rows": [
+        [
+          "C1",
+          50,
+          "Contatto del pressostato estrattore aperto durante il funzionamento",
+          3
+        ],
+        [
+          "C4",
+          50,
+          "Contatto pressostato estrattore che non si apre",
+          3
+        ],
+        [
+          "C6",
+          50,
+          "Contatto pressostato non chiuso",
+          3
+        ],
+        [
+          "C7",
+          51,
+          "Segnale dalla modulazione estrattore assente",
+          3
+        ]
+      ]
+    },
+    {
+      "brand": "ELM Leblanc",
+      "models": [
+        "NGLA24-3H",
+        "NGLS24-3H"
+      ],
+      "docs": [
+        {
+          "titolo": "NGVA/NGLA/NGVS/NGLS24-3H — installazione 6720611689 (IT, 2001)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6720611689"
+        }
+      ],
+      "codeSource": "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6720611689",
+      "rows": [
+        [
+          "A3",
+          50,
+          "Sonda controllo fumi del rompitiraggio interrotta o in corto",
+          3
+        ],
+        [
+          "A4",
+          50,
+          "Rilevata fuoriuscita di fumi al rompitiraggio",
+          3
+        ]
+      ]
+    },
+    {
+      "brand": "ELM Leblanc",
+      "models": [
+        "NGVA24-3H",
+        "NGLA24-3H"
+      ],
+      "docs": [
+        {
+          "titolo": "NGVA/NGLA/NGVS/NGLS24-3H — installazione 6720611689 (IT, 2001)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6720611689"
+        }
+      ],
+      "codeSource": "https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6720611689",
+      "rows": [
+        [
+          "A7",
+          50,
+          "NTC acqua sanitaria interrotta o in corto",
+          2
+        ],
+        [
+          "AA",
+          50,
+          "Differenza termica eccessiva fra mandata e uscita sanitaria",
+          2
+        ],
+        [
+          "CA",
+          51,
+          "Velocità flussostato sanitario troppo elevata",
+          2
+        ],
+        [
+          "E4",
+          51,
+          "Sonda ingresso acqua fredda opzionale in corto o interrotta",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "Saunier Duval",
+      "models": [
+        "Thema C 25 E",
+        "Thema C 25 EV",
+        "Thema C AS 16 E",
+        "Thema C AS 16 EV",
+        "Thema C AS 25 E",
+        "Thema C AS 25 EV"
+      ],
+      "docs": [
+        {
+          "titolo": "Thema 16/25 C e F — installazione/uso (FR, 2006)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.saunierduval.fr/france/download/les-anciennes-documentations/thema-notice-installation-et-utilisation-4000140796-04-03-2006-293731.pdf"
+        }
+      ],
+      "codeSource": "https://www.saunierduval.fr/france/download/les-anciennes-documentations/thema-notice-installation-et-utilisation-4000140796-04-03-2006-293731.pdf",
+      "rows": [
+        [
+          "F1",
+          44,
+          "Blocco associato a interruzione alimentazione gas",
+          3
+        ],
+        [
+          "F2",
+          44,
+          "Intervento sicurezza riflusso fumi da camino",
+          3
+        ],
+        [
+          "F3",
+          44,
+          "Intervento sicurezza riflusso fumi da camino",
+          3
+        ]
+      ],
+      "newModels": [
+        [
+          "Thema C 25 E",
+          "Caldaia tradizionale, camera aperta",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale FR 4000140796, ed. 04/03/2006; non assimilare a ThemaFast Condens."
+        ],
+        [
+          "Thema C 25 EV",
+          "Caldaia tradizionale, camera aperta",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale FR 4000140796, ed. 04/03/2006; non assimilare a ThemaFast Condens."
+        ],
+        [
+          "Thema C AS 16 E",
+          "Caldaia tradizionale, camera aperta",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale FR 4000140796, ed. 04/03/2006; non assimilare a ThemaFast Condens."
+        ],
+        [
+          "Thema C AS 16 EV",
+          "Caldaia tradizionale, camera aperta",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale FR 4000140796, ed. 04/03/2006; non assimilare a ThemaFast Condens."
+        ],
+        [
+          "Thema C AS 25 E",
+          "Caldaia tradizionale, camera aperta",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale FR 4000140796, ed. 04/03/2006; non assimilare a ThemaFast Condens."
+        ],
+        [
+          "Thema C AS 25 EV",
+          "Caldaia tradizionale, camera aperta",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale FR 4000140796, ed. 04/03/2006; non assimilare a ThemaFast Condens."
+        ]
+      ]
+    },
+    {
+      "brand": "Saunier Duval",
+      "models": [
+        "Thema F 25 E",
+        "Thema F 25 E S.AR",
+        "Thema F AS 25 E"
+      ],
+      "docs": [
+        {
+          "titolo": "Thema 16/25 C e F — installazione/uso (FR, 2006)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.saunierduval.fr/france/download/les-anciennes-documentations/thema-notice-installation-et-utilisation-4000140796-04-03-2006-293731.pdf"
+        }
+      ],
+      "codeSource": "https://www.saunierduval.fr/france/download/les-anciennes-documentations/thema-notice-installation-et-utilisation-4000140796-04-03-2006-293731.pdf",
+      "rows": [
+        [
+          "F1",
+          44,
+          "Blocco associato a interruzione alimentazione gas",
+          3
+        ],
+        [
+          "F2",
+          44,
+          "Sicurezza su aspirazione aria/evacuazione fumi",
+          3
+        ]
+      ],
+      "newModels": [
+        [
+          "Thema F 25 E",
+          "Caldaia tradizionale, camera stagna",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale FR 4000140796, ed. 04/03/2006; non assimilare alle versioni C."
+        ],
+        [
+          "Thema F 25 E S.AR",
+          "Caldaia tradizionale, camera stagna",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale FR 4000140796, ed. 04/03/2006; non assimilare alle versioni C."
+        ],
+        [
+          "Thema F AS 25 E",
+          "Caldaia tradizionale, camera stagna",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale FR 4000140796, ed. 04/03/2006; non assimilare alle versioni C."
+        ]
+      ]
+    },
+    {
+      "brand": "Vaillant",
+      "models": [
+        "atmoTEC exclusiv VMW IT 274/4-7"
+      ],
+      "docs": [
+        {
+          "titolo": "atmoTEC exclusiv VMW IT 274/4-7 — manuale tecnico (IT, 2011)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://supporto.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/murali-standard-2/installazione-atmotec-2011-313174.pdf"
+        }
+      ],
+      "codeSource": "https://supporto.vaillant.it/downloads/vgoa-vaillant-it-doc/istruzioni-installazione/murali-standard-2/installazione-atmotec-2011-313174.pdf",
+      "rows": [
+        [
+          "F.0",
+          46,
+          "Circuito sonda mandata interrotto",
+          2
+        ],
+        [
+          "F.1",
+          46,
+          "Circuito sonda ritorno interrotto",
+          2
+        ],
+        [
+          "F.2",
+          46,
+          "Circuito sonda uscita ACS interrotto",
+          2
+        ],
+        [
+          "F.3",
+          46,
+          "Circuito sonda bollitore/avviamento a caldo interrotto",
+          2
+        ],
+        [
+          "F.22",
+          46,
+          "Protezione per funzionamento senza acqua",
+          3
+        ],
+        [
+          "F.23",
+          46,
+          "Differenza termica mandata-ritorno eccessiva",
+          3
+        ],
+        [
+          "F.24",
+          46,
+          "Temperatura in aumento troppo rapida",
+          3
+        ],
+        [
+          "F.26",
+          46,
+          "Segnale motore passo-passo valvola gas non plausibile",
+          3
+        ],
+        [
+          "F.27",
+          46,
+          "Rilevamento fiamma nonostante assenza di comando gas",
+          3
+        ],
+        [
+          "F.28",
+          46,
+          "Tentativi di accensione non riusciti",
+          3
+        ],
+        [
+          "F.29",
+          46,
+          "Spegnimento fiamma in servizio, riaccensione non riuscita",
+          3
+        ],
+        [
+          "F.36",
+          46,
+          "Rilevata fuoriuscita di fumi",
+          3
+        ],
+        [
+          "F.49",
+          46,
+          "Tensione eBUS insufficiente",
+          2
+        ],
+        [
+          "F.61",
+          46,
+          "Anomalia comando della valvola gas",
+          3
+        ],
+        [
+          "F.62",
+          46,
+          "Ritardo anomalo di chiusura valvola gas",
+          3
+        ],
+        [
+          "F.63",
+          46,
+          "Errore memoria EEPROM",
+          3
+        ],
+        [
+          "F.64",
+          46,
+          "Anomalia elettronica o sensori",
+          3
+        ]
+      ],
+      "newModels": [
+        [
+          "atmoTEC exclusiv VMW IT 274/4-7",
+          "Caldaia tradizionale, camera aperta",
+          "Metano G20",
+          "24",
+          "Modello italiano; potenza utile max riscaldamento 24 kW (80/60). Manuale 0020055061_02."
+        ]
+      ]
+    },
+    {
+      "brand": "Immergas",
+      "models": [
+        "EOLO Star 24 kW"
+      ],
+      "docs": [
+        {
+          "titolo": "EOLO Star 24 kW — documentazione tecnica (IT, 2008)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://webdav.immergas.com/webdav.usr/ro-guest/service.ba1811242196b1998c8d6ce2196f2a12/PdfImmergas/Schede%20Tecniche/ST_3.019478.pdf"
+        }
+      ],
+      "codeSource": "https://webdav.immergas.com/webdav.usr/ro-guest/service.ba1811242196b1998c8d6ce2196f2a12/PdfImmergas/Schede%20Tecniche/ST_3.019478.pdf",
+      "rows": [
+        [
+          "01",
+          34,
+          "Accensione non riuscita",
+          3
+        ],
+        [
+          "02",
+          34,
+          "Intervento protezione termica o anomalia controllo fiamma",
+          3
+        ],
+        [
+          "04",
+          34,
+          "Anomalia contatti elettromeccanici",
+          3
+        ],
+        [
+          "05",
+          34,
+          "Anomalia NTC mandata",
+          2
+        ],
+        [
+          "06",
+          34,
+          "Anomalia NTC sanitaria",
+          2
+        ],
+        [
+          "10",
+          34,
+          "Pressione del circuito al di sotto del limite",
+          2
+        ],
+        [
+          "11",
+          34,
+          "Anomalia pressostato fumi",
+          3
+        ],
+        [
+          "20",
+          34,
+          "Rilevamento fiamma parassita",
+          3
+        ],
+        [
+          "27",
+          34,
+          "Circolazione acqua insufficiente",
+          3
+        ],
+        [
+          "28",
+          34,
+          "Trafila nel circuito sanitario",
+          2
+        ],
+        [
+          "31",
+          34,
+          "Comando remoto digitale assente o incompatibile",
+          2
+        ]
+      ],
+      "newModels": [
+        [
+          "EOLO Star 24 kW",
+          "Caldaia tradizionale, camera stagna",
+          "Gas (verificare targhetta)",
+          "",
+          "Documentazione tecnica STESKW ed. 12/08, codice prodotto 3.019478."
+        ]
+      ]
+    },
+    {
+      "brand": "Riello",
+      "models": [
+        "Family Aqua Condens 3.5 BIS"
+      ],
+      "docs": [
+        {
+          "titolo": "Family Aqua Condens 3.5 BIS — installatore (IT, 2013)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.riello.com/international/products/residential-boilers?action=download&id=20021509-74d13be948c4bc1e5c11b1a2f0f4543c"
+        }
+      ],
+      "codeSource": "https://www.riello.com/international/products/residential-boilers?action=download&id=20021509-74d13be948c4bc1e5c11b1a2f0f4543c",
+      "rows": [
+        [
+          "10",
+          36,
+          "Blocco per fiamma assente, definitivo",
+          3
+        ],
+        [
+          "11",
+          36,
+          "Rilevazione fiamma parassita, temporaneo",
+          3
+        ],
+        [
+          "13",
+          36,
+          "Pressione gas ingresso sotto soglia, temporaneo",
+          3
+        ],
+        [
+          "14",
+          36,
+          "Pressione gas ingresso sotto soglia, definitivo",
+          3
+        ],
+        [
+          "20",
+          36,
+          "Protezione termostato limite, definitivo",
+          3
+        ],
+        [
+          "21",
+          36,
+          "Cortocircuito sonda fumi",
+          3
+        ],
+        [
+          "24",
+          36,
+          "Sonda mandata a temperatura limite, definitivo",
+          3
+        ],
+        [
+          "25",
+          36,
+          "Sonda mandata a temperatura limite, temporaneo",
+          2
+        ],
+        [
+          "26",
+          36,
+          "Sonda ritorno a temperatura limite, definitivo",
+          3
+        ],
+        [
+          "27",
+          36,
+          "Sonda ritorno a temperatura limite, temporaneo",
+          2
+        ],
+        [
+          "28",
+          36,
+          "Differenza tra sonde ritorno e mandata, blocco",
+          3
+        ],
+        [
+          "29",
+          36,
+          "Temperatura fumi oltre soglia",
+          3
+        ],
+        [
+          "34",
+          36,
+          "Anomalia ventilatore all’avvio",
+          3
+        ],
+        [
+          "37",
+          36,
+          "Ventilatore a giri elevati in funzione",
+          3
+        ],
+        [
+          "40",
+          36,
+          "Pressione circuito insufficiente, definitivo",
+          3
+        ],
+        [
+          "41",
+          36,
+          "Pressione circuito insufficiente, temporaneo",
+          2
+        ],
+        [
+          "42",
+          36,
+          "Anomalia trasduttore pressione acqua",
+          3
+        ],
+        [
+          "60",
+          36,
+          "Anomalia sonda sanitaria, indicata in stand-by",
+          2
+        ],
+        [
+          "70",
+          36,
+          "Sonda primario con circuito aperto o corto",
+          3
+        ],
+        [
+          "71",
+          36,
+          "Eccessiva temperatura rilevata in mandata",
+          2
+        ],
+        [
+          "72",
+          36,
+          "Sonda ritorno con circuito aperto o corto",
+          3
+        ],
+        [
+          "75",
+          36,
+          "Sonda riscaldamento secondo impianto assente",
+          2
+        ],
+        [
+          "77",
+          36,
+          "Intervento termostato bassa temperatura",
+          2
+        ],
+        [
+          "78",
+          36,
+          "Differenza mandata/ritorno, temporaneo",
+          2
+        ],
+        [
+          "79",
+          36,
+          "Differenza mandata/ritorno, definitivo",
+          3
+        ],
+        [
+          "91",
+          36,
+          "Richiesta pulizia scambiatore primario",
+          1
+        ],
+        [
+          "J0",
+          36,
+          "Comunicazione interfaccia-scheda principale assente",
+          2
+        ],
+        [
+          "J1",
+          36,
+          "Comunicazione con comando remoto assente",
+          2
+        ]
+      ],
+      "newModels": [
+        [
+          "Family Aqua Condens 3.5 BIS",
+          "Caldaia a condensazione",
+          "Metano/GPL (con kit)",
+          "",
+          "20021509; manuale 20068860 rev. 0 del 06/2013."
+        ]
+      ]
+    },
+    {
+      "brand": "Sylber",
+      "models": [
+        "Style Condensing 25 S",
+        "Style Condensing 29 S"
+      ],
+      "docs": [
+        {
+          "titolo": "Style Condensing 25 S / 29 S — istruzioni utente (IT, 2016)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.sylber.it/prodotti/caldaie-residenziali?action=download&id=20102090-0c629ed13a22e4b6cbb72beb24e723a5"
+        }
+      ],
+      "codeSource": "https://www.sylber.it/prodotti/caldaie-residenziali?action=download&id=20102090-0c629ed13a22e4b6cbb72beb24e723a5",
+      "rows": [
+        [
+          "A01",
+          11,
+          "Blocco del controllo fiamma o anomalia elettronica ACF",
+          3
+        ],
+        [
+          "A02",
+          11,
+          "Intervento termostato limite",
+          3
+        ],
+        [
+          "A03",
+          11,
+          "Segnale tachimetrico ventilatore anomalo",
+          3
+        ],
+        [
+          "A04",
+          11,
+          "Intervento pressostato acqua",
+          3
+        ],
+        [
+          "A06",
+          11,
+          "Guasto NTC acqua sanitaria",
+          2
+        ],
+        [
+          "A07",
+          11,
+          "Sonda mandata guasta, sovratemperatura o differenza mandata-ritorno",
+          3
+        ],
+        [
+          "A08",
+          11,
+          "Sonda ritorno guasta, sovratemperatura o differenza ritorno-mandata",
+          3
+        ],
+        [
+          "A09",
+          11,
+          "Richiesta pulizia scambiatore oppure problema/sovratemperatura NTC fumi",
+          3
+        ],
+        [
+          "A11",
+          11,
+          "Rilevazione fiamma parassita",
+          3
+        ],
+        [
+          "A77",
+          11,
+          "Intervento termostato impianto bassa temperatura",
+          2
+        ]
+      ],
+      "newModels": [
+        [
+          "Style Condensing 25 S",
+          "Caldaia a condensazione",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale storico per le esatte varianti S, non per Style 25 K/C."
+        ],
+        [
+          "Style Condensing 29 S",
+          "Caldaia a condensazione",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale storico per le esatte varianti S, non per Style 25 K/C."
+        ]
+      ]
+    },
+    {
+      "brand": "Biasi",
+      "models": [
+        "Riva Compact HE MK2 M96A.24SM/C",
+        "Riva Compact HE MK2 M96A.28SM/C",
+        "Riva Compact HE MK2 M96A.32SM/C"
+      ],
+      "docs": [
+        {
+          "titolo": "Riva Compact HE MK2 M96A — istruzioni (EN, 2008), spie a p. 3 stampata",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://biasi.co.uk/image/catalog/Website%20Manuals/Riva%20Compact%20HE%20M96A%20Manuals/Riva%20Compact%20HE%20M96A%20Combi%20User%20Manual%20Dec%202008.pdf"
+        }
+      ],
+      "codeSource": "https://biasi.co.uk/image/catalog/Website%20Manuals/Riva%20Compact%20HE%20M96A%20Manuals/Riva%20Compact%20HE%20M96A%20Combi%20User%20Manual%20Dec%202008.pdf",
+      "rows": [
+        [
+          "LED SPENTO / LAMPEGGIA / LAMPEGGIA",
+          7,
+          "Anomalia NTC temperatura riscaldamento",
+          2
+        ],
+        [
+          "LED SPENTO / LAMPEGGIA / ACCESO",
+          7,
+          "Anomalia NTC temperatura sanitaria",
+          2
+        ],
+        [
+          "LED ACCESO / LAMPEGGIA / SPENTO",
+          7,
+          "Anomalia NTC temperatura fumi",
+          3
+        ],
+        [
+          "LED LAMPEGGIA / ACCESO / SPENTO",
+          7,
+          "Circuito primario senza acqua o pressione troppo bassa",
+          3
+        ],
+        [
+          "LED ALTERNATO / ALTERNATO / ACCESO",
+          7,
+          "Circuito primario privo di flusso",
+          3
+        ],
+        [
+          "LED LAMPEGGIA / LAMPEGGIA / ACCESO",
+          7,
+          "Anomalia sensore pressione aria",
+          3
+        ],
+        [
+          "LED LAMPEGGIA / ACCESO / LAMPEGGIA",
+          7,
+          "Accensione bruciatore non riuscita",
+          3
+        ],
+        [
+          "LED ACCESO / LAMPEGGIA / LAMPEGGIA",
+          7,
+          "Blocco termostato sicurezza",
+          3
+        ],
+        [
+          "LED ACCESO / ACCESO / LAMPEGGIA",
+          7,
+          "Blocco protezione sonda fumi",
+          3
+        ],
+        [
+          "LED LAMPEGGIA / LAMPEGGIA / LAMPEGGIA",
+          7,
+          "Anomalia riconoscimento fiamma",
+          3
+        ],
+        [
+          "LED SPENTO / LAMPEGGIA / SPENTO",
+          7,
+          "Altri guasti non specificati",
+          2
+        ],
+        [
+          "LED SPENTO / SPENTO / SPENTO",
+          7,
+          "Alimentazione assente oppure circuito elettronico difettoso",
+          3
+        ]
+      ],
+      "newModels": [
+        [
+          "Riva Compact HE MK2 M96A.24SM/C",
+          "Caldaia a condensazione",
+          "Gas (verificare targhetta)",
+          "",
+          "Edizione UK dicembre 2008; leggere le tre spie da sinistra a destra, senza confondere la spia di blocco separata."
+        ],
+        [
+          "Riva Compact HE MK2 M96A.28SM/C",
+          "Caldaia a condensazione",
+          "Gas (verificare targhetta)",
+          "",
+          "Edizione UK dicembre 2008; leggere le tre spie da sinistra a destra, senza confondere la spia di blocco separata."
+        ],
+        [
+          "Riva Compact HE MK2 M96A.32SM/C",
+          "Caldaia a condensazione",
+          "Gas (verificare targhetta)",
+          "",
+          "Edizione UK dicembre 2008; leggere le tre spie da sinistra a destra, senza confondere la spia di blocco separata."
+        ]
+      ]
+    },
+    {
+      "brand": "Savio",
+      "models": [
+        "SuperEvoTre E 24SV",
+        "SuperEvoTre E 28SV"
+      ],
+      "docs": [
+        {
+          "titolo": "SuperEvoTre E SV — manuale tecnico (IT)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.saviocaldaie.it/images/pdf/libretti-istruzioni/Libretto_isrtuzioni_Superevotre_E_SV_1796224681.pdf"
+        }
+      ],
+      "codeSource": "https://www.saviocaldaie.it/images/pdf/libretti-istruzioni/Libretto_isrtuzioni_Superevotre_E_SV_1796224681.pdf",
+      "rows": [
+        [
+          "E01",
+          7,
+          "Protezione per mancata accensione (icona mano)",
+          3
+        ],
+        [
+          "E02",
+          7,
+          "Blocco termostato sicurezza (icona mano)",
+          3
+        ],
+        [
+          "E03",
+          7,
+          "Blocco generico (icona mano)",
+          3
+        ],
+        [
+          "E10",
+          7,
+          "Intervento sonda fumi, blocco (icona mano)",
+          3
+        ],
+        [
+          "E11",
+          7,
+          "Fiamma parassita (icona mano)",
+          3
+        ],
+        [
+          "E14",
+          7,
+          "Anomalia pompa (icona mano)",
+          3
+        ],
+        [
+          "E04",
+          7,
+          "Circolazione pompa assente o pressione insufficiente (icona chiave)",
+          3
+        ],
+        [
+          "E05",
+          7,
+          "Anomalia ventilatore, sensore pressione fumi o scarico condensa (icona chiave)",
+          3
+        ],
+        [
+          "E06",
+          7,
+          "Guasto NTC riscaldamento (icona chiave)",
+          2
+        ],
+        [
+          "E07",
+          7,
+          "Guasto NTC sanitaria (icona chiave)",
+          2
+        ],
+        [
+          "E08",
+          7,
+          "Guasto NTC esterna (icona chiave)",
+          2
+        ],
+        [
+          "E09",
+          7,
+          "Interruzione NTC fumi (icona chiave)",
+          3
+        ]
+      ],
+      "newModels": [
+        [
+          "SuperEvoTre E 24SV",
+          "Caldaia a condensazione",
+          "Metano/Propano",
+          "",
+          "M296.24SVX / M296.28SVX; libretto 1796224681, versione di transizione (non la vecchia Super Parva)."
+        ],
+        [
+          "SuperEvoTre E 28SV",
+          "Caldaia a condensazione",
+          "Metano/Propano",
+          "",
+          "M296.24SVX / M296.28SVX; libretto 1796224681, versione di transizione (non la vecchia Super Parva)."
+        ]
+      ]
+    },
+    {
+      "brand": "Hermann Saunier Duval",
+      "models": [
+        "Thema 4 25 E (H-IT)",
+        "Thema 4 25 E (P-IT)",
+        "Thema 4 30 E (H-IT)"
+      ],
+      "docs": [
+        {
+          "titolo": "Thema 4 E — istruzioni utente (IT)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.hermann-saunierduval.it/downloads/documentazione-1/istruzioni-uso/murali-standard/thema-4-e-uso-0020195970-01-772666.pdf"
+        }
+      ],
+      "codeSource": "https://www.hermann-saunierduval.it/downloads/documentazione-1/istruzioni-uso/murali-standard/thema-4-e-uso-0020195970-01-772666.pdf",
+      "rows": [
+        [
+          "F.22",
+          17,
+          "Pressione circuito riscaldamento insufficiente",
+          2
+        ],
+        [
+          "F.28",
+          17,
+          "Tentativi di accensione non riusciti",
+          3
+        ],
+        [
+          "F.36",
+          17,
+          "Anomalia evacuazione fumi",
+          3
+        ]
+      ],
+      "newModels": [
+        [
+          "Thema 4 25 E (H-IT)",
+          "Caldaia tradizionale, camera aperta",
+          "Gas secondo targhetta",
+          "",
+          "Manuale 0020195970_01, non Thema Condens."
+        ],
+        [
+          "Thema 4 25 E (P-IT)",
+          "Caldaia tradizionale, camera aperta",
+          "Gas secondo targhetta",
+          "",
+          "Manuale 0020195970_01, non Thema Condens."
+        ],
+        [
+          "Thema 4 30 E (H-IT)",
+          "Caldaia tradizionale, camera aperta",
+          "Gas secondo targhetta",
+          "",
+          "Manuale 0020195970_01, non Thema Condens."
+        ]
+      ]
+    },
+    {
+      "brand": "Baxi",
+      "models": [
+        "Luna Duo-tec E 24 Mago",
+        "Luna Duo-tec E 33 Mago"
+      ],
+      "docs": [
+        {
+          "titolo": "Luna Duo-tec E 24/33 Mago — manuale 7721105 (IT, 2018)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://techarea.baxi.it/ws/manual/sku/7720031"
+        }
+      ],
+      "codeSource": "https://techarea.baxi.it/ws/manual/sku/7720031",
+      "rows": [
+        [
+          "E10",
+          6,
+          "Anomalia sonda esterna",
+          2
+        ],
+        [
+          "E20",
+          6,
+          "Anomalia NTC mandata",
+          2
+        ],
+        [
+          "E40",
+          6,
+          "Anomalia NTC ritorno",
+          2
+        ],
+        [
+          "E117",
+          6,
+          "Pressione idraulica sopra limite",
+          3
+        ],
+        [
+          "E118",
+          6,
+          "Pressione idraulica sotto limite",
+          2
+        ],
+        [
+          "E129",
+          6,
+          "Perdita fiamma durante accensione",
+          3
+        ],
+        [
+          "E133",
+          6,
+          "Accensione non riuscita dopo cinque tentativi",
+          3
+        ],
+        [
+          "E160",
+          7,
+          "Anomalia funzionamento ventilatore",
+          3
+        ]
+      ],
+      "newModels": [
+        [
+          "Luna Duo-tec E 24 Mago",
+          "Caldaia a condensazione",
+          "Metano/GPL",
+          "20",
+          "Manuale 7721105 (01-10/18); potenza utile max riscaldamento 80/60°C, ACS 24/33 kW."
+        ],
+        [
+          "Luna Duo-tec E 33 Mago",
+          "Caldaia a condensazione",
+          "Metano/GPL",
+          "28",
+          "Manuale 7721105 (01-10/18); potenza utile max riscaldamento 80/60°C, ACS 24/33 kW."
+        ]
+      ]
+    },
+    {
+      "brand": "Beretta",
+      "models": [
+        "Ciao e 24 C.A.I.",
+        "Ciao e 28 C.A.I."
+      ],
+      "newModels": [
+        [
+          "Ciao e 24 C.A.I.",
+          "Caldaia tradizionale, camera aperta",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale internazionale 20070755_0 del 06/2013; non assimilare alle Ciao prive di e."
+        ],
+        [
+          "Ciao e 28 C.A.I.",
+          "Caldaia tradizionale, camera aperta",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale internazionale 20070755_0 del 06/2013; non assimilare alle Ciao prive di e."
+        ]
+      ],
+      "docs": [
+        {
+          "titolo": "CIAO e 24/28 C.A.I. e C.S.I. — manuale 20070755_0 (EN/FR/ES/DE, 06/2013)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.berettaheating.com/international/products/residential-boilers?action=download&id=20070516-c6b9c4322ec0a2bf263a26211bde17e4"
+        }
+      ],
+      "codeSource": "https://www.berettaheating.com/international/products/residential-boilers?action=download&id=20070516-c6b9c4322ec0a2bf263a26211bde17e4",
+      "rows": [
+        [
+          "A01",
+          7,
+          "Blocco del controllo fiamma o guasto elettrico del relativo modulo",
+          3
+        ],
+        [
+          "A02",
+          7,
+          "Intervento termostato di limite",
+          3
+        ],
+        [
+          "A04",
+          7,
+          "Anomalia del pressostato acqua",
+          3
+        ],
+        [
+          "A06",
+          7,
+          "Sonda NTC acqua sanitaria in avaria",
+          2
+        ],
+        [
+          "A07",
+          7,
+          "Sonda NTC riscaldamento in avaria",
+          2
+        ],
+        [
+          "A11",
+          7,
+          "Segnale fiamma parassita",
+          3
+        ],
+        [
+          "A03",
+          7,
+          "Intervento del termostato dei fumi",
+          3
+        ]
+      ]
+    },
+    {
+      "brand": "Beretta",
+      "models": [
+        "Ciao e 24 C.S.I.",
+        "Ciao e 28 C.S.I."
+      ],
+      "newModels": [
+        [
+          "Ciao e 24 C.S.I.",
+          "Caldaia tradizionale, camera stagna",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale internazionale 20070755_0 del 06/2013; non assimilare alle Ciao prive di e."
+        ],
+        [
+          "Ciao e 28 C.S.I.",
+          "Caldaia tradizionale, camera stagna",
+          "Gas (verificare targhetta)",
+          "",
+          "Manuale internazionale 20070755_0 del 06/2013; non assimilare alle Ciao prive di e."
+        ]
+      ],
+      "docs": [
+        {
+          "titolo": "CIAO e 24/28 C.A.I. e C.S.I. — manuale 20070755_0 (EN/FR/ES/DE, 06/2013)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.berettaheating.com/international/products/residential-boilers?action=download&id=20070516-c6b9c4322ec0a2bf263a26211bde17e4"
+        }
+      ],
+      "codeSource": "https://www.berettaheating.com/international/products/residential-boilers?action=download&id=20070516-c6b9c4322ec0a2bf263a26211bde17e4",
+      "rows": [
+        [
+          "A01",
+          7,
+          "Blocco del controllo fiamma o guasto elettrico del relativo modulo",
+          3
+        ],
+        [
+          "A02",
+          7,
+          "Intervento termostato di limite",
+          3
+        ],
+        [
+          "A04",
+          7,
+          "Anomalia del pressostato acqua",
+          3
+        ],
+        [
+          "A06",
+          7,
+          "Sonda NTC acqua sanitaria in avaria",
+          2
+        ],
+        [
+          "A07",
+          7,
+          "Sonda NTC riscaldamento in avaria",
+          2
+        ],
+        [
+          "A11",
+          7,
+          "Segnale fiamma parassita",
+          3
+        ],
+        [
+          "A03",
+          7,
+          "Intervento del pressostato aria",
+          3
+        ]
+      ]
+    },
+    {
+      "brand": "Riello",
+      "newModels": [
+        [
+          "Start 25 KIS C10",
+          "Caldaia murale a condensazione",
+          "",
+          "",
+          "Versione combinata, codice prodotto 20232576 (catalogo italiano)."
+        ]
+      ],
+      "models": [
+        "Start 25 KIS C10"
+      ],
+      "docs": [
+        {
+          "titolo": "Start 25 KIS C10 – Manuale installatore e utente (IT/EN), 20232966 ed. 0 (07/2026)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.riello.it/catalogo/caldaie?action=download&id=20232576-63100ce1ffb27352e43ca13812ea5a9a"
+        }
+      ],
+      "codeSource": "https://www.riello.it/catalogo/caldaie?action=download&id=20232576-63100ce1ffb27352e43ca13812ea5a9a",
+      "rows": [
+        [
+          "A10",
+          13,
+          "Blocco: il codice può indicare mancata fiamma, condensa non evacuata o passaggio aria/fumi ostruito.",
+          3
+        ],
+        [
+          "A11",
+          13,
+          "Rilevato un segnale di fiamma inatteso; allarme transitorio.",
+          2
+        ],
+        [
+          "A20",
+          13,
+          "Intervento del limite di temperatura; blocco definitivo.",
+          3
+        ],
+        [
+          "A30",
+          13,
+          "Anomalia rilevata sul ventilatore; blocco definitivo.",
+          3
+        ],
+        [
+          "A40",
+          13,
+          "La pressione dell’acqua nell’impianto è insufficiente; blocco definitivo.",
+          3
+        ],
+        [
+          "A41",
+          13,
+          "La pressione dell’acqua nell’impianto è insufficiente; segnalazione transitoria.",
+          2
+        ],
+        [
+          "A42",
+          13,
+          "Anomalia del sensore di pressione dell’impianto; blocco definitivo.",
+          3
+        ],
+        [
+          "A58",
+          13,
+          "La caldaia rileva tensione di alimentazione troppo bassa; allarme transitorio.",
+          2
+        ],
+        [
+          "A59",
+          13,
+          "La caldaia rileva tensione di alimentazione troppo alta; allarme transitorio.",
+          2
+        ],
+        [
+          "A60",
+          13,
+          "Anomalia del sensore di temperatura dell’acqua sanitaria; allarme transitorio.",
+          2
+        ],
+        [
+          "A70",
+          13,
+          "Segnalazione relativa alla sonda di mandata: anomalia, sovratemperatura o differenza di temperatura con il ritorno.",
+          3
+        ],
+        [
+          "A80",
+          13,
+          "Segnalazione relativa alla sonda di ritorno: anomalia, sovratemperatura o differenza di temperatura con la mandata.",
+          3
+        ],
+        [
+          "A90",
+          13,
+          "Anomalia della sonda fumi; allarme transitorio.",
+          2
+        ],
+        [
+          "A91",
+          13,
+          "Segnalazione di manutenzione dello scambiatore primario.",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "Riello",
+      "newModels": [
+        [
+          "Start 25 KIS",
+          "Caldaia murale a condensazione",
+          "Metano",
+          "",
+          "Versione combinata, codice prodotto 20187404 (catalogo italiano)."
+        ]
+      ],
+      "models": [
+        "Start 25 KIS"
+      ],
+      "docs": [
+        {
+          "titolo": "Start 25 KIS – Manuale installatore e utente (IT/EN), 20200521 ed. 4 (02/2026)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.riello.it/catalogo/caldaie?action=download&id=20187404-50cde48023ea7a200f78538dae8fda65"
+        }
+      ],
+      "codeSource": "https://www.riello.it/catalogo/caldaie?action=download&id=20187404-50cde48023ea7a200f78538dae8fda65",
+      "rows": [
+        [
+          "A10",
+          14,
+          "Blocco: il codice può indicare mancata fiamma, condensa non evacuata o passaggio aria/fumi ostruito.",
+          3
+        ],
+        [
+          "A11",
+          14,
+          "Rilevato un segnale di fiamma inatteso; allarme transitorio.",
+          2
+        ],
+        [
+          "A20",
+          14,
+          "Intervento del limite di temperatura; blocco definitivo.",
+          3
+        ],
+        [
+          "A30",
+          14,
+          "Anomalia rilevata sul ventilatore; blocco definitivo.",
+          3
+        ],
+        [
+          "A40",
+          14,
+          "La pressione dell’acqua nell’impianto è insufficiente; blocco definitivo.",
+          3
+        ],
+        [
+          "A41",
+          14,
+          "La pressione dell’acqua nell’impianto è insufficiente; segnalazione transitoria.",
+          2
+        ],
+        [
+          "A42",
+          14,
+          "Anomalia del sensore di pressione dell’impianto; blocco definitivo.",
+          3
+        ],
+        [
+          "A58",
+          14,
+          "La caldaia rileva tensione di alimentazione troppo bassa; allarme transitorio.",
+          2
+        ],
+        [
+          "A59",
+          14,
+          "La caldaia rileva tensione di alimentazione troppo alta; allarme transitorio.",
+          2
+        ],
+        [
+          "A60",
+          14,
+          "Anomalia del sensore di temperatura dell’acqua sanitaria; allarme transitorio.",
+          2
+        ],
+        [
+          "A70",
+          14,
+          "Segnalazione relativa alla sonda di mandata: anomalia, sovratemperatura o differenza di temperatura con il ritorno.",
+          3
+        ],
+        [
+          "A80",
+          14,
+          "Segnalazione relativa alla sonda di ritorno: anomalia, sovratemperatura o differenza di temperatura con la mandata.",
+          3
+        ],
+        [
+          "A90",
+          14,
+          "Anomalia della sonda fumi; allarme transitorio.",
+          2
+        ],
+        [
+          "A91",
+          14,
+          "Segnalazione di manutenzione dello scambiatore primario.",
+          2
+        ]
+      ]
+    },
+    {
+      "brand": "Riello",
+      "docs": [
+        {
+          "titolo": "Family Condens KIS E – Scheda tecnica (IT)",
+          "tipo": "Scheda tecnica",
+          "pdf": "https://www.riello.it/catalogo/caldaie?action=download&id=31BB1PEERF-5a659e0427f4de0cb462c982044bd4c5#page=8"
+        }
+      ]
+    },
+    {
       "brand": "Ariston",
       "models": [
         "CLAS ONE 30"
@@ -569,6 +2328,252 @@ window.CARM_EXTRA = {
     }
   ],
   "brands": [
+    {
+      "nome": "Nova Florida",
+      "paese": "Italia",
+      "sito": "https://www.novaflorida.com/it/it",
+      "note": "Marchio Fondital; apparecchio non a condensazione, dichiarazione 16/06/2015.",
+      "logo": "assets/brand-logos/nova-florida.jpg",
+      "models": [
+        {
+          "nome": "Delfis CTN 24",
+          "tipo": "Caldaia tradizionale, camera aperta",
+          "combustibile": "Gas (verificare targhetta)",
+          "potenza": "22,07",
+          "note": "Marchio Fondital; apparecchio non a condensazione, dichiarazione 16/06/2015."
+        }
+      ],
+      "documents": [
+        {
+          "titolo": "Delfis Monotermica CTN 24 — IST 04 C 403-01 (IT, 2015)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.novaflorida.com/media/files/attachments/525_IST_DELFIS_MONO_ERP_IT.pdf"
+        }
+      ],
+      "codes": [
+        {
+          "codice": "E01",
+          "descrizione": "Blocco per assenza fiamma",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 3,
+          "modelli": [
+            "Delfis CTN 24"
+          ],
+          "fonte": "https://www.novaflorida.com/media/files/attachments/525_IST_DELFIS_MONO_ERP_IT.pdf#page=13"
+        },
+        {
+          "codice": "E02",
+          "descrizione": "Temperatura di mandata oltre limite",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 3,
+          "modelli": [
+            "Delfis CTN 24"
+          ],
+          "fonte": "https://www.novaflorida.com/media/files/attachments/525_IST_DELFIS_MONO_ERP_IT.pdf#page=13"
+        },
+        {
+          "codice": "E03",
+          "descrizione": "Protezione per anomalia evacuazione dei fumi",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 3,
+          "modelli": [
+            "Delfis CTN 24"
+          ],
+          "fonte": "https://www.novaflorida.com/media/files/attachments/525_IST_DELFIS_MONO_ERP_IT.pdf#page=13"
+        }
+      ]
+    },
+    {
+      "nome": "Weishaupt",
+      "paese": "Germania",
+      "sito": "https://www.weishaupt.it/",
+      "note": "Serie esatta WTC-A-S, manuale 83296208, 2015-03.",
+      "logo": "assets/brand-logos/weishaupt.svg",
+      "models": [
+        {
+          "nome": "WTC 15-A-S",
+          "tipo": "Caldaia a condensazione",
+          "combustibile": "Gas (verificare targhetta)",
+          "potenza": "",
+          "note": "Serie esatta WTC-A-S, manuale 83296208, 2015-03."
+        },
+        {
+          "nome": "WTC 25-A-S",
+          "tipo": "Caldaia a condensazione",
+          "combustibile": "Gas (verificare targhetta)",
+          "potenza": "",
+          "note": "Serie esatta WTC-A-S, manuale 83296208, 2015-03."
+        }
+      ],
+      "documents": [
+        {
+          "titolo": "WTC 15-A-S / WTC 25-A-S — manuale tecnico (IT, 2015)",
+          "tipo": "Manuale tecnico",
+          "pdf": "https://www.weishaupt.it/uploads/tx_weishaupt_documents/documents/83296208_03_15.pdf"
+        }
+      ],
+      "codes": [
+        {
+          "codice": "F11",
+          "descrizione": "Temperatura di mandata superiore a 105°C",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 3,
+          "modelli": [
+            "WTC 15-A-S",
+            "WTC 25-A-S"
+          ],
+          "fonte": "https://www.weishaupt.it/uploads/tx_weishaupt_documents/documents/83296208_03_15.pdf#page=84"
+        },
+        {
+          "codice": "F13",
+          "descrizione": "Temperatura fumi eccessiva",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 3,
+          "modelli": [
+            "WTC 15-A-S",
+            "WTC 25-A-S"
+          ],
+          "fonte": "https://www.weishaupt.it/uploads/tx_weishaupt_documents/documents/83296208_03_15.pdf#page=84"
+        },
+        {
+          "codice": "F15",
+          "descrizione": "Differenza eccessiva temperatura mandata-fumi",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 3,
+          "modelli": [
+            "WTC 15-A-S",
+            "WTC 25-A-S"
+          ],
+          "fonte": "https://www.weishaupt.it/uploads/tx_weishaupt_documents/documents/83296208_03_15.pdf#page=84"
+        },
+        {
+          "codice": "F21",
+          "descrizione": "Fiamma assente all’avvio",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 3,
+          "modelli": [
+            "WTC 15-A-S",
+            "WTC 25-A-S"
+          ],
+          "fonte": "https://www.weishaupt.it/uploads/tx_weishaupt_documents/documents/83296208_03_15.pdf#page=84"
+        },
+        {
+          "codice": "F23",
+          "descrizione": "Rilevazione fiamma simulata",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 3,
+          "modelli": [
+            "WTC 15-A-S",
+            "WTC 25-A-S"
+          ],
+          "fonte": "https://www.weishaupt.it/uploads/tx_weishaupt_documents/documents/83296208_03_15.pdf#page=84"
+        },
+        {
+          "codice": "F24",
+          "descrizione": "Arresto di emergenza per ingresso H2 chiuso",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 3,
+          "modelli": [
+            "WTC 15-A-S",
+            "WTC 25-A-S"
+          ],
+          "fonte": "https://www.weishaupt.it/uploads/tx_weishaupt_documents/documents/83296208_03_15.pdf#page=84"
+        },
+        {
+          "codice": "F30",
+          "descrizione": "Sonda mandata difettosa",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 2,
+          "modelli": [
+            "WTC 15-A-S",
+            "WTC 25-A-S"
+          ],
+          "fonte": "https://www.weishaupt.it/uploads/tx_weishaupt_documents/documents/83296208_03_15.pdf#page=84"
+        },
+        {
+          "codice": "W12",
+          "descrizione": "Avviso temperatura di mandata superiore a 95°C",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 2,
+          "modelli": [
+            "WTC 15-A-S",
+            "WTC 25-A-S"
+          ],
+          "fonte": "https://www.weishaupt.it/uploads/tx_weishaupt_documents/documents/83296208_03_15.pdf#page=82"
+        },
+        {
+          "codice": "W14",
+          "descrizione": "Aumento temperatura di mandata troppo rapido",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 2,
+          "modelli": [
+            "WTC 15-A-S",
+            "WTC 25-A-S"
+          ],
+          "fonte": "https://www.weishaupt.it/uploads/tx_weishaupt_documents/documents/83296208_03_15.pdf#page=82"
+        },
+        {
+          "codice": "W22",
+          "descrizione": "Perdita fiamma in esercizio",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 3,
+          "modelli": [
+            "WTC 15-A-S",
+            "WTC 25-A-S"
+          ],
+          "fonte": "https://www.weishaupt.it/uploads/tx_weishaupt_documents/documents/83296208_03_15.pdf#page=82"
+        },
+        {
+          "codice": "W33",
+          "descrizione": "Anomalia sonda esterna",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 2,
+          "modelli": [
+            "WTC 15-A-S",
+            "WTC 25-A-S"
+          ],
+          "fonte": "https://www.weishaupt.it/uploads/tx_weishaupt_documents/documents/83296208_03_15.pdf#page=82"
+        },
+        {
+          "codice": "W34",
+          "descrizione": "Anomalia sonda sanitaria",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 2,
+          "modelli": [
+            "WTC 15-A-S",
+            "WTC 25-A-S"
+          ],
+          "fonte": "https://www.weishaupt.it/uploads/tx_weishaupt_documents/documents/83296208_03_15.pdf#page=82"
+        },
+        {
+          "codice": "W42",
+          "descrizione": "Segnale pompa di circolazione assente",
+          "causa": "",
+          "soluzione": "Verificare il manuale del modello; rivolgersi a personale qualificato.",
+          "gravita": 2,
+          "modelli": [
+            "WTC 15-A-S",
+            "WTC 25-A-S"
+          ],
+          "fonte": "https://www.weishaupt.it/uploads/tx_weishaupt_documents/documents/83296208_03_15.pdf#page=82"
+        }
+      ]
+    },
     {
       "nome": "Robur",
       "paese": "Italia",

@@ -452,10 +452,7 @@ class _WebViewPageState extends State<WebViewPage> {
       PlatformException? lastError;
       for (var attempt = 0; attempt < 2; attempt++) {
         try {
-          recognizer ??= TextRecognizer(
-            script: TextRecognitionScript.latin,
-            // Opzioni per velocità: modello compatto se disponibile
-          );
+          recognizer ??= TextRecognizer(script: TextRecognitionScript.latin);
           final result = await recognizer!.processImage(
             InputImage.fromFilePath(filePath),
           ).timeout(const Duration(seconds: 30));
@@ -483,8 +480,8 @@ class _WebViewPageState extends State<WebViewPage> {
             try {
               await broken.close();
             } on PlatformException {
-            // ignore: empty_catches
-          }
+              // ignore: empty_catches
+            }
           }
           if (attempt == 1) rethrow;
         }
