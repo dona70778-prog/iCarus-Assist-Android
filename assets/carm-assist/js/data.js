@@ -12701,7 +12701,7 @@ const BOSCH_THERM4000S_CODES = [
       rows.forEach(function (row) {
         target.codici.push(c(row[0], row[2],
           batch.brand === "Vaillant" ? "Tabella comune: significato valido se il codice compare sul modello indicato." : "",
-          "Consultare il manuale del modello; per gli interventi rivolgersi all\u2019assistenza qualificata.",
+          row[4] || "Consultare il manuale del modello; per gli interventi rivolgersi all\u2019assistenza qualificata.",
           row[3], names.slice(), source.split("#")[0] + "#page=" + row[1]));
       });
     });
@@ -12724,6 +12724,7 @@ const BOSCH_THERM4000S_CODES = [
   // "nuovo" | "dati" | "modifica" | "correzione". La pagina #/aggiornamenti
   // del sito e dell'app le mostra automaticamente.
   const versioni = [
+    { build: "v3.4.129+129", data: "24/12/2026", titolo: "Interventi e verifiche", voci: [{ tipo: "correzione", testo: "Verifiche tecniche specifiche per 280 codici e segnalazioni prima con intervento generico." }]},
     { build: "v3.4.128+128", data: "24/12/2026", titolo: "Catalogo storico e moderno", voci: [
       { tipo: "aggiunta", testo: "Catalogo ampliato: 53 marche, 470 modelli, 2991 voci di codice e 189 documenti." },
       { tipo: "aggiunta", testo: "Manuali storici, segnalazioni LED e fonti specifiche per modello. Nuovi loghi Nova Florida e Weishaupt." }
