@@ -1,74 +1,79 @@
-# Carm Assist Android — contesto essenziale
+# iCarus Assist Android — direttive permanenti per agenti e modelli AI
 
-Wrapper Flutter + WebView. Codice nativo in `lib/`, sito embedded in `assets/carm-assist/` (dati, PDF.js, UI). Repo **git locale** (baseline `v3.4.106`): `git` NON è in PATH, usa `C:\Users\dona7\OneDrive\Documenti\Flutter\flutter\bin\mingit\cmd\git.exe`. `.gitignore` esclude `build/`, `*.apk`, `backups/`, dump/scratch: non forzare l'aggiunta di questi file.
+## 1. Leggere prima di intervenire
 
-## Questo workspace è autonomo (importante)
-La cartella è una copia standalone, NON il workspace "engine" citato in `docs/context/*` e nel README.
-Qui **mancano** `../carm-assist/`, `engine/`, `build_icarus_apk.bat`, `build_carm_apk.bat`, `tools/verify_sync.ps1`, `tools/verify_apk.ps1`, `tools/test_merge.js`, `tools/check_dedup.js`, `tools/test_analyzer.js`, `tools/smoke_web.js`.
-Quei comandi nei doc appartengono al workspace originario: non dichiarare test/build passati senza eseguirli qui.
-Conseguenza pratica: il sito si modifica **direttamente in `assets/carm-assist/`** (non c'è un sorgente `../carm-assist/` da sincronizzare).
+Progetto di Dona Doni: banca dati tecnica di caldaie, scaldacqua e pompe di calore, con ricerca marca/modello/codice, schede di intervento, manuali PDF e scansione targhetta offline. Questo documento vale per qualsiasi agente (Codex, OpenBot, modelli locali o provider); non dipende da uno specifico modello o da una conversazione precedente. Lavorare e comunicare in italiano; mantenere le traduzioni già presenti nell'app.
 
-## Build APK (comando verificato qui)
-Script unico (consigliato):
-```
-powershell -ExecutionPolicy Bypass -File tools\build_release.ps1
-```
-Esegue: check dati → `flutter clean` → `flutter build apk --release` → copia sul Desktop come `iCarusAssist-Android-v{version}.apk` → verifica `versionCode`/`versionName` con aapt. Opzioni: `-SkipChecks`, `-NoClean`, `-OutDir <cartella>`.
+**Stato verificato al 24/12/2026:** release Android **3.4.129+129**, commit applicativo `1590923`, repository `dona70778-prog/iCarus-Assist-Android`, branch `master`. Feed OTA e download effettivo verificati; APK firmato con lo stesso certificato della 3.4.128. Installazione fisica sul Galaxy A16 non ancora verificata. Non assumere che questo stato sia ancora l'ultimo: confrontare sempre checkout e feed pubblico.
 
-Comando manuale equivalente (Flutter NON è in PATH, usa il percorso assoluto):
-```
-& "C:\Users\dona7\OneDrive\Documenti\Flutter\flutter\bin\flutter.bat" build apk --release
-```
-Output: `build\app\outputs\flutter-apk\app-release.apk` (~61 MB).
-- Cambi asset/dati → esegui prima `flutter ... clean` (asset stale) poi build.
-- **NON usare `build_apk.ps1`**: ha `$PROJECT_DIR` hardcoded verso `...\Opencode\opencode-portal-main\engine\...`, quindi builda il progetto sbagliato.
-- `setup_flutter.bat` serve solo a `flutter doctor`.
+- Catalogo: **53 marche, 470 modelli, 2.991 voci di codice/spie, 189 documenti**. Nessun duplicato identico; 247 gruppi di varianti legittime. Il numero di voci non certifica che tutte le fonti storiche siano state riviste.
+- 3.4.128: lotto storico/moderno, Nova Florida e Weishaupt con loghi ufficiali, 334 associazioni modello/codice nel lotto, precedente lotto Riello preservato.
+- 3.4.129: 280 schede con Intervento generico completate, 87 formulazioni distinte; le altre 2.711 schede, le associazioni e le fonti sono rimaste intatte. 35 test (9 JS regressione, 4 interventi, 22 Flutter), 5 ricerche a 390 e 1360 px e integrità APK verificati.
+- Fonti della ricerca: [audit precedente](docs/catalogo-audit-2026-12-10.md), [Riello](docs/catalogo-audit-2026-12-14-riello.md), [lotto 24 dicembre](docs/catalogo-audit-2026-12-24.md), [interventi 3.4.129](docs/catalogo-interventi-2026-12-24.md). Sono resoconti datati; le vecchie diciture «non pubblicato» descrivono lo stato di preparazione, non quello attuale.
+- Prima di scrivere: [manutenzione e build](docs/MANUTENZIONE.md), [procedura OTA](docs/RELEASE-OTA.md), poi `git status --short`, `git log -1 --oneline`, `git remote -v`, confronto con `github/master`, versione `pubspec.yaml` e prima voce `versioni[]`.
 
-## Rilascio (bump versione)
-1. `node tools/bump_version.js` → patch+build+1 (`--minor`, `--major`, `--set X.Y.Z+B`, `--dry-run` disponibili). Aggiorna solo `pubspec.yaml`.
-2. Aggiungi in **testa** a `versioni[]` (`data.js`) la voce con lo stesso `build` (es. `v3.4.107+107`) e tipo `nuovo|dati|modifica|correzione`. `currentBuild()` in `app.js` legge `versioni[0].build`: deve coincidere con `pubspec.yaml`.
-3. `node tools/check_data.js` → `flutter clean` + build → copia l'APK sul Desktop come `iCarusAssist-Android-v{version}.apk`.
-4. Commit (`git` bundled, non in PATH).
-5. **Pubblicazione su GitHub obbligatoria per ogni release** (regola dell'utente): push di `master` su `github` e release con tag `v<version>+<build>` e l'APK allegato, altrimenti l'OTA resta indietro. Comandi e verifica in `docs/RELEASE-OTA.md`.
+## 2. Perimetro e coordinamento
 
-## Test esistenti
-- Dart: `flutter test test/pdf_cache_test.dart` (idem `pdf_document_test.dart`, `plate_ocr_test.dart`).
-- Ponte PDF: `node --test test/regression.cjs`.
-- JS: dopo ogni modifica `node --check assets/carm-assist/js/<file>.js`; prima di ogni build `node tools/check_data.js` (sintassi di tutti i JS caricati + esecuzione sandbox contro ReferenceError/global undefined + conteggi e duplicati **classificati**: identici = da unire, varianti = legittime). `tools/test.js` è uno stub; gli altri `tools/*.js` sono script d'analisi, non suite di test.
-- `node tools/report_duplicates.js [Bosch]` elenca i gruppi di codici ripetuti e li classifica IDENTICI/VARIANTI. `data.js` unisce a runtime solo gli IDENTICI (stessi descrizione/causa/soluzione/gravita/fonte, modelli fusi); le varianti restano separate.
-- `assets/carm-assist/index.html` registra `window.onerror`/`unhandledrejection` con overlay `__carmShowFatal` ("Ricarica"): un errore JS mostra un avviso, non deve chiudere l'app.
+- Root Android: `assets/carm-assist/`, `lib/`, `android/`, `test/`. Windows: cartella `carm_assist_android` sul Desktop (se presente in OneDrive); su altri computer trovare la root reale, non assumere lo stesso percorso. Il repository è autonomo: non esistono sorgenti fratelli `engine/` da sincronizzare. Non usare comandi di vecchi workspace.
+- Distinguere iCarus Assist Android da iCarus Voice (prototipo telefonico separato), iCarus Clima, Aura Assist e AppTecnico. La PWA iPhone è separata (`Web/build_iphone.py`, `docs/iphone/` nel ramo pubblico): non aggiornare o pubblicare una variante senza comprenderne il flusso e il suo collaudo.
+- PC fisso Vile707 e mini PC Stefania possono avere clone, checkout, modifiche e strumenti differenti. Non confondere `HEAD` locale con l'ultima release GitHub. Non sovrascrivere cambiamenti altrui; conservare file non pertinenti, scratch, prove e backup; non fare reset distruttivi o `git add -A`.
+- Se lavorano più agenti, assegnare compiti con file e responsabilità non sovrapposti (ricerca fonti, dati, UI, verifica/release). Il coordinatore confronta diff e risolve i conflitti; ogni agente consegna fonti, file toccati, esito test e limiti. Preferire worktree/branch isolati dal master aggiornato, mai forzare un push. Non lanciare agenti inutili o servizi a pagamento senza consenso.
+- Nessun dato clienti, matricole identificative, foto di targhette reali, log privati, chiavi o credenziali nel repo, nei prompt ai provider o negli APK. Per prove usare dati fittizi. Non leggere/esportare archivi estranei. Firma OTA e dati installati vanno preservati.
 
-## Mappa file chiave
-- `lib/main.dart` — WebView, canale `CarmAndroid`, carica `assets/carm-assist/index.html`.
-- `lib/pdf_viewer.dart` — schermata PDF, ponte `pdfFetch`/`pdfRange`, messaggi `pdfRendered`/`pdfError`.
-- `lib/pdf_document.dart`, `lib/pdf_cache.dart` — fetch Range e cache disco (LRU ~300 MB).
-- `lib/scan_camera.dart`, `lib/plate_ocr.dart`, `lib/scan_history.dart` — fotocamera guidata e OCR offline ML Kit.
-- `assets/carm-assist/js/data.js` — banca dati principale + array `versioni` (changelog).
-- `assets/carm-assist/js/extra-data.js` — `updates[]` aggiuntivi.
-- `assets/carm-assist/js/app.js` — router, rendering, ricerca, scanner.
-- `assets/carm-assist/js/analyzer.js` — interpretazione testo targhetta.
+## 3. Ricerca e struttura del catalogo — regola fondamentale
 
-## Vincoli non negoziabili
-- Release **non offuscata** (`isMinifyEnabled=false`, `isShrinkResources=false`): R8 rinomina le classi ML Kit e ogni scansione fallisce a runtime. Non riattivare l'offuscamento senza regole keep testate su device.
-- APK **solo ARM** (x86_64 escluso): gli emulatori x86_64 non possono installarlo. Firma con chiavi debug: non pubblicabile su Play Store.
-- Mantieni OCR offline ML Kit, pdf.js **3.11.174** e il ponte CARM. Non aggiornare dipendenze (Flutter, pdf.js) senza richiesta esplicita.
-- `pubspec.yaml` dichiara gli asset **per sottocartella**: ogni nuova sottocartella sotto `assets/carm-assist/` va aggiunta esplicitamente, altrimenti la build la esclude e l'APK rompe a runtime senza errori di compilazione.
-- Un errore JS nel sito embedded fa crashare la WebView/app: verifica `node --check` su `data.js`/`app.js` prima di buildare (variabili globali undefined = crash all'avvio).
-- PDF: non scansionare mai tutte le pagine in anticipo; ogni `getPage()` forza il download e riproduce il bug del file completo. Gli aspect ratio si aggiornano al render.
+L'app deve offrire un vero aiuto al tecnico: **marca e logo → modello/variante → codice o sequenza LED → descrizione, causa e verifiche Intervento → PDF ufficiale**. Non inserire mai una voce incompleta per far aumentare i conteggi.
 
-## Dati e manuali
-- Codici errore SOLO da manuali ufficiali verificati, con fonte (e pagina); mai inventare o dedurre.
-- `updates[]` deduplica per codice: **vince il primo**. Estendi il blocco esistente, niente duplicati.
-- Documenti non in italiano: indica la lingua nel titolo.
-- Apparecchi senza display / manuali senza codici: non aggiungerne.
+- Priorità sia alle caldaie moderne sia ai modelli tradizionali precedenti al 2016, camera aperta e stagna, anche senza display digitale. Cercare negli archivi ufficiali, preferibilmente in italiano; in mancanza, verificare lingua, mercato, sigla, edizione e variante prima di tradurre o associare dati. Non estrapolare da un'altra gamma o da una pagina generica. Distinguere il codice esatto, maiuscole, punteggiatura e pattern LED ordinato (inclusi lampeggi alternati, stato spie, eventuale icona).
+- Per **ogni** nuovo codice acquisire URL del produttore, titolo/manuale, codice documento/edizione, lingua, mercato e pagina PDF (distinguere numero stampato). Controllare che sia il documento effettivo, non una pagina HTML o un download non corrispondente; usare `#page=N` quando verificato. Se il manuale non è verificabile, classificare come ricerca pendente e non attribuire fonte o intervento inventati.
+- Per modelli e marchi usare nome esatto, tipo, potenza/combustibile solo se confermati. Usare logo ufficiale già presente o verificabile e compatibile con il catalogo; non inventare imitazioni. Mantenere le immagini locali, senza dipendenze online inutili. Non appiattire varianti o accorpare modelli con lo stesso codice ma significati diversi.
+- **Intervento obbligatorio per ogni nuova scheda.** Campo `soluzione` della voce: verifiche concrete del componente/dispositivo coinvolto, che cosa confrontare e come distinguere guasti plausibili. Non lasciare soluzioni vuote, «consultare il manuale» da solo, o liste di ricambi automatiche. Se il manuale contiene una procedura, parafrasarla con pagina esatta; altrimenti specificare che si tratta di verifiche orientative dal significato documentato, non di istruzioni ufficiali del costruttore. Non inventare cause, valori di misura, tarature o procedure.
+- Sicurezza: controlli interni, gas, fumi, combustione e parti elettriche riservati a personale abilitato. In presenza di odore di gas/fumi o sospetto CO, interrompere uso e richiedere assistenza urgente in sicurezza. Mai bypassare pressostati/termostati/valvole, forzare attuatori, ponticellare sicurezze o suggerire riarmi ripetuti. Non dichiarare una diagnosi certa sulla sola base del codice.
+- **Schema dati reale:** `assets/carm-assist/js/extra-data.js`, `verifiedCatalog[]` con `brand`, `models`, eventuali `newModels`, `docs`, `codeSource`, `rows`: `[codice, pagina PDF, descrizione, gravita, intervento]`. La quinta posizione è fondamentale; `data.js` la trasferisce in `soluzione`. Per nuove marche, `brands[].codes[]` deve avere `codice`, `descrizione`, `causa` (solo se documentata), `soluzione`, `gravita` 1/2/3, `modelli`, `fonte`. Non modificare la descrizione solo per aggiungere Intervento. Mantieni il fallback per dati storici ma il test deve impedire nuove schede generiche.
+- Controllare associazioni prima/dopo per marca, modello, codice, significato, gravità e fonte; eliminare solo duplicati identici, non varianti. Conservare loghi, modelli e documenti preesistenti. Fare una verifica mirata in UI, non solo il conteggio.
 
-## Abitudini di lavoro
-- Cerca prima file e simboli (rg), poi leggi solo blocchi pertinenti (~80 righe). Non leggere interi `data.js`/`extra-data.js` né bundle PDF.
-- Rispetta `.ignore`/`opencode.json` per escludere `build/`, `_old/`, `_verify/`, `*.apk`, `*.log`, `*.bak`, `opencode-audit-*` dalle ricerche generiche (restano leggibili per percorso esplicito).
-- Backup fuori dal progetto prima di modificare un file. Scrivi UTF-8.
-- PowerShell: NON riscrivere UTF-8 con `Get-Content`/`Set-Content` senza `-Encoding` (mojibake `Ã©`). Usa l'edit tool o script Node con UTF-8 esplicito; evita apostrofi/accenti nelle stringhe di comando.
-- Una modifica circoscritta alla volta; niente subagenti paralleli salvo richiesta. Riassumi esito, file cambiati, test eseguiti e prossimo passo.
-- `/audit`, `/novita`, `/release` sono di sola lettura. Non cancellare lavoro dell'utente; non riscrivere `data.js` in massa senza test.
+### Approfondimento obbligatorio degli Interventi (ricerca continuativa)
 
-## Approfondimenti (leggi solo se pertinenti)
-`docs/context/build.md`, `pdf.md`, `scanner.md`, `dati.md`, `note.md` (contengono regole utili ma anche riferimenti al workspace originario: verifica i percorsi).
+La priorità richiesta da Dona non è soltanto estendere il numero di codici: **migliorare la qualità e la profondità delle soluzioni da verificare**, anche per le schede già presenti. Un intervento orientativo basato sul significato del codice è un punto di partenza, non il traguardo. Le 280 schede completate nella 3.4.129 vanno riviste sistematicamente con fonti Service, oltre alle altre 2.711 schede storiche; non dichiararle tutte convalidate dal costruttore.
+
+- Per ogni gruppo di modelli cerca il manuale installatore/servizio, schede di ricerca guasti, tabelle diagnostiche, diagrammi di flusso e bollettini tecnici del produttore (anche archivi multilingua). Non fermarti alla tabella con il significato del codice o alla sezione utente. Verifica proattivamente se nello stesso PDF esiste una sezione «Intervento», «Ricerca guasti», «Individuazione e risoluzione anomalie Service», o una tabella valori dei sensori. Segui i riferimenti interni alla procedura, senza riprodurre integralmente il manuale.
+- Rileggi ogni scheda confrontandola con l'esatto modello/variante e con il suo manuale di servizio. Migliora il campo Intervento con ordine logico, componenti effettivamente citati, controlli per distinguere le possibili cause, eventuali esiti/azioni successive e valori di riferimento solo quando documentati (unità, condizioni e tolleranze). Non aggiungere misure inventate, sostituzioni indiscriminate, tarature o istruzioni per bypassare sicurezze. Le misure e procedure interne sono riservate al personale abilitato; usa sintesi e rimando puntuale al manuale, non istruzioni rischiose per l'utente finale.
+- Per ogni approfondimento registra nel lotto: marca, modello, codice/spia, intervento precedente, nuovo testo, versione/lingua/mercato del documento, **pagina dell'intervento Service (non solo quella del codice)** e stato `documentato dal costruttore` / `verifica orientativa` / `da approfondire`. Se la fonte manca, conserva il testo prudente già presente, segnala la lacuna e non certificare la soluzione. Se il manuale contraddice una vecchia voce, correggi solo la variante dimostrata con relativa evidenza. Mantieni i riferimenti originali alla diagnosi; se il Service ha pagina diversa, indica quella pagina anche nel testo Intervento o in una fonte aggiuntiva verificabile.
+- Pianifica lotti piccoli, partendo dagli interventi più generici e dalle marche/modelli più comuni e storici. Ogni agente ricerca fonti, prepara una proposta non duplicata, verifica sia i dati sia la resa nel campo Intervento e riporta il numero di **schede approfondite con fonte Service esatta**, distinto da quelle solo orientative. Non gonfiare i numeri o ripubblicare continuamente per modifiche minime. Riesamina anche le soluzioni preesistenti, con particolare attenzione a gas/fumi, pressostati e anomalie di sicurezza.
+
+Prime evidenze del 24/12/2026, da usare come punto di partenza per il prossimo lotto, **non ancora integrate in una nuova versione**:
+- [Baxi Luna Duo-tec E Mago, manuale 7721105 pp.16–17](https://techarea.baxi.it/ws/manual/sku/7720031#page=16): E10 sonda esterna, valore indicativo 1 kΩ a 25 °C; E20/E40 sensori di mandata/ritorno, circa 10 kΩ alla stessa temperatura e verifica del cablaggio. E118 comprende soglia idraulica e controllo del pressostato; E133 contempla anche la condensa. Valori da usare esclusivamente per questi modelli/documento e con verifiche elettriche affidate al tecnico.
+- [ELM Leblanc NGVA24-3R, 6720611688 p.40](https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6720611688#page=40) e [serie NGVA/NGLA/NGVS/NGLS24-3H, 6720611689 pp.50–51](https://bosch-it-it-b.boschhc-documents.com/download/pdf/file/6720611689#page=50): E9 include il fusibile della scheda e l'idraulica; F7 comprende possibili tracce di umidità nel cablaggio Heatronic; F0 riguarda anche le connessioni fra scheda e BUS. Attenzione alle diverse versioni nelle tabelle.
+- [Weishaupt WTC 15/25-A-S, 83296208 pp.82–84](https://www.weishaupt.it/uploads/tx_weishaupt_documents/documents/83296208_03_15.pdf#page=84): F23 indirizza il tecnico anche alla messa a terra e alle interferenze elettriche; F11/W12 richiedono riscontri su portata, pompa, pressione e presenza aria; W33 utilizza una temperatura esterna sostitutiva pari a 0 °C. Distinguere le avvertenze W dai blocchi F.
+### Esempi di regressioni da non reintrodurre
+
+- Baxi Luna Duo-tec E 24/33 Mago: E10 sonda esterna, E118 pressione bassa (non scambiarli con altre gamme Baxi); E20 mandata, E40 ritorno.
+- Beretta Ciao e C.A.I. A03 termostato fumi; C.S.I. A03 pressostato aria. Non trasferire alle Ciao precedenti senza verifica.
+- ELM Leblanc NGVA/NGVS vs NGLA/NGLS: spie/codici dello scarico aria/fumi non equivalenti; manuali 2001/2007 e sigle esatte. Biasi Riva Compact HE M96A: edizione UK, tre LED da sinistra a destra, niente estensione automatica al mercato italiano.
+- Immergas VICTRIX TERA 24/28 (non V2): 37 tensione di alimentazione bassa, non un guasto generico di circolazione.
+
+### Prossimi lotti, ancora da confermare
+
+1. Ariston CLAS FF/Microgenus storici; Savio SuperParva/Basica; Sylber e Riello Residence tradizionali; Beretta Ciao precedente alla serie `Ciao e`; vecchie Immergas Nike/EOLO, Saunier Duval e ELM Leblanc, Biasi. Cercare anche sequenze LED.
+2. ACV, Intergas, Brötje, Chappée, Hoval: fonti preliminari già individuate, ma modelli, pagine, eventuale logo e interventi non ancora tutti verificati. Non contarli come aggiunti. Verificare assenza di doppioni rispetto ai lotti 24/12.
+3. Controllare periodicamente link non raggiungibili, fonti/modelli mancanti, e manutenzioni documentali; correggere differenze tra mercato/edizione. Distingui guasto link da bug del lettore PDF/OCR. Nessuna pubblicazione automatica; prepara un lotto con prova e report.
+
+## 4. Architettura, UI e funzioni da conservare
+
+- Flutter/Dart, WebView HTML/CSS/JS inclusa e Android Kotlin/Gradle. Non cambiare framework. Home dalla 3.4.127: verde petrolio, comando Cerca arancione, scansione targhetta in evidenza, navigazione e strumenti rapidi già disponibili. Conservare le lingue, Aggiorna, struttura a schede, filtri per marca/modello, manuali e spie. Niente redesign non richiesto.
+- `assets/carm-assist/js/app.js` router, ricerca e viste; `data.js` dati e changelog; `extra-data.js` ampliamenti; `analyzer.js` OCR targhetta; `css/style.css` e `language.js` UI/lingue.
+- `lib/main.dart` e bridge `CarmAndroid`; `lib/plate_ocr.dart`, `scan_camera.dart`, `scan_history.dart` ML Kit offline e rotazione. Mantieni lettura, tentativi e selezione migliore. OCR targhetta e OCR PDF sono distinti; non dare l'uno per collaudato grazie all'altro.
+- PDF.js 3.11.174, rendering progressivo, fetch Range, cache, `lib/pdf_viewer.dart`, `pdf_document.dart`, `pdf_cache.dart`, `pdf_ocr.dart`. Non leggere tutte le pagine preventivamente o aggiornare dipendenze senza motivo; verifica gli asset PDF.js della distribuzione, che possono mancare nei clone GitHub. Non sostituire bridge/user file con copie generiche. Ogni nuova sottocartella asset deve comparire in `pubspec.yaml`.
+- Non riattivare minify/R8 o shrink resources: possono rompere ML Kit. ABI ARM (arm64-v8a e armeabi-v7a); niente modifiche al package `it.carmassist.carm_assist`, alla firma o all'archivio utente. Non disinstallare per risolvere una firma incompatibile.
+
+## 5. Collaudo e disciplina di rilascio
+
+- Prima di qualsiasi build: controlla diff, sintassi JS, `node tools/check_data.js`, `node --test test/regression.cjs test/interventi.cjs`; poi `flutter test --no-pub`. Dopo cambi catalogo, verifica conteggi e conservazione di associazioni/modelli/documenti, ricerche reali in browser a 390 e 1360 px, specifiche varianti e campo Intervento. Per nuovi lotti estendi il test; non indebolirlo per passare.
+- Windows: Flutter e Android SDK effettivi del computer. La build verificata usa AGP 9.1.1 con SDK 37.0 (9.1.0 non identifica `android-37`); wrapper 9.3.1, Kotlin 2.4.0, JBR Android Studio. Non retrocedere AGP/SDK o installare aggiornamenti non pertinenti. Comandi dettagliati in MANUTENZIONE. Non usare `build_apk.ps1` o vecchi script hardcoded.
+- Per un candidato prossimo: aumentare insieme `pubspec.yaml` e prima voce `versioni[]` in `data.js` con build coerente; compilare locale nell'attuale checkout, verificare package/versionCode/versionName/ABI/certificato (`aapt`, `apksigner`), contenuto asset e SHA-256 APK. Non dichiarare collaudo su dispositivo fisico senza averlo fatto.
+- **Nessun commit remoto, push, tag, release o pubblicazione senza approvazione esplicita di Dona per quella versione.** Le modifiche locali e la build di prova non sono una release pubblica. Prima di pubblicare confrontare master remoto, conservare le modifiche locali non pertinenti e includere solo i file necessari al candidato; se il checkout è divergente, creare un worktree pulito da `github/master` e copiarvi solo gli artefatti sorgente pertinenti. Non fare force push. Non usare credenziali come testo nei log.
+- Pubblicare solo nel repository ufficiale e allegare un solo APK con nome e tag corrispondenti. Preparare una bozza; verificare digest e dimensione, quindi renderla stabile/latest. Scaricare realmente l'APK dal feed GitHub pubblico `releases/latest`, confrontarne SHA-256 e firma; solo dopo dire che Aggiorna può rilevarla. Non promettere installazione o funzionamento sul telefono prima del test fisico.
+
+## 6. Passaggio di consegne dopo ogni modifica
+
+Aggiorna il documento di audit del lotto con fonti, data, pagine, modelli e varianti, interventi, delta reale e test (PASS/FAIL/NON ESEGUITO). Se prepari una nuova release, aggiorna stato in AGENTS e MANUTENZIONE soltanto dopo le verifiche; preserva gli audit storici e scrivi la nuova data. Riporta a Dona versione, file modificati, quantità prima/dopo, esito test, dove sono salvati i risultati, cosa manca e se l'APK è effettivamente pubblicato oppure solo locale. Non usare promesse al posto di prove.
