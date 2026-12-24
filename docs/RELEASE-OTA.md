@@ -1,6 +1,6 @@
 # Rilascio OTA iCarus Assist Android
 
-Ultimo rilascio controllato il 24/12/2026: [3.4.129+129](https://github.com/dona70778-prog/iCarus-Assist-Android/releases/tag/v3.4.129%2B129), commit `1590923`. Feed pubblico e download effettivo verificati; firmatario identico a 3.4.128. SHA-256 APK pubblico: `7327c300032c7d645f0c6a623a6f1047e823fca3a7016141eea1e7db42545dc1`. Installazione sul telefono non verificata in questa sessione.
+Ultimo rilascio controllato il 24/12/2026: [3.4.130+130](https://github.com/dona70778-prog/iCarus-Assist-Android/releases/tag/v3.4.130%2B130), commit `7529d1f`. Feed pubblico e download effettivo da `releases/latest` verificati; firmatario identico a 3.4.129. SHA-256 APK pubblico: `d25634e5a4ee7618867dfcf034fe708fe05cf6537adde709b6193ba974c3b860`. Installazione sul telefono non verificata in questa sessione.
 
 ## Come funziona
 

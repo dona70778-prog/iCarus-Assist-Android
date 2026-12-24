@@ -1,6 +1,6 @@
 # iCarus Assist Android — manutenzione e collaudo
 
-Base pubblica verificata 24/12/2026: 3.4.129+129, commit `1590923`, package `it.carmassist.carm_assist`. Leggi prima [AGENTS.md](../AGENTS.md). Confronta sempre repo e feed effettivi; questa data non è una garanzia che la release sia ancora l'ultima.
+Base pubblica verificata 24/12/2026: 3.4.130+130, commit `7529d1f`, package `it.carmassist.carm_assist`. Leggi prima [AGENTS.md](../AGENTS.md). Confronta sempre repo e feed effettivi; questa data non è una garanzia che la release sia ancora l'ultima.
 
 ## Mappa del progetto
 
