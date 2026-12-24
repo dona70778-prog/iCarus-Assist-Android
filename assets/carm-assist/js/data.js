@@ -12724,6 +12724,10 @@ const BOSCH_THERM4000S_CODES = [
   // "nuovo" | "dati" | "modifica" | "correzione". La pagina #/aggiornamenti
   // del sito e dell'app le mostra automaticamente.
   const versioni = [
+    { build: "v3.4.130+130", data: "24/12/2026", titolo: "Interventi con fonti Service", voci: [
+      { tipo: "correzione", testo: "64 schede di intervento approfondite con i manuali Service del costruttore: ELM Leblanc NGVA/NGLA/NGVS/NGLS, Weishaupt WTC 15/25-A-S e Baxi Luna Duo-tec E Mago." },
+      { tipo: "correzione", testo: "Corretta la pagina della tabella Service dei codici Baxi Mago. Nessuna causa o valore inventato; le verifiche interne restano riservate al personale abilitato." }
+    ]},
     { build: "v3.4.129+129", data: "24/12/2026", titolo: "Interventi e verifiche", voci: [{ tipo: "correzione", testo: "Verifiche tecniche specifiche per 280 codici e segnalazioni prima con intervento generico." }]},
     { build: "v3.4.128+128", data: "24/12/2026", titolo: "Catalogo storico e moderno", voci: [
       { tipo: "aggiunta", testo: "Catalogo ampliato: 53 marche, 470 modelli, 2991 voci di codice e 189 documenti." },

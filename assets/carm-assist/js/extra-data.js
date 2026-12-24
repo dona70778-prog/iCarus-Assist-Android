@@ -19,140 +19,140 @@ window.CARM_EXTRA = {
           40,
           "Comunicazione con il modulo CAN-BUS assente",
           2,
-          "Controllare se il modulo risulta alimentato e riconosciuto; il tecnico verifichi connessioni e cablaggio del bus secondo lo schema, senza ponticellare."
+          "Comunicazione con il modulo CAN-BUS assente: il tecnico verifichi il cablaggio di collegamento. Manuale 6720611688, p.40."
         ],
         [
           "AC",
           40,
           "Comunicazione fra regolazione climatica e scheda assente",
           2,
-          "Controllare presenza e risposta della centralina climatica. Il tecnico verifichi il collegamento al modulo bus e alla scheda e la compatibilità della regolazione."
+          "Collegamento elettrico non presente tra la centralina climatica TA 211E/TA 270 (con eventuale modulo BUS) e la scheda elettronica: il tecnico controlli il collegamento elettrico. Manuale 6720611688, p.40."
         ],
         [
           "b1",
           40,
           "Chiave di codifica non riconosciuta",
           3,
-          "Il tecnico verifichi innesto e compatibilità della chiave di codifica; confronti il valore elettrico con la tabella del modello prima di valutare una sostituzione."
+          "Chiave di codifica non riconosciuta dall’elettronica: il tecnico verifichi l’esatto inserimento della chiave di codifica e il suo valore in ohm; eventualmente la sostituisca. Manuale 6720611688, p.40."
         ],
         [
           "CC",
           40,
           "Interruzione del sensore esterno TA 211E",
           2,
-          "Confrontare la temperatura esterna visualizzata con quella reale. Il tecnico controlli sonda esterna, connessioni e cablaggio e verifichi il sensore secondo la sua curva caratteristica."
+          "Interruzione del sensore esterno TA 211E: il tecnico verifichi il collegamento elettrico ed il sensore. Manuale 6720611688, p.40."
         ],
         [
           "d3",
           40,
           "Contatto 8-9 aperto",
           2,
-          "Il tecnico verifichi il dispositivo sui morsetti 8-9, stato del contatto e continuità del collegamento tramite lo schema specifico. Non escludere alcuna sicurezza."
+          "Contatto 8-9 aperto: il tecnico controlli la presenza del ponticello 8-9 o del termostato vi collegato; non escluda il dispositivo. Manuale 6720611688, p.40."
         ],
         [
           "E2",
           40,
           "NTC del riscaldamento interrotta o in corto",
           2,
-          "Il tecnico confronti la lettura del sensore di riscaldamento con la temperatura effettiva; controlli NTC, connettore, cablaggio e curva resistenza/temperatura del modello."
+          "NTC riscaldamento in corto o interrotta: il tecnico verifichi il collegamento elettrico ed il sensore NTC. Manuale 6720611688, p.40."
         ],
         [
           "E9",
           40,
           "È intervenuta la protezione di limite temperatura",
           3,
-          "Lasciare raffreddare l’apparecchio e rilevare la pressione a freddo. Il tecnico verifichi circolazione, pompa, sonde di temperatura e termostato limite, senza escludere la protezione."
+          "Protezione di limite temperatura intervenuta: il tecnico verifichi la NTC di riscaldamento, il circolatore e il fusibile della scheda elettronica, e spurgui l’aria dall’impianto; non escludere la protezione. Manuale 6720611688, p.40."
         ],
         [
           "EA",
           40,
           "Assenza di corrente di ionizzazione",
           3,
-          "Registrare se il blocco avviene all’accensione o in esercizio. Il tecnico verifichi disponibilità gas, circuito di accensione/rilevazione, elettrodo e collegamenti; evitare riarmi ripetuti."
+          "Corrente di ionizzazione assente: il tecnico verifichi che il rubinetto del gas sia aperto, il valore della pressione di adduzione del gas, gli elettrodi di accensione e di ionizzazione e i relativi cavi di collegamento; evitare riarmi ripetuti. Manuale 6720611688, p.40."
         ],
         [
           "F0",
           40,
           "Anomalia del circuito elettronico",
           3,
-          "Annotare gli altri codici presenti. Il tecnico verifichi alimentazione, connessioni della scheda e diagnostica elettronica del modello prima di dichiarare guasta la scheda."
+          "Anomalia del circuito stampato: il tecnico verifichi la stabilità dei contatti elettrici a innesto della scheda elettronica e del modulo BUS e, se necessario, sostituisca il circuito stampato o il modulo BUS. Manuale 6720611688, p.40."
         ],
         [
           "F7",
           40,
           "Corrente di ionizzazione insufficiente",
           3,
-          "Il tecnico verifichi stato e posizione dell’elettrodo di ionizzazione, collegamenti e qualità del segnale, oltre alla combustione secondo i parametri del manuale."
+          "Corrente di ionizzazione insufficiente: il tecnico verifichi lo stato dell’elettrodo di ionizzazione e il relativo cablaggio, e che non vi siano tracce di umidità lungo il cablaggio all’interno della centralina di comando Heatronic. Manuale 6720611688, p.40."
         ],
         [
           "FA",
           40,
           "Rilevata ionizzazione anche dopo spegnimento bruciatore",
           3,
-          "Mettere fuori servizio senza nuovi tentativi: il tecnico accerti il segnale di ionizzazione in assenza di fiamma, integrità di elettrodo/cablaggio e sicurezza del sistema gas."
+          "Corrente di ionizzazione presente anche dopo lo spegnimento del bruciatore: mettere fuori servizio senza nuovi tentativi; il tecnico verifichi il cablaggio del gruppo gas e il gruppo gas stesso. Manuale 6720611688, p.40."
         ],
         [
           "Fd",
           40,
           "Premuto erroneamente il comando di sblocco",
           1,
-          "Rilasciare il comando di sblocco e annotare se ricompare. Il tecnico verifichi il pulsante e il circuito di comando; evitare riarmi ripetuti."
+          "Spia di blocco accesa perché premuto erroneamente il tasto di sblocco, senza una disfunzione precedente: premere il tasto di sblocco fino allo spegnimento della sua spia luminosa; se il blocco ricompare, fare eseguire le verifiche da personale abilitato. Manuale 6720611688, p.40."
         ],
         [
           "C1",
           40,
           "Contatto del pressostato estrattore aperto durante il funzionamento",
           3,
-          "Lasciare fuori servizio: il tecnico verifichi pressostato dell’estrattore, ventilatore, tubazioni di misura e percorso aria/fumi; non escludere il pressostato."
+          "Contatto del pressostato dell’estrattore che si apre durante il funzionamento: lasciare fuori servizio; il tecnico controlli il pressostato, l’estrattore e i loro tubicini di collegamento, i condotti di aspirazione/scarico e l’apparato di modulazione dell’estrattore; non escluda il pressostato. Manuale 6720611688, p.40."
         ],
         [
           "C4",
           40,
           "Contatto pressostato estrattore che non si apre",
           3,
-          "Il tecnico accerti perché il contatto del pressostato dell’estrattore resta chiuso quando dovrebbe aprirsi, verificando anche collegamenti; non ponticellare."
+          "Contatto del pressostato dell’estrattore che non si apre: il tecnico controlli il pressostato; non ponticelli il contatto. Manuale 6720611688, p.40."
         ],
         [
           "C6",
           40,
           "Contatto pressostato non chiuso",
           3,
-          "Il tecnico accerti il mancato consenso del pressostato aria: verificare ventilatore, tubazioni di misura, pressostato e percorso aria/fumi prima del ripristino."
+          "Contatto del pressostato non chiuso: il tecnico verifichi il mancato consenso e controlli il pressostato, l’estrattore e i loro tubicini di collegamento, l’apparato di modulazione dell’estrattore e il condotto di aspirazione/scarico; non escluda il pressostato. Manuale 6720611688, p.40."
         ],
         [
           "A7",
           40,
           "NTC acqua sanitaria interrotta o in corto",
           2,
-          "Il tecnico confronti la temperatura ACS indicata con quella effettiva durante un prelievo normale, se sicuro; controlli NTC sanitaria e cablaggio."
+          "NTC acqua calda sanitaria interrotta o in corto circuito: il tecnico verifichi la funzionalità della NTC sanitaria e il suo cablaggio di collegamento. Manuale 6720611688, p.40."
         ],
         [
           "AA",
           40,
           "Differenza termica eccessiva fra mandata e uscita sanitaria",
           2,
-          "Il tecnico confronti mandata e acqua calda, controlli entrambe le NTC e verifichi scambio termico e possibili incrostazioni dello scambiatore sanitario."
+          "Troppa differenza di temperatura tra mandata riscaldamento ed uscita acqua calda sanitaria: il tecnico controlli lo stato delle NTC sanitaria e riscaldamento e che lo scambiatore sanitario a piastre non presenti incrostazioni interne o ostruzioni dovute al calcare. Manuale 6720611688, p.40."
         ],
         [
           "C7",
           40,
           "Nessun segnale funzionale dalla modulazione estrattore",
           3,
-          "Il tecnico verifichi risposta del ventilatore e segnale di comando/feedback, connettori e cablaggio e accerti l’assenza di impedimenti nel circuito aria/fumi."
+          "L’apparato di modulazione dell’estrattore non invia il segnale di funzionamento: il tecnico verifichi i connettori dell’apparato, l’estrattore ed il relativo cablaggio e, se necessario, li sostituisca. Manuale 6720611688, p.40."
         ],
         [
           "CA",
           40,
           "Velocità del flussostato sanitario troppo elevata",
           2,
-          "Registrare portata e temperatura durante il normale prelievo. Il tecnico verifichi lettura del flussostato sanitario e relativa connessione confrontandola con la portata effettiva."
+          "Numero di giri del flussostato sanitario a turbina troppo alto: il tecnico controlli il flussostato sanitario a turbina. Manuale 6720611688, p.40."
         ],
         [
           "E4",
           40,
           "Sonda ingresso acqua fredda opzionale in corto o interrotta",
           2,
-          "Il tecnico accerti se è prevista la sonda opzionale di ingresso acqua fredda; verifichi collegamento e risposta elettrica NTC secondo il manuale."
+          "Sensore NTC di entrata acqua fredda in corto o interrotto (opzionale): il tecnico accerti se è prevista la sonda opzionale; verifichi il collegamento elettrico ed il sensore NTC. Manuale 6720611688, p.40."
         ]
       ],
       "newModels": [
@@ -187,91 +187,91 @@ window.CARM_EXTRA = {
           50,
           "Comunicazione con il modulo CAN-BUS assente",
           2,
-          "Controllare se il modulo risulta alimentato e riconosciuto; il tecnico verifichi connessioni e cablaggio del bus secondo lo schema, senza ponticellare."
+          "Comunicazione con il modulo CAN-BUS assente: il tecnico verifichi il cablaggio di collegamento. Manuale 6720611689, p.50."
         ],
         [
           "AC",
           50,
           "Comunicazione fra regolazione climatica e scheda assente",
           2,
-          "Controllare presenza e risposta della centralina climatica. Il tecnico verifichi il collegamento al modulo bus e alla scheda e la compatibilità della regolazione."
+          "Collegamento elettrico non presente tra la centralina climatica TA 211E/TA 270 (con eventuale modulo BUS) e la scheda elettronica: il tecnico controlli il collegamento elettrico. Manuale 6720611689, p.50."
         ],
         [
           "b1",
           50,
           "Chiave di codifica non riconosciuta",
           3,
-          "Il tecnico verifichi innesto e compatibilità della chiave di codifica; confronti il valore elettrico con la tabella del modello prima di valutare una sostituzione."
+          "Chiave di codifica non riconosciuta dall’elettronica: il tecnico verifichi l’esatto inserimento della chiave di codifica e il suo valore in ohm; eventualmente la sostituisca. Manuale 6720611689, p.50."
         ],
         [
           "Ad",
           50,
           "NTC accumulo interrotta o in corto",
           2,
-          "Il tecnico confronti la temperatura dell’accumulo/bollitore letta con quella reale; controlli sonda e collegamenti prima di valutare la sostituzione."
+          "NTC accumulo in corto o interrotto: il tecnico sostituisca l’NTC e ne controlli il cablaggio. Manuale 6720611689, p.50."
         ],
         [
           "CC",
           51,
           "Interruzione del sensore esterno TA 211E",
           2,
-          "Confrontare la temperatura esterna visualizzata con quella reale. Il tecnico controlli sonda esterna, connessioni e cablaggio e verifichi il sensore secondo la sua curva caratteristica."
+          "Interruzione del sensore esterno TA 211E: il tecnico verifichi il collegamento elettrico ed il sensore. Manuale 6720611689, p.51."
         ],
         [
           "d3",
           51,
           "Contatto 8-9 aperto",
           2,
-          "Il tecnico verifichi il dispositivo sui morsetti 8-9, stato del contatto e continuità del collegamento tramite lo schema specifico. Non escludere alcuna sicurezza."
+          "Contatto 8-9 aperto: il tecnico controlli la presenza del ponticello 8-9 o del termostato vi collegato; non escluda il dispositivo. Manuale 6720611689, p.51."
         ],
         [
           "E2",
           51,
           "NTC del riscaldamento interrotta o in corto",
           2,
-          "Il tecnico confronti la lettura del sensore di riscaldamento con la temperatura effettiva; controlli NTC, connettore, cablaggio e curva resistenza/temperatura del modello."
+          "NTC riscaldamento in corto o interrotta: il tecnico verifichi il collegamento elettrico ed il sensore NTC. Manuale 6720611689, p.51."
         ],
         [
           "E9",
           51,
           "È intervenuta la protezione di limite temperatura",
           3,
-          "Lasciare raffreddare l’apparecchio e rilevare la pressione a freddo. Il tecnico verifichi circolazione, pompa, sonde di temperatura e termostato limite, senza escludere la protezione."
+          "Protezione di limite temperatura intervenuta: il tecnico verifichi la NTC di riscaldamento, il circolatore e il fusibile della scheda elettronica, e spurgui l’aria dall’impianto; non escludere la protezione. Manuale 6720611689, p.51."
         ],
         [
           "EA",
           51,
           "Assenza di corrente di ionizzazione",
           3,
-          "Registrare se il blocco avviene all’accensione o in esercizio. Il tecnico verifichi disponibilità gas, circuito di accensione/rilevazione, elettrodo e collegamenti; evitare riarmi ripetuti."
+          "Corrente di ionizzazione assente: il tecnico verifichi che il rubinetto del gas sia aperto, il valore della pressione di adduzione del gas, gli elettrodi di accensione e di ionizzazione e i relativi cavi di collegamento; evitare riarmi ripetuti. Manuale 6720611689, p.51."
         ],
         [
           "F0",
           51,
           "Anomalia del circuito elettronico",
           3,
-          "Annotare gli altri codici presenti. Il tecnico verifichi alimentazione, connessioni della scheda e diagnostica elettronica del modello prima di dichiarare guasta la scheda."
+          "Anomalia del circuito stampato: il tecnico verifichi la stabilità dei contatti elettrici a innesto della scheda elettronica e del modulo BUS e, se necessario, sostituisca il circuito stampato o il modulo BUS. Manuale 6720611689, p.51."
         ],
         [
           "F7",
           51,
           "Corrente di ionizzazione insufficiente",
           3,
-          "Il tecnico verifichi stato e posizione dell’elettrodo di ionizzazione, collegamenti e qualità del segnale, oltre alla combustione secondo i parametri del manuale."
+          "Corrente di ionizzazione insufficiente: il tecnico verifichi lo stato dell’elettrodo di ionizzazione e il relativo cablaggio, e che non vi siano tracce di umidità lungo il cablaggio all’interno della centralina di comando Heatronic. Manuale 6720611689, p.51."
         ],
         [
           "FA",
           51,
           "Rilevata ionizzazione anche dopo spegnimento bruciatore",
           3,
-          "Mettere fuori servizio senza nuovi tentativi: il tecnico accerti il segnale di ionizzazione in assenza di fiamma, integrità di elettrodo/cablaggio e sicurezza del sistema gas."
+          "Corrente di ionizzazione presente anche dopo lo spegnimento del bruciatore: mettere fuori servizio senza nuovi tentativi; il tecnico verifichi il cablaggio del gruppo gas e il gruppo gas stesso. Manuale 6720611689, p.51."
         ],
         [
           "Fd",
           51,
           "Premuto erroneamente il comando di sblocco",
           1,
-          "Rilasciare il comando di sblocco e annotare se ricompare. Il tecnico verifichi il pulsante e il circuito di comando; evitare riarmi ripetuti."
+          "Spia di blocco accesa perché premuto erroneamente il tasto di sblocco, senza una disfunzione precedente: premere il tasto di sblocco fino allo spegnimento della sua spia luminosa; se il blocco ricompare, fare eseguire le verifiche da personale abilitato. Manuale 6720611689, p.51."
         ]
       ],
       "newModels": [
@@ -325,28 +325,28 @@ window.CARM_EXTRA = {
           50,
           "Contatto del pressostato estrattore aperto durante il funzionamento",
           3,
-          "Lasciare fuori servizio: il tecnico verifichi pressostato dell’estrattore, ventilatore, tubazioni di misura e percorso aria/fumi; non escludere il pressostato."
+          "Contatto del pressostato dell’estrattore che si apre durante il funzionamento: lasciare fuori servizio; il tecnico controlli il pressostato, l’estrattore e i loro tubicini di collegamento, i condotti di aspirazione/scarico e l’apparato di modulazione dell’estrattore; non escluda il pressostato. Manuale 6720611689, p.50."
         ],
         [
           "C4",
           50,
           "Contatto pressostato estrattore che non si apre",
           3,
-          "Il tecnico accerti perché il contatto del pressostato dell’estrattore resta chiuso quando dovrebbe aprirsi, verificando anche collegamenti; non ponticellare."
+          "Contatto del pressostato dell’estrattore che non si apre: il tecnico controlli il pressostato e i condotti di aspirazione/scarico; non ponticelli il contatto. Manuale 6720611689, p.50."
         ],
         [
           "C6",
           50,
           "Contatto pressostato non chiuso",
           3,
-          "Il tecnico accerti il mancato consenso del pressostato aria: verificare ventilatore, tubazioni di misura, pressostato e percorso aria/fumi prima del ripristino."
+          "Contatto del pressostato non chiuso: il tecnico verifichi il mancato consenso e controlli il pressostato, l’estrattore e i loro tubicini di collegamento, i condotti di aspirazione/scarico e l’apparato di modulazione dell’estrattore; non escluda il pressostato. Manuale 6720611689, p.50."
         ],
         [
           "C7",
           51,
           "Segnale dalla modulazione estrattore assente",
           3,
-          "Il tecnico verifichi risposta del ventilatore e segnale di comando/feedback, connettori e cablaggio e accerti l’assenza di impedimenti nel circuito aria/fumi."
+          "L’apparato di modulazione dell’estrattore non invia il segnale di funzionamento: il tecnico verifichi i connettori dell’apparato, l’estrattore ed il relativo cablaggio e, se necessario, li sostituisca. Manuale 6720611689, p.51."
         ]
       ]
     },
@@ -370,14 +370,14 @@ window.CARM_EXTRA = {
           50,
           "Sonda controllo fumi del rompitiraggio interrotta o in corto",
           3,
-          "Lasciare fuori servizio. Il tecnico verifichi sonda di controllo fumi sul rompitiraggio e cablaggio, oltre alla corretta evacuazione dei fumi; non escludere la protezione."
+          "Interruzione o corto circuito del sensore di controllo dei gas combusti presso il rompi tiraggio: lasciare fuori servizio; il tecnico controlli il sensore di controllo dei gas combusti ed il suo cablaggio elettrico; non escluda la protezione. Manuale 6720611689, p.50."
         ],
         [
           "A4",
           50,
           "Rilevata fuoriuscita di fumi al rompitiraggio",
           3,
-          "Mettere fuori servizio. In presenza di fumi, odore o sospetto CO allontanarsi e chiedere assistenza urgente. Il tecnico verifichi tiraggio, ventilazione e percorso fumi prima della rimessa in servizio."
+          "Fuoriuscita di gas combusti presso il rompi tiraggio: mettere fuori servizio; in presenza di fumi, odore o sospetto CO allontanarsi e chiedere assistenza urgente. Il tecnico verifichi l’intero tratto del condotto fumario (dalla sommità dell’apparecchio fino al comignolo) e il corretto fissaggio del sensore di controllo dei gas combusti. Manuale 6720611689, p.50."
         ]
       ]
     },
@@ -401,28 +401,28 @@ window.CARM_EXTRA = {
           50,
           "NTC acqua sanitaria interrotta o in corto",
           2,
-          "Il tecnico confronti la temperatura ACS indicata con quella effettiva durante un prelievo normale, se sicuro; controlli NTC sanitaria e cablaggio."
+          "NTC acqua calda sanitaria interrotta o in corto circuito: il tecnico verifichi la funzionalità della NTC sanitaria e il suo cablaggio di collegamento. Manuale 6720611689, p.50."
         ],
         [
           "AA",
           50,
           "Differenza termica eccessiva fra mandata e uscita sanitaria",
           2,
-          "Il tecnico confronti mandata e acqua calda, controlli entrambe le NTC e verifichi scambio termico e possibili incrostazioni dello scambiatore sanitario."
+          "Troppa differenza di temperatura tra mandata riscaldamento ed uscita acqua calda sanitaria: il tecnico controlli lo stato delle NTC sanitaria e riscaldamento e che lo scambiatore sanitario a piastre non presenti incrostazioni interne o ostruzioni dovute al calcare. Manuale 6720611689, p.50."
         ],
         [
           "CA",
           51,
           "Velocità flussostato sanitario troppo elevata",
           2,
-          "Registrare portata e temperatura durante il normale prelievo. Il tecnico verifichi lettura del flussostato sanitario e relativa connessione confrontandola con la portata effettiva."
+          "Numero di giri del flussostato sanitario a turbina troppo alto: il tecnico controlli il flussostato sanitario a turbina. Manuale 6720611689, p.51."
         ],
         [
           "E4",
           51,
           "Sonda ingresso acqua fredda opzionale in corto o interrotta",
           2,
-          "Il tecnico accerti se è prevista la sonda opzionale di ingresso acqua fredda; verifichi collegamento e risposta elettrica NTC secondo il manuale."
+          "Sensore NTC di entrata acqua fredda in corto o interrotto (opzionale): il tecnico accerti se è prevista la sonda opzionale; verifichi il collegamento elettrico ed il sensore NTC. Manuale 6720611689, p.51."
         ]
       ]
     },
@@ -1458,59 +1458,59 @@ window.CARM_EXTRA = {
       "rows": [
         [
           "E10",
-          6,
+          16,
           "Anomalia sonda esterna",
           2,
-          "Sul Mago E10 indica la sonda esterna, non la pressione. Il tecnico verifichi sensore, continuità e risposta elettrica secondo il manuale 7721105, sezione installatore."
+          "Sul Mago E10 indica la sonda esterna, non la pressione. Il tecnico verifichi il sensore: il manuale 7721105 (p.16) riporta una resistenza a freddo di circa 1 kΩ a 25°C, decrescente all’aumentare della temperatura; controlli continuità del cablaggio e collegamenti."
         ],
         [
           "E20",
-          6,
+          16,
           "Anomalia NTC mandata",
           2,
-          "Il tecnico confronti la temperatura di mandata visualizzata con una misura indipendente; controlli NTC di mandata, connettore e cablaggio rispetto alla tabella del costruttore."
+          "NTC di mandata: il tecnico verifichi il sensore (manuale 7721105, p.16: resistenza a freddo circa 10 kΩ a 25°C, decrescente salendo la temperatura), la continuità del cablaggio sonda e l’assenza di cortocircuito nel cablaggio."
         ],
         [
           "E40",
-          6,
+          16,
           "Anomalia NTC ritorno",
           2,
-          "Il tecnico confronti la temperatura di ritorno letta con quella effettiva; verifichi NTC di ritorno, collegamenti e curva resistenza/temperatura."
+          "Come E20: il tecnico verifichi la NTC di ritorno (il manuale 7721105, p.16 rimanda a E20: circa 10 kΩ a 25°C a freddo), la continuità del cablaggio e l’assenza di cortocircuito."
         ],
         [
           "E117",
-          6,
+          16,
           "Pressione idraulica sopra limite",
           3,
-          "Il manuale Mago segnala pressione sopra 2,7 bar. Il tecnico confronti il manometro con i limiti prescritti e controlli la causa del sovrariempimento o dell’incremento a caldo."
+          "Pressione del circuito idraulico troppo alta (oltre 2,7 bar). Il tecnico verifichi che la pressione dell’impianto sia quella prescritta e intervenga secondo il paragrafo RIEMPIMENTO IMPIANTO del manuale 7721105 (p.16)."
         ],
         [
           "E118",
-          6,
+          16,
           "Pressione idraulica sotto limite",
           2,
-          "Leggere la pressione a freddo e confrontarla con le indicazioni di riempimento del manuale Mago. Il tecnico controlli il pressostato idraulico e ricerchi perdite se la pressione cala nuovamente."
+          "Pressione del circuito idraulico troppo bassa. Se il circuito di riscaldamento è sotto 0,5 bar va riempito (paragrafo RIEMPIMENTO IMPIANTO). Il tecnico verifichi il corretto funzionamento del pressostato idraulico. Manuale 7721105, p.16."
         ],
         [
           "E129",
-          6,
+          17,
           "Perdita fiamma durante accensione",
           3,
-          "Perdita fiamma in accensione: il tecnico verifichi integrità e collegamento dell’elettrodo di rilevazione, quindi possibile ricircolo dei fumi, come indicato nella sezione installatore del manuale Mago."
+          "Perdita di fiamma in accensione: il tecnico verifichi integrità e posizione dell’elettrodo di rilevazione (MANUTENZIONE ANNUALE – POSIZIONAMENTO ELETTRODI), continuità del cavetto e buon contatto con elettrodo di rilevazione e accenditore, ed eventuali ricircoli dei fumi. Manuale 7721105, p.17."
         ],
         [
           "E133",
-          6,
+          17,
           "Accensione non riuscita dopo cinque tentativi",
           3,
-          "Dopo cinque accensioni non riuscite, evitare nuovi tentativi. Il tecnico verifichi alimentazione gas, circuito di accensione e rilevazione seguendo la sezione installatore del manuale Mago."
+          "Mancata accensione dopo 5 tentativi: la caldaia va in blocco; per un nuovo riarmo attendere 15 minuti. Il tecnico verifichi valvola di intercettazione gas aperta e assenza d’aria nel circuito di alimentazione gas, pressione di alimentazione del gas, continuità del cavetto e contatto con elettrodo di rilevazione e accenditore, e il corretto funzionamento dello scarico condensa. Manuale 7721105, p.17."
         ],
         [
           "E160",
-          7,
+          17,
           "Anomalia funzionamento ventilatore",
           3,
-          "Il tecnico verifichi risposta del ventilatore e segnale di comando/feedback, connettori e cablaggio e accerti l’assenza di impedimenti nel circuito aria/fumi."
+          "Anomalia di funzionamento del ventilatore: il tecnico verifichi il corretto funzionamento del ventilatore e che il cablaggio di alimentazione sia connesso alla scheda elettronica. Manuale 7721105, p.17."
         ]
       ],
       "newModels": [
@@ -2684,7 +2684,7 @@ window.CARM_EXTRA = {
           "codice": "F11",
           "descrizione": "Temperatura di mandata superiore a 105°C",
           "causa": "",
-          "soluzione": "Rilevare pressione e se i circuiti di riscaldamento sono normalmente aperti. Il tecnico controlli circolatore, presenza d’aria, filtri e impedimenti alla circolazione.",
+          "soluzione": "Temperatura alla sonda di mandata oltre 105°C: il tecnico verifichi la portata d’acqua, il funzionamento della pompa, la pressione acqua (rabboccando se necessario) e sfiati l’apparecchio sul lato acqua. Manuale 83296208, p.84.",
           "gravita": 3,
           "modelli": [
             "WTC 15-A-S",
@@ -2696,7 +2696,7 @@ window.CARM_EXTRA = {
           "codice": "F13",
           "descrizione": "Temperatura fumi eccessiva",
           "causa": "",
-          "soluzione": "Non insistere con i riarmi: il tecnico accerti se la temperatura dei fumi è reale, verificando sonda, scambio termico e impianto di scarico secondo manuale.",
+          "soluzione": "Temperatura fumi troppo elevata (il manuale rimanda al parametro 33): il tecnico controlli lo scambiatore di calore; verifichi la sonda fumi ed eventualmente la sostituisca. Evitare riarmi ripetuti. Manuale 83296208, p.84.",
           "gravita": 3,
           "modelli": [
             "WTC 15-A-S",
@@ -2708,7 +2708,7 @@ window.CARM_EXTRA = {
           "codice": "F15",
           "descrizione": "Differenza eccessiva temperatura mandata-fumi",
           "causa": "",
-          "soluzione": "Il tecnico verifichi portata acqua, risposta del circolatore e coerenza delle temperature mandata/fumi; controlli l’efficienza dello scambio termico.",
+          "soluzione": "Differenza eccessiva tra temperatura di mandata e temperatura fumi (il manuale rimanda anche all’avviso W15): il tecnico verifichi la portata d’acqua e, se necessario, la aumenti. Manuale 83296208, p.84.",
           "gravita": 3,
           "modelli": [
             "WTC 15-A-S",
@@ -2720,7 +2720,7 @@ window.CARM_EXTRA = {
           "codice": "F21",
           "descrizione": "Fiamma assente all’avvio",
           "causa": "",
-          "soluzione": "Registrare se il blocco è al primo avvio. Il tecnico controlli alimentazione gas, sequenza di accensione, elettrodi e rilevazione fiamma secondo manuale. Evitare tentativi ripetuti.",
+          "soluzione": "Nessuna formazione di fiamma all’avvio del bruciatore: il tecnico verifichi aria comburente libera da sostanze aggressive e da sporcizia, pressione di allacciamento del gas (convogliatore di sicurezza flusso), elettrodo di ionizzazione (cap.9.5), superficie bruciatore (cap.9.4) ed eventuale cortocircuito dell’elettrodo su di essa, tenuta dello scarico fumi con aria esterna (cap.7.4), dispositivo di accensione, valvola gas combinata e cavo; se il tempo di formazione della fiamma è eccessivo (oltre 1,7 s) aumenti gradualmente il parametro P35; controlli la serranda fumi. Evitare riarmi ripetuti. Manuale 83296208, p.84.",
           "gravita": 3,
           "modelli": [
             "WTC 15-A-S",
@@ -2732,7 +2732,7 @@ window.CARM_EXTRA = {
           "codice": "F23",
           "descrizione": "Rilevazione fiamma simulata",
           "causa": "",
-          "soluzione": "Mettere fuori servizio senza nuovi tentativi: il tecnico accerti il segnale di ionizzazione in assenza di fiamma, integrità di elettrodo/cablaggio e sicurezza del sistema gas.",
+          "soluzione": "Simulazione di fiamma: mettere fuori servizio senza nuovi tentativi. Il tecnico controlli i collegamenti nella messa a terra, monti un filtro di rete e, se l’errore continua a ripetersi dopo lo sblocco, sostituisca la WCM-CPU. Manuale 83296208, p.84.",
           "gravita": 3,
           "modelli": [
             "WTC 15-A-S",
@@ -2744,7 +2744,7 @@ window.CARM_EXTRA = {
           "codice": "F24",
           "descrizione": "Arresto di emergenza per ingresso H2 chiuso",
           "causa": "",
-          "soluzione": "Il tecnico verifichi quale dispositivo è collegato all’ingresso H2, lo stato del consenso di sicurezza e il relativo cablaggio nel manuale WTC. Non ponticellare l’ingresso.",
+          "soluzione": "Arresto d’emergenza: ingresso H2 chiuso (parametro 17 = 3). Il tecnico controlli i componenti collegati all’ingresso H2 (cap.6.10 del manuale); non ponticellare l’ingresso. Manuale 83296208, p.84.",
           "gravita": 3,
           "modelli": [
             "WTC 15-A-S",
@@ -2756,7 +2756,7 @@ window.CARM_EXTRA = {
           "codice": "F30",
           "descrizione": "Sonda mandata difettosa",
           "causa": "",
-          "soluzione": "Il tecnico confronti la temperatura di mandata visualizzata con una misura indipendente; controlli NTC di mandata, connettore e cablaggio rispetto alla tabella del costruttore.",
+          "soluzione": "Sonda di mandata difettosa: il tecnico controlli la sonda e il cavo ed eventualmente li sostituisca. Manuale 83296208, p.84.",
           "gravita": 2,
           "modelli": [
             "WTC 15-A-S",
@@ -2768,7 +2768,7 @@ window.CARM_EXTRA = {
           "codice": "W12",
           "descrizione": "Avviso temperatura di mandata superiore a 95°C",
           "causa": "",
-          "soluzione": "Lasciare raffreddare l’apparecchio e rilevare la pressione a freddo. Il tecnico verifichi circolazione, pompa, sonde di temperatura e termostato limite, senza escludere la protezione.",
+          "soluzione": "Avviso: temperatura alla sonda di mandata oltre 95°C. Lasciare raffreddare l’apparecchio; il tecnico verifichi la portata d’acqua, il funzionamento della pompa, la pressione acqua (rabboccando se necessario) e sfiati sul lato acqua. Manuale 83296208, p.82.",
           "gravita": 2,
           "modelli": [
             "WTC 15-A-S",
@@ -2780,7 +2780,7 @@ window.CARM_EXTRA = {
           "codice": "W14",
           "descrizione": "Aumento temperatura di mandata troppo rapido",
           "causa": "",
-          "soluzione": "Registrare l’aumento di temperatura segnalato. Il tecnico verifichi presenza d’acqua, portata, circolatore e aria nel circuito; confronti la lettura della sonda con un riferimento attendibile.",
+          "soluzione": "La temperatura di mandata aumenta troppo rapidamente (gradiente): il tecnico verifichi la portata d’acqua e il funzionamento della pompa, sfiati l’apparecchio sul lato acqua, verifichi che la pressione dell’impianto non sia troppo bassa e controlli la sonda di mandata, sostituendola se necessario. Manuale 83296208, p.82.",
           "gravita": 2,
           "modelli": [
             "WTC 15-A-S",
@@ -2792,7 +2792,7 @@ window.CARM_EXTRA = {
           "codice": "W22",
           "descrizione": "Perdita fiamma in esercizio",
           "causa": "",
-          "soluzione": "Annotare quando avviene lo spegnimento in servizio. Il tecnico verifichi stabilità del segnale di fiamma, alimentazione gas e condizioni di aspirazione/scarico con procedura ufficiale.",
+          "soluzione": "Caduta di fiamma durante l’esercizio (dopo un avvio non riuscito l’impianto va in blocco con F21): il tecnico verifichi la pressione di allacciamento del gas (è intervenuto il convogliatore di sicurezza flusso), lo stato dell’elettrodo di ionizzazione (cap.9.5), la superficie del bruciatore da pulire o sostituire (cap.9.4) ed eventuale cortocircuito dell’elettrodo sulla superficie bruciatore; in esercizio con aria esterna esegua la prova di tenuta dello scarico fumi (cap.7.4). Evitare riarmi ripetuti. Manuale 83296208, p.82.",
           "gravita": 3,
           "modelli": [
             "WTC 15-A-S",
@@ -2804,7 +2804,7 @@ window.CARM_EXTRA = {
           "codice": "W33",
           "descrizione": "Anomalia sonda esterna",
           "causa": "",
-          "soluzione": "Confrontare la temperatura esterna visualizzata con quella reale. Il tecnico controlli sonda esterna, connessioni e cablaggio e verifichi il sensore secondo la sua curva caratteristica.",
+          "soluzione": "Sonda esterna difettosa: con sonda esterna difettosa la temperatura esterna viene posta a 0°C. Confrontare la temperatura esterna visualizzata con quella reale; il tecnico controlli la sonda e il cavo e, se necessario, li sostituisca. Manuale 83296208, p.82.",
           "gravita": 2,
           "modelli": [
             "WTC 15-A-S",
@@ -2816,7 +2816,7 @@ window.CARM_EXTRA = {
           "codice": "W34",
           "descrizione": "Anomalia sonda sanitaria",
           "causa": "",
-          "soluzione": "Il tecnico confronti la temperatura ACS indicata con quella effettiva durante un prelievo normale, se sicuro; controlli NTC sanitaria e cablaggio.",
+          "soluzione": "Sonda ACS (B3) difettosa: il tecnico controlli la sonda e il cavo ed eventualmente li sostituisca. Manuale 83296208, p.82.",
           "gravita": 2,
           "modelli": [
             "WTC 15-A-S",
@@ -2828,7 +2828,7 @@ window.CARM_EXTRA = {
           "codice": "W42",
           "descrizione": "Segnale pompa di circolazione assente",
           "causa": "",
-          "soluzione": "Il tecnico verifichi risposta del circolatore alla richiesta controllando portata, aria, segnalazioni e collegamento elettrico secondo il libretto; non forzare il rotore.",
+          "soluzione": "Nessun segnale di comando dalla pompa di circolazione: il tecnico controlli la connessione e il funzionamento della pompa di circolazione. Manuale 83296208, p.82.",
           "gravita": 2,
           "modelli": [
             "WTC 15-A-S",
